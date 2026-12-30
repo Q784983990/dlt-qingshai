@@ -63,13 +63,15 @@ def compare(rows: list[dict], expect_path: str) -> dict:
             bad.append({"issue": r["issue"], "reason": "missing in expected"})
             continue
         p4 = e["P4"]
+        # 冻结 replay.jsonl 对空窗省略 active（等价于 0 个活跃号），其余字段缺失按 None 比较。
+        exp_active = p4.get("active", 0 if p4.get("path") is None else None)
         checks = {
             "structure": r["structure"] == p4.get("structure"),
             "path": r["path"] == p4.get("path"),
             "cover": r["cover"] == p4.get("cover"),
             "frontier": r["frontier"] == p4.get("frontier"),
             "exactSearch": r["exactSearch"] == p4.get("exact_search"),
-            "active": r["active"] == p4.get("active"),
+            "active": r["active"] == exp_active,
             "oneSize": r["oneSize"] == p4.get("one_size"),
             "plain9": (r["plain9"] or None)
             == ((p4.get("plain9") or {}).get("pool") if p4.get("plain9") else None),
