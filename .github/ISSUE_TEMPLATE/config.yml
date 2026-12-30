@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 研究讨论与问答（Discussions）
+    url: https://github.com/Q784983990/dlt-qingshai/discussions
+    about: 想法还不成熟、想找人一起讨论、或者有一般性问题，请来这里，不必急着开 Issue。
+  - name: 完整研究档案（Release v1.0.0）
+    url: https://github.com/Q784983990/dlt-qingshai/releases/tag/v1.0.0
+    about: 下载 R01–R22 的完整原始档案与逐期中间结果。

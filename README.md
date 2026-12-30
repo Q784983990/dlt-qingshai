@@ -7,7 +7,7 @@
 > **重要声明**
 > 本项目是数学与统计研究项目，不是选号、荐号或投注工具。全部研究**没有发现可验证的预测优势**，多项预登记检验以负结果结束；历史统计只描述已经发生的样本，不能推断未来。彩票每期开奖相互独立，请理性对待，遵守所在地法律法规，未成年人不得购买彩票。
 
-[English summary](#english-summary) · [快速开始](#快速开始) · [模型总览](#模型总览) · [研究结论](#历史复验与结论) · [如何追加研究](docs/07_contribute.md)
+[English summary](#english-summary) · [快速开始](#快速开始) · [一起协作](#一起协作堆数据做研究) · [模型总览](#模型总览) · [研究结论](#历史复验与结论) · [如何追加研究](docs/07_contribute.md)
 
 ---
 
@@ -17,7 +17,20 @@
 
 > 给定开奖前 33 期，把 35 个前区号码分成五档，对全部 `C(35,5)=324632` 组五码做“移除最早一期 + 整组加入候选五码 + 重排全部号码”的整组回代，只根据每组五个号码自己的动作结构，能否定义并复现一个确定、可检验的九码池？后区四码和前后区联合命中又该如何严格描述？
 
-项目冻结于 **第 26147 期**（历史范围 07001—26147），此后不再修改规则。当前仓库只包含冻结范围内的模型、数据和结论；26148 及之后的动态开奖与个人登记不进入本仓库。
+项目冻结于 **第 26147 期**（历史范围 07001—26147），冻结规则与冻结数据不随新开奖改变。26148 起的新开奖由社区在 [`data/live/`](data/live/README.md) 中逐期追加、交叉核对，为后续研究积累连续、可追溯的公开样本；个人登记与预测不进入本仓库。
+
+## 一起协作：堆数据、做研究
+
+这个仓库的目标是成为**长期协作的公开研究底座**：数据一起堆、结果一起复现、题目一起做、负结果一起留。不需要先读完 22 轮研究，四种方式任选：
+
+| 你能做的 | 需要编程 | 从哪里开始 |
+|---|---|---|
+| **数据协作**：每期开奖公布后核对并追加，或复核冻结数据有无错误 | 不需要 | [data/live/README.md](data/live/README.md)、`python scripts/update_live.py`、Issue 模板「数据核对 / 新增开奖」 |
+| **独立复现**：在你自己的机器/语言上跑测试与回放，报告一致或不一致 | 一点点 | `python -m unittest discover -s tests -v`，Issue 模板「复现报告」 |
+| **领题研究**：从公开问题清单挑一个，先预登记再跑结果 | 视题目 | [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)，Issue 模板「研究提案 / 预登记」 |
+| **代码与文档**：新实验、新语言实现、英文翻译、纠错 | 可以 | 直接提 PR，说明见 [docs/09_collaboration.md](docs/09_collaboration.md) |
+
+数据分两层、互不污染：`data/draws_frozen.csv` 是研究基线（07001–26147，永不修改）；`data/live/draws_live.csv` 是动态追加层（26148 起，连续性/合法性/指纹每期校验）。研究编号从 R23 续排，预登记先合并、结果后提交，正结果与负结果同样收录。
 
 ## 仓库结构
 
@@ -32,13 +45,16 @@ dlt-qingshai/
 │  └─ cli.py                 命令行入口
 ├─ data/
 │  ├─ draws_frozen.csv       冻结开奖数据 07001–26147（2965 期，公开数据）
-│  └─ frozen_params.json     冻结训练参数：路径计数库、结构均值、后区累计数
-├─ docs/                     规则、数学、结果、复现与贡献指南
+│  ├─ frozen_params.json     冻结训练参数：路径计数库、结构均值、后区累计数
+│  └─ live/                  动态开奖追加层：26148 起，由社区逐期维护
+├─ docs/                     规则、数学、结果、复现、贡献与协作指南（09）
 ├─ research/                 R01–R22 研究报告与关键结果（精简版）
 ├─ scripts/
 │  ├─ replay_back.py         后区 1490 窗全历史复验
-│  └─ replay_front.py        前区 1490 窗全历史复验（多进程，耗时较长）
-├─ tests/                    20 项回归测试与样本窗口夹具
+│  ├─ replay_front.py        前区 1490 窗全历史复验（多进程，耗时较长）
+│  └─ update_live.py         动态开奖数据校验与追加（官方接口 / --check 离线）
+├─ tests/                    21 项回归测试与样本窗口夹具
+├─ OPEN_QUESTIONS.md         可以马上上手的协作任务清单
 ├─ CITATION.cff              引用信息
 └─ LICENSE                   MIT
 ```
@@ -141,7 +157,7 @@ print(result["structure"], result["center9"], result["cover"], result["frontier"
 
 - 后区 1490 窗全量复验：1488 出号、2 期无候选、346 期实开落入选中结构，与冻结记录一致。
 - 前区 1490 窗全量对照冻结回放：1490/1490 逐期一致、0 处不一致（完成 1486、无合法路径 4；精确搜索 15、启发式 1471；前沿累计 33181）。
-- 回归测试 20 项全部通过；详见 [docs/06_reproduction.md](docs/06_reproduction.md)。
+- 回归测试 21 项全部通过；详见 [docs/06_reproduction.md](docs/06_reproduction.md)。
 
 **已确认的负结果**
 
@@ -162,7 +178,7 @@ print(result["structure"], result["center9"], result["cover"], result["frontier"
 4. 区分 `ACTUAL_PRESEALED`（开奖前封存）、`HISTORICAL_REPLAY`（历史回放）、`THEORETICAL`（数学参考）、`CONDITIONAL_EXPECTATION`（条件期望）、`MISSING`（缺失）。
 5. 新增测试证明你的改动没有改变冻结输出；`python -m unittest discover -s tests` 必须保持通过。
 
-详细流程见 [docs/07_contribute.md](docs/07_contribute.md)。
+详细流程见 [docs/07_contribute.md](docs/07_contribute.md)；协作机制、数据追加与编号署名见 [docs/09_collaboration.md](docs/09_collaboration.md)；具体可领的任务见 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md)。
 
 ## 完整研究档案
 
@@ -194,6 +210,8 @@ R01–R22 的完整原始档案（含逐期中间结果、审计日志与压缩�
 
 **Qingshai** is an open, reproducible research codebase for the Chinese Super Lotto (front 5 of 35, back 2 of 12). It freezes a complete rule chain — 33-draw rolling window, five frequency tiers, whole-group substitution actions, unique structure selection (P4), unique path selection (P0), coverage-optimized 9-number pools with center-score tie-breaking (M0), a structural coverage rule for 4-number back pools (F1), a uniform random reference (H0), and the joint 9×4 combinatorial matrix (756 base combinations, 18 cells `3X+Y`).
 
-The project is **research only**. No validated predictive advantage was found; most pre-registered tests ended in negative results. Historical statistics describe past samples only. It is not a betting or number-picking tool. The frozen baseline covers draws 07001–26147; later draws and personal registrations are excluded.
+The project is **research only**. No validated predictive advantage was found; most pre-registered tests ended in negative results. Historical statistics describe past samples only. It is not a betting or number-picking tool. The frozen baseline covers draws 07001–26147; draws from 26148 onward are appended by the community in `data/live/draws_live.csv` (validated by `scripts/update_live.py`), while personal registrations and predictions are never included.
+
+**Contributions welcome** — data checks and new-draw submissions, independent replications, pre-registered research proposals, and translations. See [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) for ready-to-claim tasks and [docs/09_collaboration.md](docs/09_collaboration.md) for the collaboration protocol (frozen baseline is never modified; pre-register first, report negative results too).
 
 Start with `python -m unittest discover -s tests -v`, then `python -m qingshai front --target 26146`. See [docs](docs/) for the full model specification, results, limitations and contribution guide.

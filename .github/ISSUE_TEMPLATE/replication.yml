@@ -1,0 +1,51 @@
+name: 复现报告
+description: 在你的环境运行测试或全历史回放，报告是否与公开结果一致
+title: "[复现] "
+labels: ["replication"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        每一份独立复现都会记入项目记录。即使完全一致也欢迎提交，这能证明结果不依赖某一台机器。
+  - type: input
+    id: env
+    attributes:
+      label: 环境
+      description: 操作系统、Python 版本、CPU
+      placeholder: Windows 11 / Python 3.12.4 / 8 核
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: 运行命令与耗时
+      placeholder: |
+        python -m unittest discover -s tests -v   # 约 1 分钟
+        python scripts/replay_back.py            # 约 1 分钟
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: 结果
+      options:
+        - 全部一致
+        - 有不一致
+        - 运行失败（环境或依赖问题）
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 输出摘要或不一致详情
+      description: 粘贴关键输出；如有不一致，写明测试名/期号、期望值与实际值。
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我运行的是未修改冻结基线的版本（或已说明改动）。
+          required: true

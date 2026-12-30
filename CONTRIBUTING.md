@@ -1,6 +1,13 @@
 # 贡献指南
 
-感谢你愿意一起研究。请先阅读 [docs/07_contribute.md](docs/07_contribute.md)。
+感谢你愿意一起研究。请先阅读 [docs/07_contribute.md](docs/07_contribute.md)（研究方法）与 [docs/09_collaboration.md](docs/09_collaboration.md)（协作机制），再从 [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) 挑一个任务开始。
+
+## 四条参与路径
+
+- **数据协作**：每期新开奖核对并追加，或复核冻结数据。见 [data/live/README.md](data/live/README.md)，运行 `python scripts/update_live.py`（离线校验 `--check`），或用 Issue 模板「数据核对 / 新增开奖」。
+- **独立复现**：跑测试与回放并提交「复现报告」Issue。
+- **研究提案**：先用「研究提案 / 预登记」Issue 写清口径，确认后再运行、提 PR；编号从 R23 起。
+- **代码与文档**：直接 PR，新模型放独立命名空间。
 
 ## 快速清单
 

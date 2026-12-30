@@ -1,0 +1,70 @@
+name: 数据核对 / 新增开奖
+description: 报告一条开奖数据错误，或提交一条新开奖供合并进 data/live/draws_live.csv
+title: "[数据] 期号 "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢一起把公开数据堆准。只需填公开开奖信息，**不要填写个人登记、预测号码或任何隐私信息**。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型
+      options:
+        - 新增开奖（26148 及之后的缺失期次）
+        - 数据纠错（现有号码、日期、期号有误）
+        - 来源补充（为已有数据补官方链接）
+    validations:
+      required: true
+  - type: input
+    id: issue
+    attributes:
+      label: 期号
+      placeholder: 例如 26150
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 开奖日期
+      placeholder: YYYY-MM-DD，例如 2026-12-30
+    validations:
+      required: true
+  - type: input
+    id: front
+    attributes:
+      label: 前区 5 个号码（升序，空格分隔）
+      placeholder: 例如 01 02 03 04 05
+    validations:
+      required: true
+  - type: input
+    id: back
+    attributes:
+      label: 后区 2 个号码（升序，空格分隔）
+      placeholder: 例如 01 02
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方来源链接
+      description: 中国体彩网开奖公告或官方接口页面地址
+      placeholder: https://www.sporttery.cn/...
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 核对说明
+      description: 你如何核对这条数据（官方页面、接口返回、截图等），以及是否与其他来源交叉核对过。
+      placeholder: 2026-12-30 晚从体彩官网开奖公告核对；接口返回的 lotteryDrawNum / lotteryDrawResult 为 ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已对照官方来源核对，且内容为公开开奖信息，不含个人登记或隐私。
+          required: true
