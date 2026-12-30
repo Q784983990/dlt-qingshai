@@ -1,0 +1,26 @@
+{
+  "study": "R03-A.3",
+  "entry": [
+    "R03A3_verify.js"
+  ],
+  "before": "a71e1bf181e81264c4ae1daba69b33369222dd39223ea1350436dca73d9bc097",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R03A3_verify.js",
+      "exit": 0,
+      "stdout": "58e0d8efd1aa5e802a4365095f2b9bc18a952ffb24d543d39d3df0cdc093de5a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 18,
+  "restore": null,
+  "final": "37fa627abae4fe07ec1e93686d4abe8a2d8f5ca6c00cbf97d4dd8a79c0fad938",
+  "changed": [
+    "R03A3_final_audit.json"
+  ],
+  "finalAudit": "51ee3daabac47b85c4b36796f95b71e86f78f09b2996a415f967af8ba306014f",
+  "state": "PASS"
+}

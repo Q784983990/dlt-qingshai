@@ -1,0 +1,286 @@
+{
+  "main": {
+    "comparableWindows": 1486,
+    "meanD": -0.0025406990136128777,
+    "pos": 683,
+    "neg": 668,
+    "zero": 135,
+    "oldMeanD": 0.0027325877976884187
+  },
+  "center4": {
+    "all": {
+      "comparableWindows": 1483,
+      "meanD": 0.01786543792612568,
+      "pos": 500,
+      "neg": 792,
+      "zero": 191,
+      "oldMeanD": 0.021611326595470947
+    },
+    "d1": {
+      "comparableWindows": 1477,
+      "meanD": 0.0208474385014669,
+      "pos": 438,
+      "neg": 457,
+      "zero": 582,
+      "oldMeanD": 0.021105361575909972
+    },
+    "d2": {
+      "comparableWindows": 1477,
+      "meanD": 0.01887271496276234,
+      "pos": 385,
+      "neg": 418,
+      "zero": 674,
+      "oldMeanD": 0.023877228616565133
+    },
+    "d3": {
+      "comparableWindows": 1473,
+      "meanD": 0.013294863091197066,
+      "pos": 376,
+      "neg": 376,
+      "zero": 721,
+      "oldMeanD": 0.017979180810138072
+    }
+  },
+  "distances": {
+    "0_1": {
+      "comparableWindows": 1477,
+      "meanD": 0.0208474385014669,
+      "pos": 438,
+      "neg": 457,
+      "zero": 582,
+      "oldMeanD": 0.021105361575909972
+    },
+    "0_2": {
+      "comparableWindows": 1477,
+      "meanD": 0.01887271496276234,
+      "pos": 385,
+      "neg": 418,
+      "zero": 674,
+      "oldMeanD": 0.023877228616565133
+    },
+    "0_3": {
+      "comparableWindows": 1473,
+      "meanD": 0.013294863091197066,
+      "pos": 376,
+      "neg": 376,
+      "zero": 721,
+      "oldMeanD": 0.017979180810138072
+    },
+    "1_2": {
+      "comparableWindows": 1486,
+      "meanD": -0.002714221624046654,
+      "pos": 485,
+      "neg": 470,
+      "zero": 531,
+      "oldMeanD": -0.0012802940292846081
+    },
+    "1_3": {
+      "comparableWindows": 1486,
+      "meanD": -0.013632794975325267,
+      "pos": 456,
+      "neg": 475,
+      "zero": 555,
+      "oldMeanD": -0.009199806474369052
+    },
+    "2_3": {
+      "comparableWindows": 1486,
+      "meanD": -0.0074753252579632164,
+      "pos": 468,
+      "neg": 501,
+      "zero": 517,
+      "oldMeanD": -0.008438038333731477
+    }
+  },
+  "actions": {
+    "1": {
+      "comparableWindows": 1486,
+      "meanD": 0.002271875724096455,
+      "pos": 497,
+      "neg": 506,
+      "zero": 483,
+      "oldMeanD": 0.0054687322661003445
+    },
+    "2": {
+      "comparableWindows": 0,
+      "meanD": null,
+      "pos": 0,
+      "neg": 0,
+      "zero": 0,
+      "oldMeanD": null
+    },
+    "3": {
+      "comparableWindows": 990,
+      "meanD": -0.02057618307618309,
+      "pos": 221,
+      "neg": 224,
+      "zero": 545,
+      "oldMeanD": -0.01981415533571907
+    },
+    "4": {
+      "comparableWindows": 1005,
+      "meanD": 0.0007442336546814138,
+      "pos": 282,
+      "neg": 273,
+      "zero": 450,
+      "oldMeanD": -0.0005759266756590863
+    },
+    "5": {
+      "comparableWindows": 487,
+      "meanD": 0.023333408549014303,
+      "pos": 96,
+      "neg": 79,
+      "zero": 312,
+      "oldMeanD": 0.023333408549014303
+    }
+  },
+  "roles": {
+    "0": {
+      "comparableWindows": 1484,
+      "meanD": 0.007903637991239052,
+      "pos": 475,
+      "neg": 459,
+      "zero": 550,
+      "oldMeanD": 0.007903637991239052
+    },
+    "5": {
+      "comparableWindows": 920,
+      "meanD": -0.020352000053087002,
+      "pos": 177,
+      "neg": 176,
+      "zero": 567,
+      "oldMeanD": -0.020352000053087002
+    },
+    "6": {
+      "comparableWindows": 6,
+      "meanD": 0.05555555555555556,
+      "pos": 1,
+      "neg": 2,
+      "zero": 3,
+      "oldMeanD": 0.05555555555555556
+    },
+    "7": {
+      "comparableWindows": 48,
+      "meanD": 0.018518518518518514,
+      "pos": 6,
+      "neg": 6,
+      "zero": 36,
+      "oldMeanD": 0.018518518518518514
+    },
+    "11": {
+      "comparableWindows": 750,
+      "meanD": -0.008710215710215716,
+      "pos": 186,
+      "neg": 198,
+      "zero": 366,
+      "oldMeanD": -0.008710215710215716
+    },
+    "12": {
+      "comparableWindows": 205,
+      "meanD": -0.006991869918699184,
+      "pos": 29,
+      "neg": 30,
+      "zero": 146,
+      "oldMeanD": -0.006991869918699184
+    },
+    "16": {
+      "comparableWindows": 479,
+      "meanD": 0.02511489901886562,
+      "pos": 96,
+      "neg": 78,
+      "zero": 305,
+      "oldMeanD": 0.02511489901886562
+    },
+    "17": {
+      "comparableWindows": 313,
+      "meanD": -0.025299691433876743,
+      "pos": 57,
+      "neg": 61,
+      "zero": 195,
+      "oldMeanD": -0.025299691433876743
+    },
+    "18": {
+      "comparableWindows": 11,
+      "meanD": 0.015151515151515159,
+      "pos": 1,
+      "neg": 2,
+      "zero": 8,
+      "oldMeanD": 0.015151515151515159
+    },
+    "21": {
+      "comparableWindows": 8,
+      "meanD": -0.08333333333333333,
+      "pos": 0,
+      "neg": 1,
+      "zero": 7,
+      "oldMeanD": -0.08333333333333333
+    },
+    "23": {
+      "comparableWindows": 628,
+      "meanD": 0.010131539550329362,
+      "pos": 139,
+      "neg": 130,
+      "zero": 359,
+      "oldMeanD": 0.010131539550329362
+    },
+    "24": {
+      "comparableWindows": 273,
+      "meanD": -0.03485175792868101,
+      "pos": 41,
+      "neg": 56,
+      "zero": 176,
+      "oldMeanD": -0.03485175792868101
+    }
+  },
+  "structures": {
+    "20111": {
+      "comparableWindows": 397,
+      "meanD": -0.012816463320241653,
+      "pos": 175,
+      "neg": 190,
+      "zero": 32,
+      "oldMeanD": -0.008696354971589751
+    },
+    "20201": {
+      "comparableWindows": 402,
+      "meanD": -0.007859810633442474,
+      "pos": 182,
+      "neg": 172,
+      "zero": 48,
+      "oldMeanD": 0.0057134746222728666
+    },
+    "30020": {
+      "comparableWindows": 382,
+      "meanD": 0.00660315542514495,
+      "pos": 186,
+      "neg": 173,
+      "zero": 23,
+      "oldMeanD": 0.008591708035802477
+    },
+    "30110": {
+      "comparableWindows": 305,
+      "meanD": 0.0063931006758875634,
+      "pos": 140,
+      "neg": 133,
+      "zero": 32,
+      "oldMeanD": 0.006341734830347151
+    }
+  },
+  "sources": {
+    "D1": {
+      "comparableWindows": 1314,
+      "meanD": -0.0018913129263205374,
+      "pos": 521,
+      "neg": 484,
+      "zero": 309,
+      "oldMeanD": 0.0037672496866067657
+    },
+    "D2": {
+      "comparableWindows": 924,
+      "meanD": -0.005004855153664685,
+      "pos": 312,
+      "neg": 328,
+      "zero": 284,
+      "oldMeanD": -0.0023068127740434124
+    }
+  }
+}

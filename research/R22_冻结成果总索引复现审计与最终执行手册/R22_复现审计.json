@@ -1,0 +1,1291 @@
+{
+  "units": 36,
+  "verified": 23,
+  "failed": [
+    "R11",
+    "R11-A",
+    "R11-A.1"
+  ],
+  "archiveOnly": [
+    "R01",
+    "R02",
+    "R02-A",
+    "R03",
+    "R03-A",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08"
+  ],
+  "support": [
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/02_五档划分与动作定义.md",
+      "sha256": "3d65059018c428f980fca5cde08459c6aaf5f2f81b08b3bd7ad2a1d58727096e"
+    },
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/03_结构选型与完整路径算法.md",
+      "sha256": "f0d4607986920c616a37e51f3fc9e365d9b03f451c464a4a857c2fabfc80b2fe"
+    },
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/04_前区九码筛选与优化算法.md",
+      "sha256": "37310543e8209bf7f59a913749197075eb6a0fb7b08a27b2221aa88c37e9889a"
+    },
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/data/review_v8/frozen.json",
+      "sha256": "3a63795603d5f2f829ba526114294f6a237833303301abba8542bc44349e10fb"
+    },
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/data/review_v8/replay.py",
+      "sha256": "00e45aecee20529c8e3c1cbe013d0cfaca3c85108230cbc0473454ff4ace8d2e"
+    },
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/data/review_v8/replay.jsonl",
+      "sha256": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db"
+    },
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/data/review_v8/P4_inputs.npz",
+      "sha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8"
+    },
+    {
+      "path": "../DLT-V8.1-ChatGPT研究交接版/data/review_v8/original/records.jsonl",
+      "sha256": "d433dab42bd9a31aea6837d5236e6b566bae7e3587a8a74b13ca3026c29954a8"
+    }
+  ],
+  "records": [
+    {
+      "study": "R01",
+      "entry": [],
+      "before": "0b113d52ba8b889c7dc9aee70a13ba56c519c646d20abefe19c51d414b5fed51",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "0b113d52ba8b889c7dc9aee70a13ba56c519c646d20abefe19c51d414b5fed51",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R01_平均覆盖对照研究/R01_audit.json",
+        "sha256": "f0710e73c437842b328057d36f39a75a61a2431df1c89b0f3bded5b1ba1164b8",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R01-A",
+      "entry": [
+        "R01A_统计校验脚本.js"
+      ],
+      "before": "8d68781ab0cbc50d5b7eabd98e6854a686d0a710ce75387ec62e9e81390ebf16",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R01A_统计校验脚本.js",
+          "exit": 0,
+          "stdout": "e0826097a6ccde6f690523553d719355e4bf595c4486ed6fc116ced74e493b14",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 0,
+      "restore": null,
+      "final": "d6a8f89ec48036248f198c3287981440f317dd47ed515780b15e3dc180495ba7",
+      "changed": [
+        "R01A_补正汇总.json"
+      ],
+      "finalAudit": null,
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "无独立负测记录",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R01-A.1",
+      "entry": [
+        "R01A1_修正脚本.js"
+      ],
+      "before": "32d97cf2113e3b6d18a72bc186988a37d68aa4f29e668d9761a83c0754b144af",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R01A1_修正脚本.js",
+          "exit": 0,
+          "stdout": "e15c22f15db1083c5fdee8d903a2187af3151501cea3bbd801f3cc96c1b32715",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 0,
+      "restore": null,
+      "final": "4ec5e18f91289459bdd85e3a78ed9c2435e0f06565634f989cef3e5ffc6eedf1",
+      "changed": [
+        "R01A1_修正汇总.json"
+      ],
+      "finalAudit": null,
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "无独立负测记录",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R02",
+      "entry": [],
+      "before": "07356b3c9aa05c53a173622ad23b56cd992f7d98968af5b44f4ffd6bcb3f58c8",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "07356b3c9aa05c53a173622ad23b56cd992f7d98968af5b44f4ffd6bcb3f58c8",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R02_动作结构与路径相似度归因研究/R02_audit.json",
+        "sha256": "eb34b1c8efdd94351e2188b374d84a3138b5526c841cfcecb328413dddffc211",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R02-A",
+      "entry": [],
+      "before": "df281bb834f6cb9b91158d311a446a881307d62dab0358580150b00bae5514fe",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "df281bb834f6cb9b91158d311a446a881307d62dab0358580150b00bae5514fe",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R02-A_遗漏号码与路径补全诊断/R02A_audit.json",
+        "sha256": "d0a55886ac1c743ed8f91e54ef4a5c805b9ac10ddbfcd02ac8aaf7a1e74e66cf",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R03",
+      "entry": [],
+      "before": "292d78cddb3ebd79ed94e47da957e11678207ad2418be887cbc95c1e7c182ee9",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "292d78cddb3ebd79ed94e47da957e11678207ad2418be887cbc95c1e7c182ee9",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R03_逐层排除归因研究/R03_audit.json",
+        "sha256": "564e43ea4db731aeb4f284d2666fc8d1b7e5aaf78726a60b2124232b3fbb1924",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R03-A",
+      "entry": [],
+      "before": "9a10200249df6062a50fe5989793d3d72e0b6dc70486da3dc2864ea0608a4a91",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "9a10200249df6062a50fe5989793d3d72e0b6dc70486da3dc2864ea0608a4a91",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R03-A_角色映射与审计补正/R03A_audit.json",
+        "sha256": "206c9e5ee05987e267da8394f3d26d0e179795fed0156d72ab30d73533a76b6a",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R03-A.1",
+      "entry": [
+        "R03A1_verify.js"
+      ],
+      "before": "2d667c041aa50fcae79584311dac75a42a7785b26df98e04a04c00c18a69875e",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R03A1_verify.js",
+          "exit": 0,
+          "stdout": "c553e15540ebf7b702bdf099e179e65a049a26f89101092c2670ba03a2742ace",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 5,
+      "restore": null,
+      "final": "069c3513887a59f5c87a2e52c37eb332fa0fabaa7f7c9b1e7a256a7538ecea89",
+      "changed": [
+        "R03A1_final_audit.json"
+      ],
+      "finalAudit": "3d1611932911d997acda8c30e2427b24573f74d7f774ed020aa390facb9c9614",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R03-A.2",
+      "entry": [
+        "R03A2_verify.js"
+      ],
+      "before": "6336a2b5e8251b5bbe5f8dcab105c8e4f25dc614f6ab526164641fac4c9488bd",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R03A2_verify.js",
+          "exit": 0,
+          "stdout": "2ee2fde1dea67955888e7229fd45454f816a1ced2773069975f3cce06c3c618c",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 12,
+      "restore": null,
+      "final": "bf3a1b7ee57abcafd78a92a5ecc7d0e8f358d08dccce07a4f1c7a183887e2b3a",
+      "changed": [
+        "R03A2_final_audit.json"
+      ],
+      "finalAudit": "adaf31f84591fff9e73abd9f68cb6eff4150fe03ce873e219e50501e57719009",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R03-A.3",
+      "entry": [
+        "R03A3_verify.js"
+      ],
+      "before": "a71e1bf181e81264c4ae1daba69b33369222dd39223ea1350436dca73d9bc097",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R03A3_verify.js",
+          "exit": 0,
+          "stdout": "58e0d8efd1aa5e802a4365095f2b9bc18a952ffb24d543d39d3df0cdc093de5a",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 18,
+      "restore": null,
+      "final": "37fa627abae4fe07ec1e93686d4abe8a2d8f5ca6c00cbf97d4dd8a79c0fad938",
+      "changed": [
+        "R03A3_final_audit.json"
+      ],
+      "finalAudit": "51ee3daabac47b85c4b36796f95b71e86f78f09b2996a415f967af8ba306014f",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R04",
+      "entry": [],
+      "before": "197d20580b515a5ce18a4b6980eda01dad17bf309a8f08178597eb76c6f2b367",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "197d20580b515a5ce18a4b6980eda01dad17bf309a8f08178597eb76c6f2b367",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R04_完整路径选型依据研究/R04_audit.json",
+        "sha256": "7c634c28ebc8f59f1a7e21a373156c4feaaddc156a207094311eefe0f0edfe98",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R04-A",
+      "entry": [
+        "R04A_verify.js"
+      ],
+      "before": "eb72639665ed4261bae785d26d4e6d2e1739cbe7440230b1119cff779da38047",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R04A_verify.js",
+          "exit": 0,
+          "stdout": "62a6e0a8ef7d2c22491d40f4bd76afe71b10a5b57cfcf5cc1c9cb07fdbabb112",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 0,
+      "restore": null,
+      "final": "eb72639665ed4261bae785d26d4e6d2e1739cbe7440230b1119cff779da38047",
+      "changed": [],
+      "finalAudit": null,
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "无独立负测记录",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R05",
+      "entry": [],
+      "before": "44fdac12d6e93afb4bc4badb9895dafc494f7f21f81dee50b41d12b70c0f84d6",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "44fdac12d6e93afb4bc4badb9895dafc494f7f21f81dee50b41d12b70c0f84d6",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R05_历史路径频次增量信息研究/R05_final_audit.json",
+        "sha256": "f07def30c6b45319b6dacfb9e9dcb95366e0858ac376bf9ce6174f77a2a0c5d8",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R06",
+      "entry": [],
+      "before": "0ff2bac603d772f15ae7350a10df30020f4e97a538206b012b53814f87aa1457",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "0ff2bac603d772f15ae7350a10df30020f4e97a538206b012b53814f87aa1457",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R06_唯一最高频与并列决胜贡献研究/R06_final_audit.json",
+        "sha256": "aec009fcf931f66c92d6346f773afe7d916d3e063ff9fd32ec15ee97257a10cc",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R07",
+      "entry": [],
+      "before": "b496c5efda0906b0a644c1b6eca818e3dbc1e8cf11f68e95eb6491e9398200f3",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "b496c5efda0906b0a644c1b6eca818e3dbc1e8cf11f68e95eb6491e9398200f3",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R07_开奖前唯一最高频与九码命中研究/R07_final_audit.json",
+        "sha256": "b1fe0890067734786db37a20d2e861c1a5594b9a2f0735d677eb8e91f8bb5ff7",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R08",
+      "entry": [],
+      "before": "77a1222b3e4f015d7230c98cf405a3882e360f85dfbd34b28b166d9896e81319",
+      "node": "v24.16.0",
+      "exit": null,
+      "tests": null,
+      "restore": null,
+      "final": "77a1222b3e4f015d7230c98cf405a3882e360f85dfbd34b28b166d9896e81319",
+      "state": "无独立验收入口，仅档案核验",
+      "archivedChecks": {
+        "file": "../R08_同角色号码参与规模关联研究/R08_final_audit.json",
+        "sha256": "393a8839aa860c039c9f7071733fee31b2a0aceddff03f97a332ee2340449ca0",
+        "storedChecksConsistent": true
+      },
+      "testScope": "无独立负测记录",
+      "restoreStatus": "不适用",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "13e4ea54a70a66e9e9d9fee72bab060a63c3a927e75ecff06bb92f457c36b78f",
+        "count": 12,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "未运行研究生成器，未提供独立验收入口。"
+    },
+    {
+      "study": "R09",
+      "entry": [
+        "R09_verify.js"
+      ],
+      "before": "2a8866a4d7ab92017f7cafc9640608b02ed74e73472ca838b6a1ab2ac0435e41",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R09_verify.js",
+          "exit": 0,
+          "stdout": "ec3ed19670845a38df478d36cdb2dbc0939fbae5a971ef98a7a7764672b34f26",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 10,
+      "restore": null,
+      "final": "2a8866a4d7ab92017f7cafc9640608b02ed74e73472ca838b6a1ab2ac0435e41",
+      "changed": [],
+      "finalAudit": "a0e788d81394a083cf01e461e93391232d3aab9e62a0dc9ecbc3f296f4022df3",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "6d1ba9f7f6cecba71a2ff1e5a2eb49c306d2af17b3d21f005a4fb2380886fa46",
+        "count": 20,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R09-A",
+      "entry": [
+        "R09A_verify.js"
+      ],
+      "before": "7363db5906f9db12444fcebbf3da490990884cb0e11d1d89311b5da1ee00d8ed",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R09A_verify.js",
+          "exit": 0,
+          "stdout": "18a12d880643e9e1e625ecd9fc1b0884eaa875c074824248f95df89b066ac43f",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 15,
+      "restore": null,
+      "final": "7363db5906f9db12444fcebbf3da490990884cb0e11d1d89311b5da1ee00d8ed",
+      "changed": [],
+      "finalAudit": "c91b9f0ab6d8d2a53b7fee078fc7dc7216f5a3a9c78356343fbc9b3b0879ee25",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "9c40b9ca694347c1ab5795bd92326460e193fc8d05cbffe401ce6175dae42075",
+        "count": 24,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R09-A.1",
+      "entry": [
+        "R09A1_verify.js"
+      ],
+      "before": "93f2b19ddc00ad8de71f3ad5c43c8f9c86d34d54004a4c678b3e3c0df545d7bc",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R09A1_verify.js",
+          "exit": 0,
+          "stdout": "fc4e9eddd7dbefa340fc8a5badf95900774d98fb46d0468ca5ab0a0ee7b0d7b1",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 22,
+      "restore": null,
+      "final": "93f2b19ddc00ad8de71f3ad5c43c8f9c86d34d54004a4c678b3e3c0df545d7bc",
+      "changed": [],
+      "finalAudit": "dc79bec27a3f3e504da67851b21cb34d0f52a16742fcff29ca84bc545ec1f052",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "5a3b22fd156d486ff2928cd3b2b92fb350e203d81c89c060c88605d6598e1b90",
+        "count": 19,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R10",
+      "entry": [
+        "R10_verify.js"
+      ],
+      "before": "ad25a510490b4b645bf57e7e5d70d76952fb2dfe191f106ba02f42d19a9e1e95",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R10_verify.js",
+          "exit": 0,
+          "stdout": "9a112d2143882d0eca7be78e6b8b020447eb575ce8b5002abf37fff6e85a54f6",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 16,
+      "restore": null,
+      "final": "ad25a510490b4b645bf57e7e5d70d76952fb2dfe191f106ba02f42d19a9e1e95",
+      "changed": [],
+      "finalAudit": "f34472cc6f2ad3eed7ee380b264cc844405b819f808ef0174fff7716b737a8c3",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "808d8ea9109bb0e25972aa33ccd42f7489fcd6d4e7bacc3efd526b1d44776bbd",
+        "count": 19,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R11",
+      "entry": [
+        "R11_verify.js"
+      ],
+      "before": "458432f615165f73e9d3acb433f5ab6a4ea3b63db0c4882e538bf7767eef3836",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R11_verify.js",
+          "exit": 1,
+          "stdout": "22ece011d92968d56c5eefeb3da7410cea5aa68b0135fff45f4187d076c1a4e2",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": ""
+        }
+      ],
+      "exit": 1,
+      "tests": 16,
+      "restore": null,
+      "final": "458432f615165f73e9d3acb433f5ab6a4ea3b63db0c4882e538bf7767eef3836",
+      "changed": [],
+      "failedCases": [
+        "T01",
+        "T03",
+        "T06",
+        "T07",
+        "T08",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T15",
+        "T16"
+      ],
+      "finalAudit": "6af42ececa54dc7f5175c4427a579f832f899737cfb426e0a1972265e6ff2131",
+      "state": "FAIL",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未完整通过",
+      "manifestCount": 0,
+      "archive": null,
+      "unchanged": true,
+      "note": "原有部分注入未按预定断言拦截。"
+    },
+    {
+      "study": "R11-A",
+      "entry": [
+        "R11A_verify.js"
+      ],
+      "before": "4a44eae2b0b2f69923fdab5758e369de00738b3efeb7c60bcd27ccbb857c4e01",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R11A_verify.js",
+          "exit": 1,
+          "stdout": "f727cc740a8c069dc03fdcb78dd8c45509ab5f2dd35c99f3d09ea31e01eb7882",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": ""
+        }
+      ],
+      "exit": 1,
+      "tests": 20,
+      "restore": null,
+      "final": "4a44eae2b0b2f69923fdab5758e369de00738b3efeb7c60bcd27ccbb857c4e01",
+      "changed": [],
+      "failedCases": [
+        "T01",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T16",
+        "T17",
+        "T18",
+        "T19"
+      ],
+      "finalAudit": "401d4b940f40eac96d710fe3650ab7071bbc87d264a05cd731a07d51cf13f393",
+      "state": "FAIL",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未完整通过",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "2d6387ae5d0aba1dd768f805a7806356f69cf56fff496dc030f90e57bcd93ba4",
+        "count": 21,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "原有部分注入未按预定断言拦截。"
+    },
+    {
+      "study": "R11-A.1",
+      "entry": [
+        "R11A1_verify.js"
+      ],
+      "before": "4a359669e3e656da2e77b2263bbc48a21a60a7f63d5d67fd6a59cd9feb553d40",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R11A1_verify.js",
+          "exit": 1,
+          "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr": "923af1e67f66ef180ea6b71bf30a56a5e6fed597ae91ef4fc2eeca3402278f80",
+          "error": "<copy>\\R11A1_verify.js:32\r\n['T11','同步改三层贡献','segment','R_total',d=>{d.segment.all.mean.R_total.sum+=1;d.segment.all.mean.R_frontier.sum+=1;},'E_CONTRIB',d=>({v:d.segment.all.mean.R_total.sum})],\r\n                                                                                                                                                        ^\r\n\r\nTypeError: Cannot read properties of undefined (reading 'R_total')\r\n    at d.block.all.ge4.R_total.ci95 (<copy>\\R11A1_verify.js"
+        }
+      ],
+      "exit": 1,
+      "tests": 10,
+      "restore": null,
+      "final": "4a359669e3e656da2e77b2263bbc48a21a60a7f63d5d67fd6a59cd9feb553d40",
+      "changed": [],
+      "finalAudit": null,
+      "state": "FAIL",
+      "archivedChecks": null,
+      "testScope": "部分执行",
+      "restoreStatus": "未完整通过",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "e87ed401341c9b1e95a7d8e549f501be315381ad59c1f09b3832bd1f4e7c20fc",
+        "count": 21,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "T11取值时中断，前10项执行到返回，计划26项，未生成完整结果。"
+    },
+    {
+      "study": "R12",
+      "entry": [
+        "R12_verify.js"
+      ],
+      "before": "edea7f968cd31c8160c3fa040368d8a628539c0692a03d00402b257607f46b6b",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R12_verify.js",
+          "exit": 0,
+          "stdout": "f59b161de4322dbd8cd09cc44c9934dd958f4e21647ea63436c3caba2b02720a",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 0,
+      "restore": null,
+      "final": "edea7f968cd31c8160c3fa040368d8a628539c0692a03d00402b257607f46b6b",
+      "changed": [],
+      "finalAudit": "c840f5fe7b95968c0c85edc292fbf4e08b0a165e3a5c4d2faead6ce5648817e1",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "无独立负测记录",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "e7f4eb5498372b3e5cf24be5f966124ef943eb12ab707338fc48ecb6e97876ff",
+        "count": 21,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "原入口不含后续完整枚举，另见R12-A。"
+    },
+    {
+      "study": "R12-A",
+      "entry": [
+        "R12_verify.js"
+      ],
+      "before": "c02d08b2cbf667ec507fbefa067ea0ce0982c9cf829993eebe3c918741f34bac",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R12_verify.js",
+          "exit": 0,
+          "stdout": "5fdf721ba092bcf60c6d0d3927834ece3992b572d56806cefbb91d4b19bee180",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 10,
+      "restore": null,
+      "final": "5ce6161a7f610cd645e54c49ad70e1c6f1761147ea466fca44756b84014ab6aa",
+      "changed": [
+        "R12_final_audit.json"
+      ],
+      "finalAudit": "94c329a4b48e78b7237926305eccffbd6aa63932fd55c34a1bada6eacba2bbc4",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 0,
+      "archive": {
+        "zipSHA256": "77e3ed5fef06687b6eaae9beb8dbcaba2caadd43ac4f0c73d13c5724b08084ea",
+        "count": 32,
+        "different": [
+          "R12_final_audit.json"
+        ],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "原包与目录仅R12_final_audit.json不同，节点版本、时间及目录版多列report.js指纹。"
+    },
+    {
+      "study": "R13",
+      "entry": [
+        "R13_verify.js"
+      ],
+      "before": "cc61f6bdabce0a4decf4b39d2052d985a253b8ce81b55741a5c4b01900367fc9",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R13_verify.js",
+          "exit": 0,
+          "stdout": "3c6a190778f41c04bbd5b8be3b228ffb68870116303ea3f72b29956e1c7adfbb",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 11,
+      "restore": null,
+      "final": "b2d2d590ac499ef1ecef4ade381631f101692812f09236b4ee9cbe49ae4cf6ad",
+      "changed": [
+        "R13_final_audit.json"
+      ],
+      "finalAudit": "6135120a842e74a226b44e02dd2837eb4635549fe2aeace0aa589c7a0b4edad0",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "未单列恢复退出码",
+      "manifestCount": 33,
+      "archive": {
+        "zipSHA256": "a01209b9eeea52def5cfcfa034d46b3cfc873f8394921bee9c516d3e96b8d58b",
+        "count": 34,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R13-A",
+      "entry": [
+        "R13A_verify.js"
+      ],
+      "before": "72fd86b4ef287b8800bed27b5fd82b6af4fec2a0fb33e9e3d17049b5f96e8ebf",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R13A_verify.js",
+          "exit": 0,
+          "stdout": "f0557f29d460ac9708f4909bd8593ae2a5f4f8260318df2a6d39a41231b1ef0f",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 34,
+      "restore": 0,
+      "final": "210473c0cb0aea05b70f7718da43e40ab214a5629a09d1149e96c74d1cbf0b03",
+      "changed": [
+        "R13A_change_log.json",
+        "R13A_final_audit.json",
+        "R13A_input_audit.json"
+      ],
+      "failedCases": [],
+      "finalAudit": "620c616a48db21b3781166167bffe4c83c50418ed26469baf3510f1c5ea3cd7b",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 22,
+      "archive": {
+        "zipSHA256": "7fa21e315cd5dceca926e4015e5cb439e128437da315d24831f2a4355798474e",
+        "count": 23,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R14",
+      "entry": [
+        "R14_verify.js"
+      ],
+      "before": "59f6194bcb318499e2640d650d8caabc1815672e59c59807c9b97e7a93a91d7b",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R14_verify.js",
+          "exit": 0,
+          "stdout": "aaca134609406ae577d3efa5a0427e184308625627d886d567a9a098160dfec2",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 25,
+      "restore": 0,
+      "final": "bea070141fbbebf46793a9c7312f9c38d97b14e13c54c110f5fcd5d43eda9ade",
+      "changed": [
+        "R14_final_audit.json"
+      ],
+      "finalAudit": "a4c5430734017ba0705646a1ac3f7a8f43ee0399f7aec3f708185fe3ec48704c",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 38,
+      "archive": {
+        "zipSHA256": "4e327e2fb47eddfd89e1db6b792aa5f4356331533627216657580c3513ea0a3c",
+        "count": 39,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R15",
+      "entry": [
+        "R15_verify.js"
+      ],
+      "before": "b0d6109301b4af667b2af61f9a49ea49ad145e36a38ffa6380584dc6636d5fd2",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R15_verify.js",
+          "exit": 0,
+          "stdout": "fba1735d6b91862ae8fd4909139aa7a2f8a24f01fc941ec6f326d77586782191",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 26,
+      "restore": 0,
+      "final": "8392826aec6813341fe995e5e406769ae4d8a9bac17b320d7f5fa0e49b689a4d",
+      "changed": [
+        "R15_final_audit.json"
+      ],
+      "failedCases": [],
+      "finalAudit": "a02617601e2f489e758a992f41078e9c663208d86ce0e0b7c3690cb54e16d63b",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 29,
+      "archive": {
+        "zipSHA256": "7272b25ef8e0ccbe66568440debb404356b520d616e1bb3cba3f77281d2a4650",
+        "count": 30,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R16",
+      "entry": [
+        "R16_verify.js"
+      ],
+      "before": "9568f694d42eb975d2ea1db45d9f5107a82f44f64ce601f36bd887403992a9ed",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R16_verify.js",
+          "exit": 0,
+          "stdout": "f602303e405ee9bbfdbfda11870f626046e653d3c657daf111e299fe2c937176",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 29,
+      "restore": 0,
+      "final": "78f6a2ff1fe5f24efe444f7bd80e1f583968d1895bb9b10968a2d1523c14456b",
+      "changed": [
+        "R16_final_audit.json"
+      ],
+      "failedCases": [],
+      "finalAudit": "8e03409333eda1507ef5d94b35de748653176662335658e14d16ff5794c10e73",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 30,
+      "archive": {
+        "zipSHA256": "d98b74cce78632b2b3eb444c3bd5a57003d4ba28fcf4fd294c0108ef1f26c961",
+        "count": 31,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R17",
+      "entry": [
+        "R17_verify.js",
+        "inject.js"
+      ],
+      "before": "04610a45fa3d1f372dc916e8c95b402b24443806dfec767f311708f890ac0ad4",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R17_verify.js",
+          "exit": 0,
+          "stdout": "3cd8103ba8935161cddc81985e061a83c5b61dcc2cc00a2cca775b0f69b578d9",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        },
+        {
+          "file": "inject.js",
+          "exit": 0,
+          "stdout": "2dd7f3cf5fa6d2f5893202863fb1c782aa072a756b4a4afea7cf895e0cb21798",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 13,
+      "restore": 0,
+      "final": "04610a45fa3d1f372dc916e8c95b402b24443806dfec767f311708f890ac0ad4",
+      "changed": [],
+      "finalAudit": null,
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 21,
+      "archive": {
+        "zipSHA256": "1e92b3b07c657d427e371f827affc82ec0b4e30230639ee956f762cb946d2dda",
+        "count": 22,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R18",
+      "entry": [
+        "R18_独立验收程序.js",
+        "R18_异常注入程序.js",
+        "终验.js"
+      ],
+      "before": "716102311afd0ea7e94a8d8591cff1dd6f4cb3d87a71266d4d31d728eafa7c4a",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R18_独立验收程序.js",
+          "exit": 0,
+          "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        },
+        {
+          "file": "R18_异常注入程序.js",
+          "exit": 0,
+          "stdout": "2486e525a88a0bdc396420ab3be9c0a9035f9215a3b0d79f4ff0ab58bbf9fa0f",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        },
+        {
+          "file": "终验.js",
+          "exit": 0,
+          "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 20,
+      "restore": 0,
+      "final": "716102311afd0ea7e94a8d8591cff1dd6f4cb3d87a71266d4d31d728eafa7c4a",
+      "changed": [],
+      "finalAudit": "0da668c2ade3e8dd1e3104073faab1bf6d6b176068fb3c6ec5fb55ab210b1f3a",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 25,
+      "archive": {
+        "zipSHA256": "ffe15e33e5a712d80641a1a2468d17ffc62a1af0db496fd833a3f858983fd72f",
+        "count": 26,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R19",
+      "entry": [
+        "R19_独立验收程序.js",
+        "R19_异常注入程序.js",
+        "终验.js"
+      ],
+      "before": "ffbbf26d389a6ee6c81ab9b52a25e5ffde7e4e5458f18569ce991ae509ba83ea",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R19_独立验收程序.js",
+          "exit": 0,
+          "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        },
+        {
+          "file": "R19_异常注入程序.js",
+          "exit": 0,
+          "stdout": "a5dfd06de4d779984add25d5a1a36782cf24a8423945b50903069261a3b83063",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        },
+        {
+          "file": "终验.js",
+          "exit": 0,
+          "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 16,
+      "restore": 0,
+      "final": "ffbbf26d389a6ee6c81ab9b52a25e5ffde7e4e5458f18569ce991ae509ba83ea",
+      "changed": [],
+      "finalAudit": "7f2240ca16c212c6f593eb3ee4a44ecf4ebd8ac8f13b502d0702e5c0ee3a2188",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 25,
+      "archive": {
+        "zipSHA256": "510491fdaff4921fb8aca50d4cc02a8d6fd94f520e164d42d602f09a90d6bc3f",
+        "count": 26,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R19-A",
+      "entry": [
+        "R19_独立验收程序.js",
+        "R19_异常注入程序.js"
+      ],
+      "before": "c99ea802e4b0c7c68db8a76c818a3199f20c3f2f364a9c6e46a1b0df74868109",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R19_独立验收程序.js",
+          "exit": 0,
+          "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        },
+        {
+          "file": "R19_异常注入程序.js",
+          "exit": 0,
+          "stdout": "a646d54488fadc8148be08d087d09badb26bba17c204db07bd9e8aad0694487b",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 30,
+      "restore": 0,
+      "final": "c99ea802e4b0c7c68db8a76c818a3199f20c3f2f364a9c6e46a1b0df74868109",
+      "changed": [],
+      "finalAudit": "4a5ca70ce54d52133da01c0989f80dbdf4677545c7aa78b106df37736f050440",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 25,
+      "archive": {
+        "zipSHA256": "984d0be002d1fbf5a14571c3cc08a87b3879aec10546f13a398788a1e1eb312d",
+        "count": 26,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行正式独立验收和30项负测，归档终验未运行。"
+    },
+    {
+      "study": "R20",
+      "entry": [
+        "R20_终验.js"
+      ],
+      "before": "b66539246aa08e9b3fdc03ab754cd6bfb6233dec6bddfb860f83a4cdcc5fa86f",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R20_终验.js",
+          "exit": 0,
+          "stdout": "aa56a6be5df2773745b0fe9003a353d53c578dd5adbdfe1d06b69040a22c2415",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 20,
+      "restore": 0,
+      "final": "b66539246aa08e9b3fdc03ab754cd6bfb6233dec6bddfb860f83a4cdcc5fa86f",
+      "changed": [],
+      "finalAudit": "a8d963077a0b095b563704f24af0d21376820fef147bf8bc806787f15f1ccf4c",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 22,
+      "archive": {
+        "zipSHA256": "b79cd9e5b0e48f3f06ad8b090dae6be445e9de25b76dac4f082d296e82e7a41e",
+        "count": 23,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    },
+    {
+      "study": "R21",
+      "entry": [
+        "R21_终验.js"
+      ],
+      "before": "99d95d177df1998bfde071c32ff03462df4621e5e8e61e5af747c9a6c8c44ee2",
+      "node": "v24.16.0",
+      "steps": [
+        {
+          "file": "R21_终验.js",
+          "exit": 0,
+          "stdout": "ade992da8f5c7c4fc655e5d55ddf0d2fd509a52ccfdcaa932443fc6c2edb7403",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "error": null
+        }
+      ],
+      "exit": 0,
+      "tests": 20,
+      "restore": 0,
+      "final": "99d95d177df1998bfde071c32ff03462df4621e5e8e61e5af747c9a6c8c44ee2",
+      "changed": [],
+      "finalAudit": "487f39c8e6f59780021089a9072c09746bccaecc6b1a98e71c95df3fdf957692",
+      "state": "PASS",
+      "archivedChecks": null,
+      "testScope": "原程序负测",
+      "restoreStatus": "恢复退出0",
+      "manifestCount": 22,
+      "archive": {
+        "zipSHA256": "7f526731ad08ad6778fbf3cfd292cf495cd40051ba4206563ad217fccc9c30e4",
+        "count": 23,
+        "different": [],
+        "missing": []
+      },
+      "unchanged": true,
+      "note": "仅执行校验，不以复现替代统筹结论。"
+    }
+  ]
+}

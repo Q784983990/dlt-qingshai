@@ -1,0 +1,530 @@
+{
+  "all": {
+    "K1": {
+      "exposures": 722,
+      "hits": 112,
+      "expected": 103.14285714285714,
+      "rate": 0.15512465373961218,
+      "exposure": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 608,
+        "denom": 722,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          602,
+          844
+        ],
+        "effMean": 727.676,
+        "mean": {
+          "point": 0.15512465373961218,
+          "bootstrapMean": 0.1533407782284354,
+          "ci95": [
+            0.12564766839378239,
+            0.1825503355704698
+          ]
+        }
+      },
+      "window": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 608,
+        "denom": 608,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          519,
+          698
+        ],
+        "effMean": 613.5178,
+        "mean": {
+          "point": 0.14542214912280702,
+          "bootstrapMean": 0.14399184696909922,
+          "ci95": [
+            0.11759868421052637,
+            0.17175467546754675
+          ]
+        },
+        "sum": {
+          "point": 88.41666666666667,
+          "bootstrapMean": 88.28070833333334,
+          "ci95": [
+            72.08333333333336,
+            104.91666666666667
+          ]
+        },
+        "degenerate": false,
+        "p": 0.8524147585241476
+      }
+    },
+    "K2": {
+      "exposures": 904,
+      "hits": 134,
+      "expected": 129.14285714285714,
+      "rate": 0.14823008849557523,
+      "exposure": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 404,
+        "denom": 904,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          733,
+          1089
+        ],
+        "effMean": 898.378,
+        "mean": {
+          "point": 0.14823008849557523,
+          "bootstrapMean": 0.1496830046470282,
+          "ci95": [
+            0.12599318955732122,
+            0.17474633596392333
+          ]
+        }
+      },
+      "window": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 404,
+        "denom": 404,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          325,
+          488
+        ],
+        "effMean": 402.2764,
+        "mean": {
+          "point": 0.14665841584158418,
+          "bootstrapMean": 0.14792585195598704,
+          "ci95": [
+            0.12346437346437346,
+            0.1737249544626594
+          ]
+        },
+        "sum": {
+          "point": 59.25000000000001,
+          "bootstrapMean": 59.4862583333336,
+          "ci95": [
+            48.41666666666667,
+            71.33333333333334
+          ]
+        },
+        "degenerate": false,
+        "p": 0.7682231776822318
+      }
+    },
+    "K3": {
+      "exposures": 5547,
+      "hits": 846,
+      "expected": 792.4285714285714,
+      "rate": 0.15251487290427257,
+      "exposure": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 1470,
+        "denom": 5547,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          5308,
+          5758
+        ],
+        "effMean": 5547.8723,
+        "mean": {
+          "point": 0.15251487290427257,
+          "bootstrapMean": 0.15216497474848034,
+          "ci95": [
+            0.14430785676109031,
+            0.16057866184448463
+          ]
+        }
+      },
+      "window": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 1470,
+        "denom": 1470,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          1452,
+          1485
+        ],
+        "effMean": 1471.0353,
+        "mean": {
+          "point": 0.15316083576287678,
+          "bootstrapMean": 0.15292934074292822,
+          "ci95": [
+            0.14399177754038409,
+            0.1622967282150958
+          ]
+        },
+        "sum": {
+          "point": 225.14642857142888,
+          "bootstrapMean": 224.9656855952384,
+          "ci95": [
+            211.6666666666672,
+            238.92142857142883
+          ]
+        },
+        "degenerate": false,
+        "p": 0.0282971702829717
+      }
+    }
+  },
+  "early": {
+    "K1": {
+      "exposures": 333,
+      "hits": 52,
+      "expected": 47.57142857142857,
+      "rate": 0.15615615615615616,
+      "exposure": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 287,
+        "denom": 333,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          277,
+          398
+        ],
+        "effMean": 334.4357,
+        "mean": {
+          "point": 0.15615615615615616,
+          "bootstrapMean": 0.15589210154992258,
+          "ci95": [
+            0.11461318051575932,
+            0.2
+          ]
+        }
+      },
+      "window": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 287,
+        "denom": 287,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          243,
+          338
+        ],
+        "effMean": 289.2278,
+        "mean": {
+          "point": 0.14401858304297327,
+          "bootstrapMean": 0.14438009989170553,
+          "ci95": [
+            0.10390295358649787,
+            0.1871345029239766
+          ]
+        },
+        "sum": {
+          "point": 41.33333333333333,
+          "bootstrapMean": 41.66799999999974,
+          "ci95": [
+            30.666666666666664,
+            53.16666666666666
+          ]
+        },
+        "degenerate": false,
+        "p": 0.9554044595540446
+      }
+    },
+    "K2": {
+      "exposures": 459,
+      "hits": 64,
+      "expected": 65.57142857142857,
+      "rate": 0.1394335511982571,
+      "exposure": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 196,
+        "denom": 459,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          332,
+          614
+        ],
+        "effMean": 456.3609,
+        "mean": {
+          "point": 0.1394335511982571,
+          "bootstrapMean": 0.1420970329557334,
+          "ci95": [
+            0.10904872389791183,
+            0.17745302713987474
+          ]
+        }
+      },
+      "window": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 196,
+        "denom": 196,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          140,
+          258
+        ],
+        "effMean": 195.4341,
+        "mean": {
+          "point": 0.13477891156462585,
+          "bootstrapMean": 0.13792710619107232,
+          "ci95": [
+            0.10576923076923077,
+            0.17314814814814816
+          ]
+        },
+        "sum": {
+          "point": 26.416666666666668,
+          "bootstrapMean": 26.944783333332936,
+          "ci95": [
+            19.916666666666668,
+            35
+          ]
+        },
+        "degenerate": false,
+        "p": 0.6464353564643536
+      }
+    },
+    "K3": {
+      "exposures": 2783,
+      "hits": 406,
+      "expected": 397.57142857142856,
+      "rate": 0.14588573481854114,
+      "exposure": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 731,
+        "denom": 2783,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          2605,
+          2929
+        ],
+        "effMean": 2779.8758,
+        "mean": {
+          "point": 0.14588573481854114,
+          "bootstrapMean": 0.1444220939091403,
+          "ci95": [
+            0.1342281879194631,
+            0.1545945945945946
+          ]
+        }
+      },
+      "window": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 731,
+        "denom": 731,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          718,
+          740
+        ],
+        "effMean": 731.3671,
+        "mean": {
+          "point": 0.14837469871669615,
+          "bootstrapMean": 0.14688928163151943,
+          "ci95": [
+            0.13363054412437142,
+            0.16066434692957043
+          ]
+        },
+        "sum": {
+          "point": 108.46190476190488,
+          "bootstrapMean": 107.43497238095216,
+          "ci95": [
+            97.48333333333342,
+            117.74047619047633
+          ]
+        },
+        "degenerate": false,
+        "p": 0.44385561443855615
+      }
+    }
+  },
+  "late": {
+    "K1": {
+      "exposures": 389,
+      "hits": 60,
+      "expected": 55.57142857142857,
+      "rate": 0.15424164524421594,
+      "exposure": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 321,
+        "denom": 389,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          299,
+          489
+        ],
+        "effMean": 389.9369,
+        "mean": {
+          "point": 0.15424164524421594,
+          "bootstrapMean": 0.1541307660518688,
+          "ci95": [
+            0.116991643454039,
+            0.19230769230769232
+          ]
+        }
+      },
+      "window": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 321,
+        "denom": 321,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          259,
+          382
+        ],
+        "effMean": 320.6826,
+        "mean": {
+          "point": 0.14667705088265837,
+          "bootstrapMean": 0.14687590789794427,
+          "ci95": [
+            0.11128364389233955,
+            0.18392664509169362
+          ]
+        },
+        "sum": {
+          "point": 47.083333333333336,
+          "bootstrapMean": 47.080899999999914,
+          "ci95": [
+            35.16666666666667,
+            59.333333333333336
+          ]
+        },
+        "degenerate": false,
+        "p": 0.8324167583241676
+      }
+    },
+    "K2": {
+      "exposures": 445,
+      "hits": 70,
+      "expected": 63.57142857142857,
+      "rate": 0.15730337078651685,
+      "exposure": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 208,
+        "denom": 445,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          332,
+          573
+        ],
+        "effMean": 436.1213,
+        "mean": {
+          "point": 0.15730337078651685,
+          "bootstrapMean": 0.15727510704898418,
+          "ci95": [
+            0.1223021582733813,
+            0.19548872180451127
+          ]
+        }
+      },
+      "window": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 208,
+        "denom": 208,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          153,
+          272
+        ],
+        "effMean": 204.6915,
+        "mean": {
+          "point": 0.15785256410256407,
+          "bootstrapMean": 0.15715897467753448,
+          "ci95": [
+            0.11989795918367345,
+            0.1972361809045226
+          ]
+        },
+        "sum": {
+          "point": 32.83333333333333,
+          "bootstrapMean": 32.1368750000002,
+          "ci95": [
+            23.833333333333332,
+            40.91666666666667
+          ]
+        },
+        "degenerate": false,
+        "p": 0.44645535446455353
+      }
+    },
+    "K3": {
+      "exposures": 2764,
+      "hits": 440,
+      "expected": 394.85714285714283,
+      "rate": 0.15918958031837915,
+      "exposure": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 739,
+        "denom": 2764,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          2643,
+          2895
+        ],
+        "effMean": 2770.2814,
+        "mean": {
+          "point": 0.15918958031837915,
+          "bootstrapMean": 0.15778476915895082,
+          "ci95": [
+            0.14640287769784172,
+            0.169601149838304
+          ]
+        }
+      },
+      "window": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 739,
+        "denom": 739,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          729,
+          749
+        ],
+        "effMean": 740.506,
+        "mean": {
+          "point": 0.15789516077066826,
+          "bootstrapMean": 0.15660642723489346,
+          "ci95": [
+            0.14575953022718535,
+            0.16782971996386636
+          ]
+        },
+        "sum": {
+          "point": 116.68452380952385,
+          "bootstrapMean": 115.9682294047616,
+          "ci95": [
+            107.94285714285725,
+            124.30000000000003
+          ]
+        },
+        "degenerate": false,
+        "p": 0.006799320067993201
+      }
+    }
+  }
+}

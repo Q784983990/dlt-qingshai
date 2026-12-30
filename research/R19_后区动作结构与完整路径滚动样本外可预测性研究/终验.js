@@ -1,0 +1,5 @@
+const {eq,assert,get,put,sha,file}=require('./io')
+require('child_process').execFileSync(process.execPath,['R19_独立验收程序.js'],{stdio:'inherit'})
+let {normal,restored,log}=get('异常注入结果'),t=get('统计检验')
+eq([normal,restored,log.length],[0,0,16]);assert(log.every(x=>x.actual===x.expected&&x.exit===2&&x.blocked))
+put('最终验收结果',{status:'PASS',plan:sha(file('研究计划.json')),verifier:sha(file('独立验收程序.js')),normal,restored,blocked:16,failed:0,history:1490,rolling:1457,alternating:726,tests:t.length,holmRejected:t.filter(x=>x.reject).length,primary:t.filter(x=>['A.S','A.P'].includes(x.id)),scope:'R19 historical replay only'})

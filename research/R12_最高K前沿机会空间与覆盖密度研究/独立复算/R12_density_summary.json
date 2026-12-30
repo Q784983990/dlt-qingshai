@@ -1,0 +1,504 @@
+{
+  "groups": {
+    "all": {
+      "total": {
+        "windows": 101,
+        "success": 25,
+        "failed": 76,
+        "sumS": 22.42426575644334,
+        "expected": 22.42426575644334,
+        "difference": 2.57573424355666
+      },
+      "J_upper": {
+        "1": {
+          "windows": 34,
+          "success": 3,
+          "failed": 31,
+          "sumS": 1.7862676342753439,
+          "expected": 1.7862676342753439,
+          "difference": 1.2137323657246561
+        },
+        "3": {
+          "windows": 29,
+          "success": 1,
+          "failed": 28,
+          "sumS": 3.5536013460634885,
+          "expected": 3.5536013460634885,
+          "difference": -2.5536013460634885
+        },
+        "5": {
+          "windows": 9,
+          "success": 3,
+          "failed": 6,
+          "sumS": 2.1122444858950447,
+          "expected": 2.1122444858950447,
+          "difference": 0.8877555141049553
+        },
+        "10": {
+          "windows": 16,
+          "success": 8,
+          "failed": 8,
+          "sumS": 6.295917605354099,
+          "expected": 6.295917605354099,
+          "difference": 1.7040823946459014
+        },
+        "Infinity": {
+          "windows": 13,
+          "success": 10,
+          "failed": 3,
+          "sumS": 8.676234684855375,
+          "expected": 8.676234684855375,
+          "difference": 1.323765315144625
+        }
+      },
+      "s_upper": {
+        "1": {
+          "windows": 13,
+          "success": 8,
+          "failed": 5,
+          "sumS": 9.338667319270767,
+          "expected": 9.338667319270767,
+          "difference": -1.3386673192707672
+        },
+        "0.05": {
+          "windows": 19,
+          "success": 1,
+          "failed": 18,
+          "sumS": 0.7096941965331753,
+          "expected": 0.7096941965331753,
+          "difference": 0.29030580346682466
+        },
+        "0.1": {
+          "windows": 24,
+          "success": 2,
+          "failed": 22,
+          "sumS": 1.7205972488983323,
+          "expected": 1.7205972488983323,
+          "difference": 0.2794027511016677
+        },
+        "0.25": {
+          "windows": 27,
+          "success": 5,
+          "failed": 22,
+          "sumS": 4.130239119699342,
+          "expected": 4.130239119699342,
+          "difference": 0.8697608803006576
+        },
+        "0.5": {
+          "windows": 18,
+          "success": 9,
+          "failed": 9,
+          "sumS": 6.525067872041731,
+          "expected": 6.525067872041731,
+          "difference": 2.474932127958269
+        }
+      },
+      "allPools": {
+        "windows": 2,
+        "success": 2,
+        "failed": 0,
+        "sumS": 2,
+        "expected": 2,
+        "difference": 0
+      }
+    },
+    "G41": {
+      "total": {
+        "windows": 76,
+        "success": 0,
+        "failed": 76,
+        "sumS": 11.909498647481827,
+        "expected": 11.909498647481827,
+        "difference": -11.909498647481827
+      },
+      "J_upper": {
+        "1": {
+          "windows": 31,
+          "success": 0,
+          "failed": 31,
+          "sumS": 1.5848024328101424,
+          "expected": 1.5848024328101424,
+          "difference": -1.5848024328101424
+        },
+        "3": {
+          "windows": 28,
+          "success": 0,
+          "failed": 28,
+          "sumS": 3.4202680127301544,
+          "expected": 3.4202680127301544,
+          "difference": -3.4202680127301544
+        },
+        "5": {
+          "windows": 6,
+          "success": 0,
+          "failed": 6,
+          "sumS": 1.2883314424167835,
+          "expected": 1.2883314424167835,
+          "difference": -1.2883314424167835
+        },
+        "10": {
+          "windows": 8,
+          "success": 0,
+          "failed": 8,
+          "sumS": 3.49171252307155,
+          "expected": 3.49171252307155,
+          "difference": -3.49171252307155
+        },
+        "Infinity": {
+          "windows": 3,
+          "success": 0,
+          "failed": 3,
+          "sumS": 2.124384236453202,
+          "expected": 2.124384236453202,
+          "difference": -2.124384236453202
+        }
+      },
+      "s_upper": {
+        "1": {
+          "windows": 5,
+          "success": 0,
+          "failed": 5,
+          "sumS": 3.454054566123532,
+          "expected": 3.454054566123532,
+          "difference": -3.454054566123532
+        },
+        "0.05": {
+          "windows": 18,
+          "success": 0,
+          "failed": 18,
+          "sumS": 0.6620751489141277,
+          "expected": 0.6620751489141277,
+          "difference": -0.6620751489141277
+        },
+        "0.1": {
+          "windows": 22,
+          "success": 0,
+          "failed": 22,
+          "sumS": 1.5667510950521786,
+          "expected": 1.5667510950521786,
+          "difference": -1.5667510950521786
+        },
+        "0.25": {
+          "windows": 22,
+          "success": 0,
+          "failed": 22,
+          "sumS": 3.132300102195108,
+          "expected": 3.132300102195108,
+          "difference": -3.132300102195108
+        },
+        "0.5": {
+          "windows": 9,
+          "success": 0,
+          "failed": 9,
+          "sumS": 3.0943177351968854,
+          "expected": 3.0943177351968854,
+          "difference": -3.0943177351968854
+        }
+      },
+      "allPools": {
+        "windows": 0,
+        "success": 0,
+        "failed": 0,
+        "sumS": 0,
+        "expected": 0,
+        "difference": 0
+      }
+    },
+    "G42": {
+      "total": {
+        "windows": 23,
+        "success": 23,
+        "failed": 0,
+        "sumS": 8.514767108961516,
+        "expected": 8.514767108961516,
+        "difference": 14.485232891038484
+      },
+      "J_upper": {
+        "1": {
+          "windows": 3,
+          "success": 3,
+          "failed": 0,
+          "sumS": 0.20146520146520147,
+          "expected": 0.20146520146520147,
+          "difference": 2.7985347985347984
+        },
+        "3": {
+          "windows": 1,
+          "success": 1,
+          "failed": 0,
+          "sumS": 0.13333333333333333,
+          "expected": 0.13333333333333333,
+          "difference": 0.8666666666666667
+        },
+        "5": {
+          "windows": 3,
+          "success": 3,
+          "failed": 0,
+          "sumS": 0.8239130434782609,
+          "expected": 0.8239130434782609,
+          "difference": 2.176086956521739
+        },
+        "10": {
+          "windows": 8,
+          "success": 8,
+          "failed": 0,
+          "sumS": 2.804205082282549,
+          "expected": 2.804205082282549,
+          "difference": 5.195794917717452
+        },
+        "Infinity": {
+          "windows": 8,
+          "success": 8,
+          "failed": 0,
+          "sumS": 4.551850448402173,
+          "expected": 4.551850448402173,
+          "difference": 3.448149551597827
+        }
+      },
+      "s_upper": {
+        "1": {
+          "windows": 6,
+          "success": 6,
+          "failed": 0,
+          "sumS": 3.884612753147236,
+          "expected": 3.884612753147236,
+          "difference": 2.115387246852764
+        },
+        "0.05": {
+          "windows": 1,
+          "success": 1,
+          "failed": 0,
+          "sumS": 0.047619047619047616,
+          "expected": 0.047619047619047616,
+          "difference": 0.9523809523809523
+        },
+        "0.1": {
+          "windows": 2,
+          "success": 2,
+          "failed": 0,
+          "sumS": 0.15384615384615385,
+          "expected": 0.15384615384615385,
+          "difference": 1.8461538461538463
+        },
+        "0.25": {
+          "windows": 5,
+          "success": 5,
+          "failed": 0,
+          "sumS": 0.9979390175042349,
+          "expected": 0.9979390175042349,
+          "difference": 4.002060982495765
+        },
+        "0.5": {
+          "windows": 9,
+          "success": 9,
+          "failed": 0,
+          "sumS": 3.430750136844845,
+          "expected": 3.430750136844845,
+          "difference": 5.5692498631551555
+        }
+      },
+      "allPools": {
+        "windows": 0,
+        "success": 0,
+        "failed": 0,
+        "sumS": 0,
+        "expected": 0,
+        "difference": 0
+      }
+    },
+    "G43": {
+      "total": {
+        "windows": 2,
+        "success": 2,
+        "failed": 0,
+        "sumS": 2,
+        "expected": 2,
+        "difference": 0
+      },
+      "J_upper": {
+        "1": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        },
+        "3": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        },
+        "5": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        },
+        "10": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        },
+        "Infinity": {
+          "windows": 2,
+          "success": 2,
+          "failed": 0,
+          "sumS": 2,
+          "expected": 2,
+          "difference": 0
+        }
+      },
+      "s_upper": {
+        "1": {
+          "windows": 2,
+          "success": 2,
+          "failed": 0,
+          "sumS": 2,
+          "expected": 2,
+          "difference": 0
+        },
+        "0.05": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        },
+        "0.1": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        },
+        "0.25": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        },
+        "0.5": {
+          "windows": 0,
+          "success": 0,
+          "failed": 0,
+          "sumS": 0,
+          "expected": 0,
+          "difference": 0
+        }
+      },
+      "allPools": {
+        "windows": 2,
+        "success": 2,
+        "failed": 0,
+        "sumS": 2,
+        "expected": 2,
+        "difference": 0
+      }
+    }
+  },
+  "conditional": {
+    "all": {
+      "4": {
+        "J": {
+          "sum": 472,
+          "mean": 4.673267326732673
+        },
+        "d": {
+          "sum": 17.76954260505837,
+          "mean": 0.17593606539661752
+        },
+        "s": {
+          "sum": 22.42426575644334,
+          "mean": 0.22202243323211227
+        }
+      },
+      "5": {
+        "J": {
+          "sum": 9,
+          "mean": 1.2857142857142858
+        },
+        "d": {
+          "sum": 0.7437903729020141,
+          "mean": 0.10625576755743059
+        },
+        "s": {
+          "sum": 0.42726198666601145,
+          "mean": 0.061037426666573066
+        }
+      }
+    },
+    "early": {
+      "4": {
+        "J": {
+          "sum": 172,
+          "mean": 4.777777777777778
+        },
+        "d": {
+          "sum": 6.249696461039667,
+          "mean": 0.17360267947332408
+        },
+        "s": {
+          "sum": 7.910160436725556,
+          "mean": 0.2197266787979321
+        }
+      },
+      "5": {
+        "J": {
+          "sum": 2,
+          "mean": 1
+        },
+        "d": {
+          "sum": 0.19236489104562984,
+          "mean": 0.09618244552281492
+        },
+        "s": {
+          "sum": 0.09821428571428571,
+          "mean": 0.049107142857142856
+        }
+      }
+    },
+    "late": {
+      "4": {
+        "J": {
+          "sum": 300,
+          "mean": 4.615384615384615
+        },
+        "d": {
+          "sum": 11.519846144018704,
+          "mean": 0.17722840221567238
+        },
+        "s": {
+          "sum": 14.514105319717787,
+          "mean": 0.22329392799565825
+        }
+      },
+      "5": {
+        "J": {
+          "sum": 7,
+          "mean": 1.4
+        },
+        "d": {
+          "sum": 0.5514254818563842,
+          "mean": 0.11028509637127684
+        },
+        "s": {
+          "sum": 0.32904770095172575,
+          "mean": 0.06580954019034516
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "study": "R15",
+  "entry": [
+    "R15_verify.js"
+  ],
+  "before": "b0d6109301b4af667b2af61f9a49ea49ad145e36a38ffa6380584dc6636d5fd2",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R15_verify.js",
+      "exit": 0,
+      "stdout": "fba1735d6b91862ae8fd4909139aa7a2f8a24f01fc941ec6f326d77586782191",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 26,
+  "restore": 0,
+  "final": "8392826aec6813341fe995e5e406769ae4d8a9bac17b320d7f5fa0e49b689a4d",
+  "changed": [
+    "R15_final_audit.json"
+  ],
+  "failedCases": [],
+  "finalAudit": "a02617601e2f489e758a992f41078e9c663208d86ce0e0b7c3690cb54e16d63b",
+  "state": "PASS"
+}

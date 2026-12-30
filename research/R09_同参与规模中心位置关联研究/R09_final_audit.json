@@ -1,0 +1,106 @@
+{
+  "normalPassed": true,
+  "injectionTests": [
+    {
+      "name": "T1 交换同一组合两个角色",
+      "changed": true,
+      "expectedCode": "E_DETAIL_RECON",
+      "actualCode": "E_DETAIL_RECON",
+      "caught": true,
+      "passed": true,
+      "error": "明细与重建不一致 17001|0|1"
+    },
+    {
+      "name": "T2 交换两个历史期号",
+      "changed": true,
+      "expectedCode": "E_WIN_ORDER",
+      "actualCode": "E_WIN_ORDER",
+      "caught": true,
+      "passed": true,
+      "error": "逐期期号顺序错误"
+    },
+    {
+      "name": "T3 修改参与次数",
+      "changed": true,
+      "expectedCode": "E_DETAIL_RECON",
+      "actualCode": "E_DETAIL_RECON",
+      "caught": true,
+      "passed": true,
+      "error": "明细与重建不一致 17001|0|1"
+    },
+    {
+      "name": "T4 修改档内位置",
+      "changed": true,
+      "expectedCode": "E_DETAIL_RECON",
+      "actualCode": "E_DETAIL_RECON",
+      "caught": true,
+      "passed": true,
+      "error": "明细与重建不一致 17001|0|1"
+    },
+    {
+      "name": "T5 颠倒内外方向",
+      "changed": true,
+      "expectedCode": "E_PAIR_L",
+      "actualCode": "E_PAIR_L",
+      "caught": true,
+      "passed": true,
+      "error": "中心距离错误"
+    },
+    {
+      "name": "T6 删除有效号码对",
+      "changed": true,
+      "expectedCode": "E_PAIRS",
+      "actualCode": "E_PAIRS",
+      "caught": true,
+      "passed": true,
+      "error": "号码对数量错误"
+    },
+    {
+      "name": "T7 重复号码对",
+      "changed": true,
+      "expectedCode": "E_PAIR_DUP",
+      "actualCode": "E_PAIR_DUP",
+      "caught": true,
+      "passed": true,
+      "error": "重复号码对 17001|0|1|4"
+    },
+    {
+      "name": "T8 不可比较窗口null改0",
+      "changed": true,
+      "expectedCode": "E_NULL",
+      "actualCode": "E_NULL",
+      "caught": true,
+      "passed": true,
+      "error": "空窗D_t应为null"
+    },
+    {
+      "name": "T9 改变配对实际命中结果",
+      "changed": true,
+      "expectedCode": "E_PAIR_CSAME",
+      "actualCode": "E_PAIR_CSAME",
+      "caught": true,
+      "passed": true,
+      "error": "中心距离分类错误"
+    },
+    {
+      "name": "T10 同参与改不同参与",
+      "changed": true,
+      "expectedCode": "E_PAIR_EQ",
+      "actualCode": "E_PAIR_EQ",
+      "caught": true,
+      "passed": true,
+      "error": "参与次数不同"
+    }
+  ],
+  "allPassed": true,
+  "environment": {
+    "node": "v24.16.0",
+    "platform": "win32"
+  },
+  "checks": {
+    "slots": 6090975,
+    "details": 27475,
+    "pairs": 46925,
+    "perwindow": 1490
+  }
+}

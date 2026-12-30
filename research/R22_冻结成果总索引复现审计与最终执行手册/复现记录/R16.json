@@ -1,0 +1,27 @@
+{
+  "study": "R16",
+  "entry": [
+    "R16_verify.js"
+  ],
+  "before": "9568f694d42eb975d2ea1db45d9f5107a82f44f64ce601f36bd887403992a9ed",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R16_verify.js",
+      "exit": 0,
+      "stdout": "f602303e405ee9bbfdbfda11870f626046e653d3c657daf111e299fe2c937176",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 29,
+  "restore": 0,
+  "final": "78f6a2ff1fe5f24efe444f7bd80e1f583968d1895bb9b10968a2d1523c14456b",
+  "changed": [
+    "R16_final_audit.json"
+  ],
+  "failedCases": [],
+  "finalAudit": "8e03409333eda1507ef5d94b35de748653176662335658e14d16ff5794c10e73",
+  "state": "PASS"
+}

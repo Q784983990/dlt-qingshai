@@ -1,0 +1,32 @@
+{
+  "study": "R17",
+  "entry": [
+    "R17_verify.js",
+    "inject.js"
+  ],
+  "before": "04610a45fa3d1f372dc916e8c95b402b24443806dfec767f311708f890ac0ad4",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R17_verify.js",
+      "exit": 0,
+      "stdout": "3cd8103ba8935161cddc81985e061a83c5b61dcc2cc00a2cca775b0f69b578d9",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    },
+    {
+      "file": "inject.js",
+      "exit": 0,
+      "stdout": "2dd7f3cf5fa6d2f5893202863fb1c782aa072a756b4a4afea7cf895e0cb21798",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 13,
+  "restore": 0,
+  "final": "04610a45fa3d1f372dc916e8c95b402b24443806dfec767f311708f890ac0ad4",
+  "changed": [],
+  "finalAudit": null,
+  "state": "PASS"
+}

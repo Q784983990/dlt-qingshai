@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "timeline": true,
+    "groups": true,
+    "structureHit": true,
+    "libraryHit": true,
+    "g1lib": true,
+    "g2lib": true,
+    "g1path": true,
+    "g2path": true,
+    "m0Totals": true,
+    "m2Totals": true,
+    "probSum": true
+  }
+}

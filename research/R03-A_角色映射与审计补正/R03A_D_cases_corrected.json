@@ -1,0 +1,529 @@
+[
+  {
+    "issue": "17012",
+    "model": "M0",
+    "pool": [
+      1,
+      4,
+      5,
+      12,
+      15,
+      22,
+      24,
+      26,
+      29
+    ],
+    "actualDraw": [
+      4,
+      5,
+      24,
+      26,
+      35
+    ],
+    "hitFour": [
+      4,
+      5,
+      24,
+      26
+    ],
+    "missed": 35,
+    "oldBand": 1,
+    "newBand": 0,
+    "actualRole": 5,
+    "rolesCanAssume": [
+      {
+        "role": 5,
+        "participation": 270,
+        "ratio": 0.15
+      }
+    ],
+    "poolSameRole": [
+      12,
+      22
+    ],
+    "actualY": {
+      "J1": true,
+      "J2": true,
+      "J3": true
+    },
+    "crossCheck": {
+      "r02aRole": 5,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "17039",
+    "model": "M0",
+    "pool": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      15,
+      17,
+      24,
+      26
+    ],
+    "actualDraw": [
+      5,
+      6,
+      14,
+      17,
+      26
+    ],
+    "hitFour": [
+      5,
+      6,
+      17,
+      26
+    ],
+    "missed": 14,
+    "oldBand": 2,
+    "newBand": 1,
+    "actualRole": 11,
+    "rolesCanAssume": [
+      {
+        "role": 11,
+        "participation": 84,
+        "ratio": 0.14285714285714285
+      }
+    ],
+    "poolSameRole": [
+      8,
+      15
+    ],
+    "actualY": {
+      "J1": true,
+      "J2": true,
+      "J3": true
+    },
+    "crossCheck": {
+      "r02aRole": 11,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "17039",
+    "model": "M2",
+    "pool": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      15,
+      17,
+      24,
+      26
+    ],
+    "actualDraw": [
+      5,
+      6,
+      14,
+      17,
+      26
+    ],
+    "hitFour": [
+      5,
+      6,
+      17,
+      26
+    ],
+    "missed": 14,
+    "oldBand": 2,
+    "newBand": 1,
+    "actualRole": 11,
+    "rolesCanAssume": [
+      {
+        "role": 11,
+        "participation": 84,
+        "ratio": 0.14285714285714285
+      }
+    ],
+    "poolSameRole": [
+      8,
+      15
+    ],
+    "actualY": {
+      "J1": true,
+      "J2": true,
+      "J3": true
+    },
+    "crossCheck": {
+      "r02aRole": 11,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "19067",
+    "model": "M0",
+    "pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      15,
+      16,
+      31
+    ],
+    "actualDraw": [
+      3,
+      8,
+      11,
+      15,
+      16
+    ],
+    "hitFour": [
+      3,
+      11,
+      15,
+      16
+    ],
+    "missed": 8,
+    "oldBand": 0,
+    "newBand": 0,
+    "actualRole": 0,
+    "rolesCanAssume": [
+      {
+        "role": 0,
+        "participation": 36,
+        "ratio": 0.2857142857142857
+      }
+    ],
+    "poolSameRole": [
+      1,
+      3,
+      4,
+      15,
+      16
+    ],
+    "actualY": {
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "crossCheck": {
+      "r02aRole": 0,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "19067",
+    "model": "M2",
+    "pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      15,
+      16,
+      31
+    ],
+    "actualDraw": [
+      3,
+      8,
+      11,
+      15,
+      16
+    ],
+    "hitFour": [
+      3,
+      11,
+      15,
+      16
+    ],
+    "missed": 8,
+    "oldBand": 0,
+    "newBand": 0,
+    "actualRole": 0,
+    "rolesCanAssume": [
+      {
+        "role": 0,
+        "participation": 36,
+        "ratio": 0.2857142857142857
+      }
+    ],
+    "poolSameRole": [
+      1,
+      3,
+      4,
+      15,
+      16
+    ],
+    "actualY": {
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "crossCheck": {
+      "r02aRole": 0,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "19121",
+    "model": "M0",
+    "pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      20,
+      21,
+      35
+    ],
+    "actualDraw": [
+      1,
+      2,
+      3,
+      7,
+      17
+    ],
+    "hitFour": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "missed": 17,
+    "oldBand": 0,
+    "newBand": 0,
+    "actualRole": 0,
+    "rolesCanAssume": [
+      {
+        "role": 0,
+        "participation": 701,
+        "ratio": 0.3611540443070582
+      }
+    ],
+    "poolSameRole": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "actualY": {
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "crossCheck": {
+      "r02aRole": 0,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "19121",
+    "model": "M2",
+    "pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      23,
+      28,
+      35
+    ],
+    "actualDraw": [
+      1,
+      2,
+      3,
+      7,
+      17
+    ],
+    "hitFour": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "missed": 17,
+    "oldBand": 0,
+    "newBand": 0,
+    "actualRole": 0,
+    "rolesCanAssume": [
+      {
+        "role": 0,
+        "participation": 701,
+        "ratio": 0.3611540443070582
+      }
+    ],
+    "poolSameRole": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "actualY": {
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "crossCheck": {
+      "r02aRole": 0,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "24039",
+    "model": "M0",
+    "pool": [
+      3,
+      4,
+      5,
+      8,
+      10,
+      11,
+      15,
+      22,
+      25
+    ],
+    "actualDraw": [
+      3,
+      10,
+      11,
+      20,
+      22
+    ],
+    "hitFour": [
+      3,
+      10,
+      11,
+      22
+    ],
+    "missed": 20,
+    "oldBand": 2,
+    "newBand": 1,
+    "actualRole": 11,
+    "rolesCanAssume": [
+      {
+        "role": 11,
+        "participation": 144,
+        "ratio": 0.16666666666666666
+      }
+    ],
+    "poolSameRole": [
+      22
+    ],
+    "actualY": {
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "crossCheck": {
+      "r02aRole": 11,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "24039",
+    "model": "M2",
+    "pool": [
+      3,
+      4,
+      5,
+      8,
+      10,
+      11,
+      15,
+      22,
+      25
+    ],
+    "actualDraw": [
+      3,
+      10,
+      11,
+      20,
+      22
+    ],
+    "hitFour": [
+      3,
+      10,
+      11,
+      22
+    ],
+    "missed": 20,
+    "oldBand": 2,
+    "newBand": 1,
+    "actualRole": 11,
+    "rolesCanAssume": [
+      {
+        "role": 11,
+        "participation": 144,
+        "ratio": 0.16666666666666666
+      }
+    ],
+    "poolSameRole": [
+      22
+    ],
+    "actualY": {
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "crossCheck": {
+      "r02aRole": 11,
+      "matchesR02A": true
+    }
+  },
+  {
+    "issue": "26128",
+    "model": "M0",
+    "pool": [
+      2,
+      3,
+      6,
+      10,
+      13,
+      14,
+      20,
+      21,
+      25
+    ],
+    "actualDraw": [
+      3,
+      13,
+      20,
+      25,
+      34
+    ],
+    "hitFour": [
+      3,
+      13,
+      20,
+      25
+    ],
+    "missed": 34,
+    "oldBand": 4,
+    "newBand": 3,
+    "actualRole": 23,
+    "rolesCanAssume": [
+      {
+        "role": 23,
+        "participation": 171,
+        "ratio": 0.3333333333333333
+      }
+    ],
+    "poolSameRole": [
+      13
+    ],
+    "actualY": {
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "crossCheck": {
+      "r02aRole": 23,
+      "matchesR02A": true
+    }
+  }
+]

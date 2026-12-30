@@ -1,0 +1,34 @@
+{
+  "all": {
+    "comparableWindows": 1483,
+    "meanD": 0.01786543792612568,
+    "pos": 500,
+    "neg": 792,
+    "zero": 191,
+    "oldMeanD": 0.021611326595470947
+  },
+  "d1": {
+    "comparableWindows": 1477,
+    "meanD": 0.0208474385014669,
+    "pos": 438,
+    "neg": 457,
+    "zero": 582,
+    "oldMeanD": 0.021105361575909972
+  },
+  "d2": {
+    "comparableWindows": 1477,
+    "meanD": 0.01887271496276234,
+    "pos": 385,
+    "neg": 418,
+    "zero": 674,
+    "oldMeanD": 0.023877228616565133
+  },
+  "d3": {
+    "comparableWindows": 1473,
+    "meanD": 0.013294863091197066,
+    "pos": 376,
+    "neg": 376,
+    "zero": 721,
+    "oldMeanD": 0.017979180810138072
+  }
+}

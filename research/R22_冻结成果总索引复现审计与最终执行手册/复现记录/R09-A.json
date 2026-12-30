@@ -1,0 +1,24 @@
+{
+  "study": "R09-A",
+  "entry": [
+    "R09A_verify.js"
+  ],
+  "before": "7363db5906f9db12444fcebbf3da490990884cb0e11d1d89311b5da1ee00d8ed",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R09A_verify.js",
+      "exit": 0,
+      "stdout": "18a12d880643e9e1e625ecd9fc1b0884eaa875c074824248f95df89b066ac43f",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 15,
+  "restore": null,
+  "final": "7363db5906f9db12444fcebbf3da490990884cb0e11d1d89311b5da1ee00d8ed",
+  "changed": [],
+  "finalAudit": "c91b9f0ab6d8d2a53b7fee078fc7dc7216f5a3a9c78356343fbc9b3b0879ee25",
+  "state": "PASS"
+}

@@ -1,0 +1,134 @@
+{
+  "0": {
+    "roleName": "00 热→热",
+    "action": 1,
+    "actionName": "保持",
+    "comparableWindows": 1484,
+    "meanD": 0.007903637991239052,
+    "pos": 475,
+    "neg": 459,
+    "zero": 550,
+    "oldMeanD": 0.007903637991239052
+  },
+  "5": {
+    "roleName": "05 偏上→热",
+    "action": 3,
+    "actionName": "进档",
+    "comparableWindows": 920,
+    "meanD": -0.020352000053087002,
+    "pos": 177,
+    "neg": 176,
+    "zero": 567,
+    "oldMeanD": -0.020352000053087002
+  },
+  "6": {
+    "roleName": "06 偏上→偏上",
+    "action": 1,
+    "actionName": "保持",
+    "comparableWindows": 6,
+    "meanD": 0.05555555555555556,
+    "pos": 1,
+    "neg": 2,
+    "zero": 3,
+    "oldMeanD": 0.05555555555555556
+  },
+  "7": {
+    "roleName": "07 偏上→均",
+    "action": 3,
+    "actionName": "进档",
+    "comparableWindows": 48,
+    "meanD": 0.018518518518518514,
+    "pos": 6,
+    "neg": 6,
+    "zero": 36,
+    "oldMeanD": 0.018518518518518514
+  },
+  "11": {
+    "roleName": "11 均→偏上",
+    "action": 4,
+    "actionName": "退档",
+    "comparableWindows": 750,
+    "meanD": -0.008710215710215716,
+    "pos": 186,
+    "neg": 198,
+    "zero": 366,
+    "oldMeanD": -0.008710215710215716
+  },
+  "12": {
+    "roleName": "12 均→均",
+    "action": 1,
+    "actionName": "保持",
+    "comparableWindows": 205,
+    "meanD": -0.006991869918699184,
+    "pos": 29,
+    "neg": 30,
+    "zero": 146,
+    "oldMeanD": -0.006991869918699184
+  },
+  "16": {
+    "roleName": "16 偏下→偏上",
+    "action": 5,
+    "actionName": "跨档",
+    "comparableWindows": 479,
+    "meanD": 0.02511489901886562,
+    "pos": 96,
+    "neg": 78,
+    "zero": 305,
+    "oldMeanD": 0.02511489901886562
+  },
+  "17": {
+    "roleName": "17 偏下→均",
+    "action": 3,
+    "actionName": "进档",
+    "comparableWindows": 313,
+    "meanD": -0.025299691433876743,
+    "pos": 57,
+    "neg": 61,
+    "zero": 195,
+    "oldMeanD": -0.025299691433876743
+  },
+  "18": {
+    "roleName": "18 偏下→偏下",
+    "action": 1,
+    "actionName": "保持",
+    "comparableWindows": 11,
+    "meanD": 0.015151515151515159,
+    "pos": 1,
+    "neg": 2,
+    "zero": 8,
+    "oldMeanD": 0.015151515151515159
+  },
+  "21": {
+    "roleName": "21 冷→偏上",
+    "action": 5,
+    "actionName": "跨档",
+    "comparableWindows": 8,
+    "meanD": -0.08333333333333333,
+    "pos": 0,
+    "neg": 1,
+    "zero": 7,
+    "oldMeanD": -0.08333333333333333
+  },
+  "23": {
+    "roleName": "23 冷→偏下",
+    "action": 4,
+    "actionName": "退档",
+    "comparableWindows": 628,
+    "meanD": 0.010131539550329362,
+    "pos": 139,
+    "neg": 130,
+    "zero": 359,
+    "oldMeanD": 0.010131539550329362
+  },
+  "24": {
+    "roleName": "24 冷→冷",
+    "action": 1,
+    "actionName": "保持",
+    "comparableWindows": 273,
+    "meanD": -0.03485175792868101,
+    "pos": 41,
+    "neg": 56,
+    "zero": 176,
+    "oldMeanD": -0.03485175792868101
+  }
+}

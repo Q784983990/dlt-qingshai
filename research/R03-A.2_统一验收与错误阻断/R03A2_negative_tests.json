@@ -1,0 +1,110 @@
+[
+  {
+    "name": "T01 修改D实际角色编号",
+    "changed": true,
+    "expectedCode": "ERR_D_R02A",
+    "actualCode": "ERR_D_R02A",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 与 R02A 不一致 17012 M0"
+  },
+  {
+    "name": "T02 修改D可承担角色编号",
+    "changed": true,
+    "expectedCode": "ERR_D_ROLES",
+    "actualCode": "ERR_D_ROLES",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 可承担角色不一致 17012 M0"
+  },
+  {
+    "name": "T03 修改D池内同角色号码",
+    "changed": true,
+    "expectedCode": "ERR_D_POOL_ROLE",
+    "actualCode": "ERR_D_POOL_ROLE",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 池内同角色不一致 17012 M0"
+  },
+  {
+    "name": "T04 重复逐期基准记录",
+    "changed": true,
+    "expectedCode": "ERR_DUP_KEY",
+    "actualCode": "ERR_DUP_KEY",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "重复逐期基准 17012|M0"
+  },
+  {
+    "name": "T05 清空某一期U0",
+    "changed": true,
+    "expectedCode": "ERR_U0",
+    "actualCode": "ERR_U0",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "U0错误 17012"
+  },
+  {
+    "name": "T06 修改参与次数",
+    "changed": true,
+    "expectedCode": "ERR_PART_SUM",
+    "actualCode": "ERR_PART_SUM",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "参与次数和失败 17012"
+  },
+  {
+    "name": "T07 修改参与比例",
+    "changed": true,
+    "expectedCode": "ERR_PART_RATIO",
+    "actualCode": "ERR_PART_RATIO",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "参与比例失败 17012"
+  },
+  {
+    "name": "T08 修改J3候补号码",
+    "changed": true,
+    "expectedCode": "ERR_J",
+    "actualCode": "ERR_J",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "J包含失败 17012 M0"
+  },
+  {
+    "name": "T09 修改R03参考实际次数",
+    "changed": true,
+    "expectedCode": "ERR_42",
+    "actualCode": "ERR_42",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "42组不一致 M0|all|E3"
+  },
+  {
+    "name": "T10 修改R03参考比例ratio",
+    "changed": true,
+    "expectedCode": "ERR_42",
+    "actualCode": "ERR_42",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "42组不一致 M0|all|E3"
+  },
+  {
+    "name": "T11 修改原始联动J3布尔值",
+    "changed": true,
+    "expectedCode": "ERR_J_JOINT",
+    "actualCode": "ERR_J_JOINT",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "J与原始补全不一致 17012 M0"
+  },
+  {
+    "name": "T12 修改输入摘要校验值",
+    "changed": true,
+    "expectedCode": "ERR_FINGERPRINT",
+    "actualCode": "ERR_FINGERPRINT",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "npy 指纹不一致 issue.npy"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "study": "R14",
+  "entry": [
+    "R14_verify.js"
+  ],
+  "before": "59f6194bcb318499e2640d650d8caabc1815672e59c59807c9b97e7a93a91d7b",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R14_verify.js",
+      "exit": 0,
+      "stdout": "aaca134609406ae577d3efa5a0427e184308625627d886d567a9a098160dfec2",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 25,
+  "restore": 0,
+  "final": "bea070141fbbebf46793a9c7312f9c38d97b14e13c54c110f5fcd5d43eda9ade",
+  "changed": [
+    "R14_final_audit.json"
+  ],
+  "finalAudit": "a4c5430734017ba0705646a1ac3f7a8f43ee0399f7aec3f708185fe3ec48704c",
+  "state": "PASS"
+}

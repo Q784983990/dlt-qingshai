@@ -1,0 +1,24 @@
+{
+  "study": "R20",
+  "entry": [
+    "R20_终验.js"
+  ],
+  "before": "b66539246aa08e9b3fdc03ab754cd6bfb6233dec6bddfb860f83a4cdcc5fa86f",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R20_终验.js",
+      "exit": 0,
+      "stdout": "aa56a6be5df2773745b0fe9003a353d53c578dd5adbdfe1d06b69040a22c2415",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 20,
+  "restore": 0,
+  "final": "b66539246aa08e9b3fdc03ab754cd6bfb6233dec6bddfb860f83a4cdcc5fa86f",
+  "changed": [],
+  "finalAudit": "a8d963077a0b095b563704f24af0d21376820fef147bf8bc806787f15f1ccf4c",
+  "state": "PASS"
+}

@@ -1,0 +1,68 @@
+{
+  "all": {
+    "Dmean": {
+      "poolPairs": 3881,
+      "windows": 1112,
+      "meanD": 0.022844534063059287
+    },
+    "D3": {
+      "poolPairs": 3881,
+      "windows": 1112,
+      "meanD": -0.002107275218786011
+    },
+    "D4": {
+      "poolPairs": 3881,
+      "windows": 1112,
+      "meanD": 0.005205478474363367
+    },
+    "D5": {
+      "poolPairs": 3881,
+      "windows": 1112,
+      "meanD": -0.00012846865364850977
+    }
+  },
+  "early": {
+    "Dmean": {
+      "poolPairs": 1999,
+      "windows": 558,
+      "meanD": 0.03193791970673693
+    },
+    "D3": {
+      "poolPairs": 1999,
+      "windows": 558,
+      "meanD": -0.010784043714151238
+    },
+    "D4": {
+      "poolPairs": 1999,
+      "windows": 558,
+      "meanD": 0.007695425840587132
+    },
+    "D5": {
+      "poolPairs": 1999,
+      "windows": 558,
+      "meanD": -0.0002560163850486431
+    }
+  },
+  "late": {
+    "Dmean": {
+      "poolPairs": 1882,
+      "windows": 554,
+      "meanD": 0.013685492205347798
+    },
+    "D3": {
+      "poolPairs": 1882,
+      "windows": 554,
+      "meanD": 0.006632141424560198
+    },
+    "D4": {
+      "poolPairs": 1882,
+      "windows": 554,
+      "meanD": 0.0026975531488166874
+    },
+    "D5": {
+      "poolPairs": 1882,
+      "windows": 554,
+      "meanD": 0
+    }
+  }
+}

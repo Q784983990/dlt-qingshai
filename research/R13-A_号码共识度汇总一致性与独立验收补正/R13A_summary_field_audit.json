@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "normalExit": 0,
+  "baselineSHA256": "e0e90a98288930947a5371fed4f72938a25faa302cb6d167b81ab4f3628af385",
+  "method": "recursive exact schema, ordered arrays, finite numbers, exact integers and p values, other floats absolute tolerance 1e-9",
+  "files": {
+    "R13_segment_summary.json": {
+      "sha256": "a8d8bd9776bac82693308381fc5585aa7684007b35adbd14516f4c0f5890cf04",
+      "leaves": 152,
+      "containers": 49,
+      "pass": true
+    },
+    "R13_entry_internal_decomposition.json": {
+      "sha256": "197f8d95788b7538f46de548de6e326121b05129658c1ce7f4867ea3935180b5",
+      "leaves": 129,
+      "containers": 46,
+      "pass": true
+    },
+    "R13_pair_summary.json": {
+      "sha256": "efbd4337347683058001483b0980fccea6caf1939130cb0adedc8073c616d9b1",
+      "leaves": 336,
+      "containers": 88,
+      "pass": true
+    },
+    "R13_consensus_strata.json": {
+      "sha256": "7d668265db9919148208e8162196a73b429e938524de5ba48dda72b2bf579d95",
+      "leaves": 504,
+      "containers": 151,
+      "pass": true
+    },
+    "R13_linear_projection.json": {
+      "sha256": "5447e22849cfd4c224b1184a567ed926a0a53319042136d0c3efe626bef80372",
+      "leaves": 318,
+      "containers": 122,
+      "pass": true
+    },
+    "R13_density_relation.json": {
+      "sha256": "a75232dab86b4b9cc61f5dbdbe955209068f9b9072806cb12f46d123b8530ca7",
+      "leaves": 713,
+      "containers": 249,
+      "pass": true
+    },
+    "R13_conditional_reference.json": {
+      "sha256": "66806eda21483ca4a2c950d327508adb54295e51aca93670d83e01b3eb10067a",
+      "leaves": 151,
+      "containers": 47,
+      "pass": true
+    },
+    "R13_exploratory_tests.json": {
+      "sha256": "38e9eb3cdd698a041dc65bc92d38f5c7f81018808ce2187f70d27cc4950f885f",
+      "leaves": 345,
+      "containers": 115,
+      "pass": true
+    },
+    "R13_reference_check.json": {
+      "sha256": "829ec6487015a054efddb0dbec869f0f48eb00669cb1ab56f974e7fe87e14bca",
+      "leaves": 63,
+      "containers": 25,
+      "pass": true
+    },
+    "R13_block_bootstrap.json": {
+      "sha256": "aa65dfba6c07ee8d86b3fc6651e0acac5b6cd7e9cc035eed1d6cb8320bfe8726",
+      "leaves": 1685,
+      "containers": 599,
+      "pass": true
+    },
+    "R13_highhit_windows.jsonl": {
+      "sha256": "2e68822090b2610f0ff7a254e0406487860c78431dd30fbafe3cf2c1eba70367",
+      "leaves": 46112,
+      "containers": 8742,
+      "pass": true
+    },
+    "R13_G41_cases.jsonl": {
+      "sha256": "1e790fa97d6bbfa0b5c334f2669235d8510457bf7b72a5e707c06a1888831da3",
+      "leaves": 33123,
+      "containers": 6179,
+      "pass": true
+    },
+    "R13_fullhit_cases.json": {
+      "sha256": "d3816869c2ff955953051804150bdb6a8b092d8f95b6f1de47c2554faafb7c31",
+      "leaves": 4492,
+      "containers": 895,
+      "pass": true
+    },
+    "R13_perwindow.jsonl": {
+      "sha256": "754f4f7431129729934b7a3e395ae025429edb14480c13fb410068acae45247a",
+      "leaves": 221340,
+      "containers": 25459,
+      "pass": true
+    },
+    "R13_consensus_details.jsonl": {
+      "sha256": "29fd601b4d51c23b23805e5c7da6b3259b4367da9b1c390d3fd0a3b2db8d6029",
+      "leaves": 783090,
+      "containers": 156031,
+      "pass": true
+    },
+    "R13_pair_details.jsonl": {
+      "sha256": "e6f95739daa7d2f839ffcc3164f07b6d4bd0a4a66dcbf7c60ddde4761d0a0246",
+      "leaves": 2040344,
+      "containers": 349965,
+      "pass": true
+    },
+    "R13_dynamic_update.json": {
+      "sha256": "ad81641e10a47e0b5d4c4154cfca5f8ef090cd0f510b882b00173f5b4365d506",
+      "leaves": 57,
+      "containers": 5,
+      "pass": true
+    },
+    "R13_26149_forward_review.json": {
+      "sha256": "2a7462a0f369fb5a6b4a72b77e9f1cb15ef6de845cac3ac0c21056ca31a83107",
+      "leaves": 95,
+      "containers": 25,
+      "pass": true
+    }
+  }
+}

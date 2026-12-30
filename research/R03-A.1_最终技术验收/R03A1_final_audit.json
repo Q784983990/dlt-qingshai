@@ -1,0 +1,114 @@
+{
+  "environment": {
+    "node": "v24.16.0",
+    "platform": "win32",
+    "built": "2026-12-27T08:46:13.818Z"
+  },
+  "inputs": {
+    "replay_jsonl": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db",
+    "R01_perwindow_jsonl": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b",
+    "R02_perwindow_jsonl": "fd4c70d5970caf4d1a0ce4ebb9d977605ce34d92c274f4a0f849c0717236c72d",
+    "R03_joint_completion_json": "f83736c882fd2dfb283c90ee97cc8b3ecc9bf0c9bd0bf34ce107cca23175d93b",
+    "R03_layer_sets_json": "fa62b49d4074dbf65191e6c169903a901253045bc58bb86fa6f8dd386e437f76",
+    "R03A_layer_details_json": "42ac7011fb65bbb2c95c5d1b40c4953ef575804f49e064d7673f84e104d9f3ed",
+    "R03A_perrecord_baseline_json": "50d5c216905da3d68f2702aba6977a475ec359a6cb33fc38d764a34c61958007",
+    "npy8": {
+      "issue.npy": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+      "ptr.npy": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+      "nums.npy": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+      "role.npy": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+      "pos.npy": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+      "band.npy": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+      "structure.npy": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+      "path.npy": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1"
+    },
+    "npzSha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8"
+  },
+  "counts": {
+    "records": 47,
+    "dedupPool": 30,
+    "actualIssues": 28,
+    "correctedJoint": 1222,
+    "u3MinusPool": 56
+  },
+  "conditional42Match": true,
+  "linkCheck": {
+    "original": {
+      "all": {
+        "u3": 424,
+        "j3": 76,
+        "u3NotJ3": 348
+      },
+      "dedup": {
+        "u3": 281,
+        "j3": 53,
+        "u3NotJ3": 228
+      }
+    },
+    "corrected": {
+      "all": {
+        "u3": 424,
+        "j3": 76,
+        "u3NotJ3": 348
+      },
+      "dedup": {
+        "u3": 281,
+        "j3": 53,
+        "u3NotJ3": 228
+      }
+    },
+    "externalCheckpoints": {
+      "all1222": {
+        "u3": 424,
+        "j3": 76,
+        "u3NotJ3": 348
+      },
+      "dedup780": {
+        "u3": 281,
+        "j3": 53,
+        "u3NotJ3": 228
+      }
+    },
+    "originalMatchesCheckpoints": true,
+    "correctedMatchesCheckpoints": true
+  },
+  "autoChecks": {
+    "passed": true
+  },
+  "negativeTests": [
+    {
+      "name": "修改J3号码",
+      "caught": true,
+      "errors": [
+        "J包含关系失败 17012|M0"
+      ]
+    },
+    {
+      "name": "修改角色编号",
+      "caught": true,
+      "errors": [
+        "包含关系失败 17012"
+      ]
+    },
+    {
+      "name": "重复期号模型记录",
+      "caught": true,
+      "errors": [
+        "重复期号模型 17012|M0"
+      ]
+    },
+    {
+      "name": "修改参与次数",
+      "caught": true,
+      "errors": [
+        "参与次数和失败 17012",
+        "参与比例与次数不一致 17012"
+      ]
+    },
+    {
+      "name": "修改参考统计数值",
+      "caught": true,
+      "note": "外部检查点函数已确认对错误值返回false"
+    }
+  ]
+}

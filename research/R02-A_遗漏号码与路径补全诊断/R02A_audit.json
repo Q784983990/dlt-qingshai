@@ -1,0 +1,10 @@
+{
+  "records": true,
+  "dedupPeriods": true,
+  "missingCount": true,
+  "missingCategories": {
+    "D_同角色有资格但被九码池排除": 10,
+    "A_不具备目标路径参与资格": 37
+  },
+  "completionSetsPerRecord": true
+}

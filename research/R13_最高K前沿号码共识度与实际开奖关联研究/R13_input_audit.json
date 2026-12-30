@@ -1,0 +1,276 @@
+{
+  "dlt_history.csv": {
+    "path": "E:\\试试\\1215\\data\\dlt_history.csv",
+    "sha256": "a74b04b94124dd3eada6156eaa0ebb411bbbee9ea5d0ad5a24e6eab87b8f30f1",
+    "bytes": 1422,
+    "lines": 38,
+    "records": 37,
+    "range": [
+      "26113",
+      "26149"
+    ],
+    "check": "read and parsed",
+    "lockMatched": true
+  },
+  "dlt_all.csv": {
+    "path": "E:\\试试\\1215\\data\\dlt_all.csv",
+    "sha256": "3ae8e11e739a92be966e6bd7c701660765457e0138100cb753954b903ffb452c",
+    "bytes": 107605,
+    "lines": 2968,
+    "records": 2967,
+    "range": [
+      "07001",
+      "26149"
+    ],
+    "check": "read and parsed",
+    "lockMatched": true
+  },
+  "prelog_26149.json": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\prelog_26149.json",
+    "sha256": "67584a978ca94209ea45faf08b60d398ea9f2066c936d93b21d84d11e386cd8e",
+    "bytes": 1770,
+    "lines": 66,
+    "records": 1,
+    "range": [
+      "26149",
+      "26149"
+    ],
+    "check": "read and parsed",
+    "lockMatched": true
+  },
+  "26149_parallel_B.json": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\26149_parallel_B.json",
+    "sha256": "7bdb8a43c12d7014d64259a2270832806e4d6f126e1db4e11269b19128c3c607",
+    "bytes": 665,
+    "lines": 10,
+    "records": 1,
+    "range": [
+      "26149",
+      "26149"
+    ],
+    "check": "read and parsed",
+    "lockMatched": true
+  },
+  "R10_frontier_reproduction.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R10_第4位九码决胜与实际命中研究\\R10_frontier_reproduction.jsonl",
+    "sha256": "72805a05ab56777b1fc1b1b2bf2e836aa084ce0df347ad77f2dc719730fe434e",
+    "bytes": 956018,
+    "lines": 1486,
+    "records": 1486,
+    "range": [
+      "17001",
+      "26146"
+    ],
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true
+  },
+  "P4_inputs.npz": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\review_v8\\P4_inputs.npz",
+    "sha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+    "bytes": 2670217,
+    "lines": null,
+    "records": 1490,
+    "range": [
+      "17001",
+      "26147"
+    ],
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true
+  },
+  "replay.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\review_v8\\replay.jsonl",
+    "sha256": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db",
+    "bytes": 2322520,
+    "lines": 1490,
+    "records": 1490,
+    "range": [
+      "17001",
+      "26147"
+    ],
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true
+  },
+  "records.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\review_v8\\original\\records.jsonl",
+    "sha256": "d433dab42bd9a31aea6837d5236e6b566bae7e3587a8a74b13ca3026c29954a8",
+    "bytes": 634201,
+    "lines": 2932,
+    "records": 2932,
+    "range": [
+      "07034",
+      "26147"
+    ],
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true
+  },
+  "frozen.json": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\review_v8\\frozen.json",
+    "sha256": "3a63795603d5f2f829ba526114294f6a237833303301abba8542bc44349e10fb",
+    "bytes": 1360,
+    "lines": 76,
+    "records": null,
+    "range": null,
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true,
+    "rangeBasis": "configuration, no row-level issues"
+  },
+  "R01_perwindow.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R01_平均覆盖对照研究\\R01_perwindow.jsonl",
+    "sha256": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b",
+    "bytes": 1224496,
+    "lines": 1486,
+    "records": 1486,
+    "range": [
+      "17001",
+      "26146"
+    ],
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true
+  },
+  "R08_number_role_details.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R08_同角色号码参与规模关联研究\\R08_number_role_details.jsonl",
+    "sha256": "028e411cc4082cbd5ccf3307e5727417c6e39e0293a824fce7ba6422f8adbde7",
+    "bytes": 7868805,
+    "lines": 27475,
+    "records": 27475,
+    "range": [
+      "17001",
+      "26146"
+    ],
+    "check": "read and parsed",
+    "lockMatched": true
+  },
+  "R09A1_number_position_details.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R09-A.1_分段统计与独立验收最终补正\\R09A1_number_position_details.jsonl",
+    "sha256": "008fbe821ae6a2a1e3fb031c829185d34b9d4a709d700a5224ecd463775965da",
+    "bytes": 5864410,
+    "lines": 27475,
+    "records": 27475,
+    "range": [
+      "17001",
+      "26146"
+    ],
+    "check": "read and parsed",
+    "lockMatched": true
+  },
+  "R11A1_perwindow.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R11-A.1_分层统计与独立验收最终补正\\R11A1_perwindow.jsonl",
+    "sha256": "215e66d9d7c77f1f218ce3678266b97c4343fe1024ca2fc5d1483bc7f04dba37",
+    "bytes": 1304808,
+    "lines": 1490,
+    "records": 1490,
+    "range": [
+      "17001",
+      "26147"
+    ],
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true
+  },
+  "R11A1_frontier_pool_details.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R11-A.1_分层统计与独立验收最终补正\\R11A1_frontier_pool_details.jsonl",
+    "sha256": "e7285ea16a1991f37969984501fdabdecfaa0901e9708ac8636571958e5a4a35",
+    "bytes": 7258078,
+    "lines": 33181,
+    "records": 33181,
+    "range": [
+      "17001",
+      "26146"
+    ],
+    "check": "R12 input SHA256 matched",
+    "lockMatched": true
+  },
+  "R12_perwindow.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R12_最高K前沿机会空间与覆盖密度研究\\独立复算\\R12_perwindow.jsonl",
+    "sha256": "b4442e80383097216abb384bb460613ced08e9f8ad8070497d7da1f1fb7bb2bc",
+    "bytes": 1190045,
+    "lines": 1490,
+    "records": 1490,
+    "range": [
+      "17001",
+      "26147"
+    ],
+    "check": "R12 corrected SHA256 matched",
+    "lockMatched": true
+  },
+  "R12_frontier_audit.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R12_最高K前沿机会空间与覆盖密度研究\\独立复算\\R12_frontier_audit.jsonl",
+    "sha256": "fdf8c531081d9556ce807b5fbecb8ffac4cd2696e1f0f30f84c59975ab95ec5d",
+    "bytes": 1212426,
+    "lines": 1486,
+    "records": 1486,
+    "range": [
+      "17001",
+      "26146"
+    ],
+    "check": "R12 corrected SHA256 matched",
+    "lockMatched": true
+  },
+  "R12_coverage_histogram.jsonl": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R12_最高K前沿机会空间与覆盖密度研究\\独立复算\\R12_coverage_histogram.jsonl",
+    "sha256": "d35bab139cb6d0d6b66b2ee041dc86a9e4f03583dc0ad66123f614460cde6a37",
+    "bytes": 274467,
+    "lines": 1486,
+    "records": 1486,
+    "range": [
+      "17001",
+      "26146"
+    ],
+    "check": "R12 corrected SHA256 matched",
+    "lockMatched": true
+  },
+  "R12_density_summary.json": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R12_最高K前沿机会空间与覆盖密度研究\\独立复算\\R12_density_summary.json",
+    "sha256": "7edc77e66f587ffd61c28f475f8c2a85f0a3f7dce0460d81f8f898c3e80cb160",
+    "bytes": 11997,
+    "lines": 504,
+    "records": null,
+    "range": [
+      "17001",
+      "26147"
+    ],
+    "check": "R12 corrected SHA256 matched",
+    "lockMatched": true,
+    "rangeBasis": "aggregate scope"
+  },
+  "R12_fullhit_cases.json": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R12_最高K前沿机会空间与覆盖密度研究\\独立复算\\R12_fullhit_cases.json",
+    "sha256": "c578d44f147938dc5d0a754e61d64f4240f80dacf59ef44b505369d61a4b19bd",
+    "bytes": 11677,
+    "lines": 664,
+    "records": 7,
+    "range": [
+      "17039",
+      "26129"
+    ],
+    "check": "R12 corrected SHA256 matched",
+    "lockMatched": true
+  },
+  "R12_input_audit.json": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R12_最高K前沿机会空间与覆盖密度研究\\独立复算\\R12_input_audit.json",
+    "sha256": "d60d53706616705267fb235548558b7fda3f77a2d8863b1532e6ed76ab07885c",
+    "bytes": 3400,
+    "lines": 89,
+    "records": null,
+    "range": [
+      "17001",
+      "26147"
+    ],
+    "check": "R12 corrected SHA256 matched",
+    "lockMatched": true,
+    "rangeBasis": "aggregate scope"
+  },
+  "R12_final_audit.json": {
+    "path": "E:\\试试\\chatgpt\\秘密文件\\R12_最高K前沿机会空间与覆盖密度研究\\独立复算\\R12_final_audit.json",
+    "sha256": "143a1613fb46adf411502f916323511eec566c0702b516f4f785cc23a1145a8d",
+    "bytes": 3548,
+    "lines": 62,
+    "records": null,
+    "range": [
+      "17001",
+      "26147"
+    ],
+    "check": "read and parsed",
+    "lockMatched": true,
+    "rangeBasis": "aggregate scope"
+  }
+}

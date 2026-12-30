@@ -1,0 +1,52 @@
+{
+  "1": {
+    "actionName": "保持",
+    "structuralNoSample": false,
+    "comparableWindows": 1486,
+    "meanD": 0.002271875724096455,
+    "pos": 497,
+    "neg": 506,
+    "zero": 483,
+    "oldMeanD": 0.0054687322661003445
+  },
+  "2": {
+    "actionName": "变档",
+    "structuralNoSample": true,
+    "comparableWindows": 0,
+    "meanD": null,
+    "pos": 0,
+    "neg": 0,
+    "zero": 0,
+    "oldMeanD": null
+  },
+  "3": {
+    "actionName": "进档",
+    "structuralNoSample": false,
+    "comparableWindows": 990,
+    "meanD": -0.02057618307618309,
+    "pos": 221,
+    "neg": 224,
+    "zero": 545,
+    "oldMeanD": -0.01981415533571907
+  },
+  "4": {
+    "actionName": "退档",
+    "structuralNoSample": false,
+    "comparableWindows": 1005,
+    "meanD": 0.0007442336546814138,
+    "pos": 282,
+    "neg": 273,
+    "zero": 450,
+    "oldMeanD": -0.0005759266756590863
+  },
+  "5": {
+    "actionName": "跨档",
+    "structuralNoSample": false,
+    "comparableWindows": 487,
+    "meanD": 0.023333408549014303,
+    "pos": 96,
+    "neg": 79,
+    "zero": 312,
+    "oldMeanD": 0.023333408549014303
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "normal": 0,
+  "restored": 0,
+  "log": [
+    {
+      "id": 1,
+      "file": "R17_input_audit.json",
+      "field": "range.1",
+      "old": "26147",
+      "modified": "26149",
+      "expected": "boundary",
+      "reason": "boundary",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 2,
+      "file": "R17_power_curves.json",
+      "field": "1.spec.id",
+      "old": "restriction.main.all.0.25.33",
+      "modified": "restriction.main.all.0.33",
+      "expected": "family",
+      "reason": "family",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 3,
+      "file": "R17_power_curves.json",
+      "field": "0.spec.B",
+      "old": 10000,
+      "modified": 1,
+      "expected": "job",
+      "reason": "job",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 4,
+      "file": "R17_power_curves.json",
+      "field": "0.alpha",
+      "old": 0.04,
+      "modified": 0.05,
+      "expected": "alpha",
+      "reason": "alpha",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 5,
+      "file": "R17_power_curves.json",
+      "field": "1.params.achieved",
+      "old": 0.00041321422114676753,
+      "modified": 0.1,
+      "expected": "target",
+      "reason": "target",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 6,
+      "file": "R17_power_curves.json",
+      "field": "0.curve.0.N",
+      "old": 50,
+      "modified": 51,
+      "expected": "looks",
+      "reason": "looks",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 7,
+      "file": "R17_power_curves.json",
+      "field": "0.curve.0.rawMean",
+      "old": 50.133,
+      "modified": 0,
+      "expected": "information",
+      "reason": "information",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 8,
+      "file": "R17_power_curves.json",
+      "field": "0.curve.0.fixed.p",
+      "old": 0.0023,
+      "modified": 0.8,
+      "expected": "rate",
+      "reason": "rate",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 9,
+      "file": "R17_power_curves.json",
+      "field": "1.curve.2.sequential.mcSE",
+      "old": 0.0005735076285456019,
+      "modified": "deleted",
+      "expected": "mcSE",
+      "reason": "mcSE",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 10,
+      "file": "R17_power_curves.json",
+      "field": "1.curve.2.fixed.mc95.1",
+      "old": 0.009056774936417615,
+      "modified": 0.8,
+      "expected": "Wilson",
+      "reason": "Wilson",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 11,
+      "file": "R17_sample_sizes.json",
+      "field": "6.first",
+      "old": 50000,
+      "modified": 1,
+      "expected": "sample",
+      "reason": "sample",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 12,
+      "file": "R17_mde.json",
+      "field": "0.estimate",
+      "old": 0.023165545896109155,
+      "modified": 0.8,
+      "expected": "mde",
+      "reason": "mde",
+      "exit": 2,
+      "blocked": true
+    },
+    {
+      "id": 13,
+      "file": "R17_null_calibration.json",
+      "field": "0.alpha",
+      "old": 0.04,
+      "modified": 0.99,
+      "expected": "null_calibration",
+      "reason": "null_calibration",
+      "exit": 2,
+      "blocked": true
+    }
+  ]
+}

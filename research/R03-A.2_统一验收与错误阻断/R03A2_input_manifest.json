@@ -1,0 +1,59 @@
+{
+  "files": {
+    "npz": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\review_v8\\P4_inputs.npz",
+      "sha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8"
+    },
+    "replay": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\DLT-V8.1-ChatGPT研究交接版\\data\\review_v8\\replay.jsonl",
+      "sha256": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db"
+    },
+    "R01": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R01_平均覆盖对照研究\\R01_perwindow.jsonl",
+      "sha256": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b"
+    },
+    "R02": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R02_动作结构与路径相似度归因研究\\R02_perwindow.jsonl",
+      "sha256": "fd4c70d5970caf4d1a0ce4ebb9d977605ce34d92c274f4a0f849c0717236c72d"
+    },
+    "R03Joint": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R03_逐层排除归因研究\\R03_joint_completion.json",
+      "sha256": "f83736c882fd2dfb283c90ee97cc8b3ecc9bf0c9bd0bf34ce107cca23175d93b"
+    },
+    "R03Layer": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R03_逐层排除归因研究\\R03_layer_sets.json",
+      "sha256": "fa62b49d4074dbf65191e6c169903a901253045bc58bb86fa6f8dd386e437f76"
+    },
+    "R03Summary": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R03_逐层排除归因研究\\R03_summary.json",
+      "sha256": "a6834c75c29b5ce2bc806d534d0d75a8b006e276dea0aa95be95615ee32c6ef1"
+    },
+    "R03ALayer": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R03-A_角色映射与审计补正\\R03A_layer_details.json",
+      "sha256": "42ac7011fb65bbb2c95c5d1b40c4953ef575804f49e064d7673f84e104d9f3ed"
+    },
+    "R03APerRecord": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R03-A_角色映射与审计补正\\R03A_perrecord_baseline.json",
+      "sha256": "50d5c216905da3d68f2702aba6977a475ec359a6cb33fc38d764a34c61958007"
+    },
+    "R03AD": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R03-A_角色映射与审计补正\\R03A_D_cases_corrected.json",
+      "sha256": "c481d78d9677707fd8ba65c4c423ecd7be51f6aa0fd53cc3e20811d2736fd27a"
+    },
+    "R03A1U3": {
+      "path": "E:\\试试\\chatgpt\\秘密文件\\R03-A.1_最终技术验收\\R03A1_U3_minus_pool.json",
+      "sha256": "67a96ff33592df994d4949d8427e49b975fe6cc4c71c306303fd59c6903e25dd"
+    }
+  },
+  "npy": {
+    "issue.npy": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+    "ptr.npy": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+    "nums.npy": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+    "role.npy": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+    "pos.npy": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+    "band.npy": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+    "structure.npy": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+    "path.npy": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1"
+  },
+  "npz": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8"
+}

@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "records": 47,
+    "dedupPeriodPool": 30,
+    "actualIssues": 28,
+    "jointRecords": 1222,
+    "jointDedup": 780
+  },
+  "inclusionOk": true,
+  "C3_equals_frozen_ok": true,
+  "layerComplete": true,
+  "fingerprints": {
+    "replay_jsonl": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db",
+    "P4_inputs_npz": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+    "dlt_all_csv": "3b9a5328c913eb9e902d7ab57a62ea89603847200ade3603a375888e2deadff5",
+    "R01_perwindow_jsonl": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b",
+    "R02_perwindow_jsonl": "fd4c70d5970caf4d1a0ce4ebb9d977605ce34d92c274f4a0f849c0717236c72d"
+  }
+}

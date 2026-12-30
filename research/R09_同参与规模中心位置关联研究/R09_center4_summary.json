@@ -1,0 +1,42 @@
+{
+  "all": {
+    "pairs": 14997,
+    "innerAlone": 2101,
+    "outerAlone": 1782,
+    "both": 275,
+    "neither": 10839,
+    "meanD": 0.021611326595470947,
+    "early": null,
+    "late": null
+  },
+  "d1": {
+    "pairs": 5891,
+    "innerAlone": 819,
+    "outerAlone": 682,
+    "both": 106,
+    "neither": 4284,
+    "meanD": 0.021105361575909972,
+    "early": null,
+    "late": null
+  },
+  "d2": {
+    "pairs": 4972,
+    "innerAlone": 693,
+    "outerAlone": 585,
+    "both": 89,
+    "neither": 3605,
+    "meanD": 0.023877228616565133,
+    "early": null,
+    "late": null
+  },
+  "d3": {
+    "pairs": 4134,
+    "innerAlone": 589,
+    "outerAlone": 515,
+    "both": 80,
+    "neither": 2950,
+    "meanD": 0.017979180810138072,
+    "early": null,
+    "late": null
+  }
+}

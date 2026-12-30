@@ -1,0 +1,235 @@
+[
+  {
+    "issue": "17012",
+    "missed": 35,
+    "participation": 270,
+    "participationRatio": 0.15,
+    "rolesCanAssume": [
+      24
+    ],
+    "actualRole": 5,
+    "actualY": {
+      "F": [
+        4,
+        5,
+        24,
+        26
+      ],
+      "set": [
+        4,
+        5,
+        24,
+        26,
+        35
+      ],
+      "J1": true,
+      "J2": true,
+      "J3": true
+    },
+    "poolSameRole": [
+      4,
+      5,
+      12,
+      15,
+      22,
+      24,
+      26,
+      29
+    ],
+    "layer": "E4"
+  },
+  {
+    "issue": "17039",
+    "missed": 14,
+    "participation": 84,
+    "participationRatio": 0.14285714285714285,
+    "rolesCanAssume": [
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualRole": 11,
+    "actualY": {
+      "F": [
+        5,
+        6,
+        17,
+        26
+      ],
+      "set": [
+        5,
+        6,
+        14,
+        17,
+        26
+      ],
+      "J1": true,
+      "J2": true,
+      "J3": true
+    },
+    "poolSameRole": [
+      6,
+      8,
+      15,
+      17,
+      24,
+      26
+    ],
+    "layer": "E4"
+  },
+  {
+    "issue": "19067",
+    "missed": 8,
+    "participation": 36,
+    "participationRatio": 0.2857142857142857,
+    "rolesCanAssume": [
+      0,
+      11,
+      12
+    ],
+    "actualRole": 0,
+    "actualY": {
+      "F": [
+        3,
+        11,
+        15,
+        16
+      ],
+      "set": [
+        3,
+        8,
+        11,
+        15,
+        16
+      ],
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "poolSameRole": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      15
+    ],
+    "layer": "E4"
+  },
+  {
+    "issue": "19121",
+    "missed": 17,
+    "participation": 701,
+    "participationRatio": 0.3611540443070582,
+    "rolesCanAssume": [
+      0,
+      5,
+      11
+    ],
+    "actualRole": 0,
+    "actualY": {
+      "F": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "set": [
+        1,
+        2,
+        3,
+        7,
+        17
+      ],
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "poolSameRole": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      20,
+      21
+    ],
+    "layer": "E4"
+  },
+  {
+    "issue": "24039",
+    "missed": 20,
+    "participation": 144,
+    "participationRatio": 0.16666666666666666,
+    "rolesCanAssume": [
+      5,
+      11,
+      16
+    ],
+    "actualRole": 11,
+    "actualY": {
+      "F": [
+        3,
+        10,
+        11,
+        22
+      ],
+      "set": [
+        3,
+        10,
+        11,
+        20,
+        22
+      ],
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "poolSameRole": [
+      11,
+      15,
+      22,
+      25
+    ],
+    "layer": "E4"
+  },
+  {
+    "issue": "26128",
+    "missed": 34,
+    "participation": 171,
+    "participationRatio": 0.3333333333333333,
+    "rolesCanAssume": [
+      23
+    ],
+    "actualRole": 23,
+    "actualY": {
+      "F": [
+        3,
+        13,
+        20,
+        25
+      ],
+      "set": [
+        3,
+        13,
+        20,
+        25,
+        34
+      ],
+      "J1": false,
+      "J2": false,
+      "J3": false
+    },
+    "poolSameRole": [
+      13,
+      14,
+      20,
+      21,
+      25
+    ],
+    "layer": "E4"
+  }
+]

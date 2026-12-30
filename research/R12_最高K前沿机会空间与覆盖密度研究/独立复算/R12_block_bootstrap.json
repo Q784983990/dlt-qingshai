@@ -1,0 +1,1239 @@
+{
+  "all": {
+    "R_total4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 9.42737622908394,
+        "bootstrapMean": 8.909116775918813,
+        "ci95": [
+          0.40641711229956556,
+          17.437855787476394
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.006344129360083405,
+        "bootstrapMean": 0.005991954485954027,
+        "ci95": [
+          0.0002731297797712134,
+          0.011742663829950433
+        ]
+      }
+    },
+    "R_opportunity4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 2.196918834142368,
+        "bootstrapMean": 2.062534117041596,
+        "ci95": [
+          -1.474579321154073,
+          5.8695577922946685
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.0014784110593151873,
+        "bootstrapMean": 0.0013872527303064443,
+        "ci95": [
+          -0.000991065844583567,
+          0.003947828017784524
+        ]
+      }
+    },
+    "R_density4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 4.654723151384977,
+        "bootstrapMean": 4.092945137590328,
+        "ci95": [
+          -0.634512504373294,
+          9.17215559140864
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.003132384354902407,
+        "bootstrapMean": 0.0027526210571786197,
+        "ci95": [
+          -0.0004264196937992567,
+          0.0061703730430344855
+        ]
+      }
+    },
+    "R_decision4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 2.5757342435566546,
+        "bootstrapMean": 2.753637521286682,
+        "ci95": [
+          -3.6459487662356524,
+          9.340505263424665
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.001733333945865851,
+        "bootstrapMean": 0.0018520806984688666,
+        "ci95": [
+          -0.002451882156177305,
+          0.006282364208797381
+        ]
+      }
+    },
+    "R_frontier4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 6.851641985527404,
+        "bootstrapMean": 6.155479254631912,
+        "ci95": [
+          -0.09860934567454491,
+          13.015200070680205
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.004610795414217634,
+        "bootstrapMean": 0.00413987378748507,
+        "ci95": [
+          -0.00006644834614187662,
+          0.008741791402406203
+        ]
+      }
+    },
+    "residual4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 10.326304862120786,
+        "bootstrapMean": 9.760409220902412,
+        "ci95": [
+          -10.094830454175792,
+          31.228375514428556
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.006949061145437945,
+        "bootstrapMean": 0.006564807693952768,
+        "ci95": [
+          -0.006782065967927185,
+          0.021013609193872258
+        ]
+      }
+    },
+    "R_total5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.5767638433672438,
+        "bootstrapMean": -0.5771178971881952,
+        "ci95": [
+          -0.5783163705364692,
+          -0.5755994479903248
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.00038813179230635524,
+        "bootstrapMean": -0.0003881317923064282,
+        "ci95": [
+          -0.00038813179230635524,
+          -0.0003881317923063552
+        ]
+      }
+    },
+    "R_opportunity5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.16702652953475758,
+        "bootstrapMean": 0.070420445719226,
+        "ci95": [
+          -0.4241904898004254,
+          0.7188435599446651
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.00011240008717009258,
+        "bootstrapMean": 0.00004738427056295622,
+        "ci95": [
+          -0.00028507425389813533,
+          0.0004849769052190393
+        ]
+      }
+    },
+    "R_density5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.3165283862360026,
+        "bootstrapMean": -0.28377548631741695,
+        "ci95": [
+          -0.5563192706212409,
+          -0.06337412587412589
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.0002130069893916572,
+        "bootstrapMean": -0.0001908629385924925,
+        "ci95": [
+          -0.0003741219035785076,
+          -0.00004261878000949959
+        ]
+      }
+    },
+    "R_decision5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.42726198666601145,
+        "bootstrapMean": -0.363762856590007,
+        "ci95": [
+          -0.7554609563123496,
+          -0.08966861598440545
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.0002875248900847991,
+        "bootstrapMean": -0.0002446531242768251,
+        "ci95": [
+          -0.0005083825130264758,
+          -0.000060301691986822766
+        ]
+      }
+    },
+    "R_frontier5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.14950185670124694,
+        "bootstrapMean": -0.2133550405981925,
+        "ci95": [
+          -0.4874833591751467,
+          0.17905328472217277
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": -0.00010060690222156591,
+        "bootstrapMean": -0.00014347866802953777,
+        "ci95": [
+          -0.00032783010031953375,
+          0.00012041243088242957
+        ]
+      }
+    },
+    "residual5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 1.6342504743833024,
+        "bootstrapMean": 0.9831048747504892,
+        "ci95": [
+          -3.4386967396929458,
+          6.656432514354729
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 1479,
+        "effMax": 1490,
+        "effMean": 1486.9122,
+        "originalN": 1490,
+        "originalValidN": 1486,
+        "originalComparableN": 1486,
+        "pointEstimate": 0.0010997647876065293,
+        "bootstrapMean": 0.0006614080163666599,
+        "ci95": [
+          -0.0023120094720624996,
+          0.0044797640019306525
+        ]
+      }
+    }
+  },
+  "early": {
+    "R_total4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 4.245126789718772,
+        "bootstrapMean": 4.136944479903483,
+        "ci95": [
+          -1.7548732102811855,
+          10.255606348111225
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 0.005736657823944287,
+        "bootstrapMean": 0.0055899257422755855,
+        "ci95": [
+          -0.0023714502841637643,
+          0.013877681120583525
+        ]
+      }
+    },
+    "R_opportunity4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -1.5051767492415205,
+        "bootstrapMean": -1.4931300001265624,
+        "ci95": [
+          -3.396818672210748,
+          0.45675168909718733
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.0020340226341101627,
+        "bootstrapMean": -0.0020176770046430328,
+        "ci95": [
+          -0.004591226588936768,
+          0.0006172236457363537
+        ]
+      }
+    },
+    "R_density4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 1.6604639756858908,
+        "bootstrapMean": 1.4125620108472516,
+        "ci95": [
+          -1.1699223350129786,
+          4.457197870846495
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 0.002243870237413366,
+        "bootstrapMean": 0.0019087237195098414,
+        "ci95": [
+          -0.001580976128395917,
+          0.006020763816903148
+        ]
+      }
+    },
+    "R_decision4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 4.0898395632744435,
+        "bootstrapMean": 4.217512469182696,
+        "ci95": [
+          0.31326551947850234,
+          8.395315984748832
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 0.00552681022064114,
+        "bootstrapMean": 0.005698879027408793,
+        "ci95": [
+          0.00042390462716982726,
+          0.011335994344600553
+        ]
+      }
+    },
+    "R_frontier4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 0.15528722644437068,
+        "bootstrapMean": -0.08056798927930128,
+        "ci95": [
+          -3.401767707533202,
+          3.9346523122262655
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": 0.00020984760330320363,
+        "bootstrapMean": -0.0001089532851331807,
+        "ci95": [
+          -0.004596983388558381,
+          0.005324292709372484
+        ]
+      }
+    },
+    "residual4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -9.480941496833337,
+        "bootstrapMean": -9.741791819660396,
+        "ci95": [
+          -20.498034697750057,
+          1.2898481973434568
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.012812083103828833,
+        "bootstrapMean": -0.013165163984505358,
+        "ci95": [
+          -0.027708455792525018,
+          0.001747761785018234
+        ]
+      }
+    },
+    "R_total5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.2872175263067101,
+        "bootstrapMean": -0.2871983525961598,
+        "ci95": [
+          -0.28760565809901645,
+          -0.2864412627220974
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.000388131792306365,
+        "bootstrapMean": -0.0003881317923064293,
+        "ci95": [
+          -0.00038813179230636505,
+          -0.000388131792306365
+        ]
+      }
+    },
+    "R_opportunity5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.09485263526107957,
+        "bootstrapMean": -0.08824291152009452,
+        "ci95": [
+          -0.28760565809901645,
+          0.22338638165867805
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.0001281792368392967,
+        "bootstrapMean": -0.00011927244982167153,
+        "ci95": [
+          -0.00038813179230636505,
+          0.0003018734887279433
+        ]
+      }
+    },
+    "R_density5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.09415060533134413,
+        "bootstrapMean": -0.0973866910760821,
+        "ci95": [
+          -0.2516753365368142,
+          0
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.00012723054774505964,
+        "bootstrapMean": -0.00013160402005798583,
+        "ci95": [
+          -0.00034056202508364565,
+          0
+        ]
+      }
+    },
+    "R_decision5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.09821428571428571,
+        "bootstrapMean": -0.10156875000001028,
+        "ci95": [
+          -0.2589285714285714,
+          0
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.0001327220077220077,
+        "bootstrapMean": -0.0001372553224267149,
+        "ci95": [
+          -0.0003499034749034749,
+          0
+        ]
+      }
+    },
+    "R_frontier5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.18900324059242463,
+        "bootstrapMean": -0.1856296025961811,
+        "ci95": [
+          -0.28760565809901645,
+          -0.028288954878137967
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.0002554097845843576,
+        "bootstrapMean": -0.0002508764698796719,
+        "ci95": [
+          -0.00038813179230636505,
+          -0.00003822831740288914
+        ]
+      }
+    },
+    "residual5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.696983045417581,
+        "bootstrapMean": -0.6382726447177097,
+        "ci95": [
+          -2.7586035880627913,
+          2.3423815273910114
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 735,
+        "effMax": 741,
+        "effMean": 739.9506,
+        "originalN": 741,
+        "originalValidN": 740,
+        "originalComparableN": 740,
+        "pointEstimate": -0.0009418689802940285,
+        "bootstrapMean": -0.0008627564648866676,
+        "ci95": [
+          -0.0037278585790520287,
+          0.0031654162226400703
+        ]
+      }
+    }
+  },
+  "late": {
+    "R_total4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 5.182249439365179,
+        "bootstrapMean": 5.321967694497206,
+        "ci95": [
+          -0.8282301190270165,
+          11.192728997757653
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.006946715066173162,
+        "bootstrapMean": 0.0071273027321997005,
+        "ci95": [
+          -0.0011087417925395133,
+          0.01502379731242638
+        ]
+      }
+    },
+    "R_opportunity4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 3.702095583383924,
+        "bootstrapMean": 3.441989329913131,
+        "ci95": [
+          0.7921218641074736,
+          6.346598392257346
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.004962594615796145,
+        "bootstrapMean": 0.004608517803732642,
+        "ci95": [
+          0.001059101461851674,
+          0.008496923647296768
+        ]
+      }
+    },
+    "R_density4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 2.994259175699086,
+        "bootstrapMean": 2.960711817153196,
+        "ci95": [
+          -0.8132180149496719,
+          7.267182145003783
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.004013752246245423,
+        "bootstrapMean": 0.0039643220578843424,
+        "ci95": [
+          -0.0010859135639395192,
+          0.009730307252826944
+        ]
+      }
+    },
+    "R_decision4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -1.5141053197177898,
+        "bootstrapMean": -1.0807334525691463,
+        "ci95": [
+          -5.792144034213804,
+          3.772867142618943
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -0.002029631795868351,
+        "bootstrapMean": -0.0014455371294171224,
+        "ci95": [
+          -0.007748748529265055,
+          0.005056669125150598
+        ]
+      }
+    },
+    "R_frontier4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 6.696354759083026,
+        "bootstrapMean": 6.402701147066319,
+        "ci95": [
+          1.6361809530738687,
+          11.822158779805655
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.00897634686204159,
+        "bootstrapMean": 0.008572839861616962,
+        "ci95": [
+          0.0021874076912752256,
+          0.015835879515052057
+        ]
+      }
+    },
+    "residual4": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 19.80724635895414,
+        "bootstrapMean": 18.61708903589296,
+        "ci95": [
+          4.1467076566697045,
+          35.183771162423874
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.026551268577686513,
+        "bootstrapMean": 0.024926974296961096,
+        "ci95": [
+          0.005554385788499669,
+          0.0471250284174113
+        ]
+      }
+    },
+    "R_total5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -0.2895463170605482,
+        "bootstrapMean": -0.2898900853890063,
+        "ci95": [
+          -0.2907107124374672,
+          -0.2887700534759355
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -0.00038813179230636483,
+        "bootstrapMean": -0.0003881317923064293,
+        "ci95": [
+          -0.0003881317923063649,
+          -0.0003881317923063648
+        ]
+      }
+    },
+    "R_opportunity5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.2618791647958346,
+        "bootstrapMean": 0.13682835868400575,
+        "ci95": [
+          -0.2895463170605482,
+          0.7157125468769024
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.0003510444568308775,
+        "bootstrapMean": 0.00018330613980971296,
+        "ci95": [
+          -0.0003881317923063648,
+          0.0009595653855395767
+        ]
+      }
+    },
+    "R_density5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -0.22237778090465848,
+        "bootstrapMean": -0.17330974524258488,
+        "ci95": [
+          -0.3999790145423882,
+          0
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -0.00029809354008667355,
+        "bootstrapMean": -0.00023210569186245914,
+        "ci95": [
+          -0.0005361648988503863,
+          0
+        ]
+      }
+    },
+    "R_decision5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -0.32904770095172575,
+        "bootstrapMean": -0.25340869883041456,
+        "ci95": [
+          -0.6210583648664143,
+          0
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": -0.00044108270905057073,
+        "bootstrapMean": -0.0003393322402536356,
+        "ci95": [
+          -0.0008302919316395916,
+          0
+        ]
+      }
+    },
+    "R_frontier5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.03950138389117795,
+        "bootstrapMean": -0.036481386558587146,
+        "ci95": [
+          -0.2895463170605482,
+          0.33112391601355684
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.00005295091674420637,
+        "bootstrapMean": -0.00004879955205272905,
+        "ci95": [
+          -0.0003881317923063648,
+          0.0004432716412497414
+        ]
+      }
+    },
+    "residual5": {
+      "sum": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 2.3312335198008842,
+        "bootstrapMean": 1.334799177530249,
+        "ci95": [
+          -2.6446838266098207,
+          6.314694792873162
+        ]
+      },
+      "mean": {
+        "effectiveB": 10000,
+        "failed": 0,
+        "effMin": 741,
+        "effMax": 749,
+        "effMean": 746.8857,
+        "originalN": 749,
+        "originalValidN": 746,
+        "originalComparableN": 746,
+        "pointEstimate": 0.0031249779085802737,
+        "bootstrapMean": 0.0017882083151346375,
+        "ci95": [
+          -0.003543204767861047,
+          0.008459348227192173
+        ]
+      }
+    }
+  },
+  "settings": {
+    "blockLen": 33,
+    "B": 10000,
+    "seed": 20261227,
+    "RNG": "mulberry32",
+    "circular": false
+  }
+}

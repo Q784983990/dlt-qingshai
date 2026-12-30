@@ -1,0 +1,26 @@
+{
+  "20111": {
+    "pairs": 12126,
+    "centerDiff": 10714,
+    "centerSame": 1412,
+    "meanD": -0.008696354971589751
+  },
+  "20201": {
+    "pairs": 10971,
+    "centerDiff": 9741,
+    "centerSame": 1230,
+    "meanD": 0.0057134746222728666
+  },
+  "30020": {
+    "pairs": 14946,
+    "centerDiff": 13058,
+    "centerSame": 1888,
+    "meanD": 0.008591708035802477
+  },
+  "30110": {
+    "pairs": 8882,
+    "centerDiff": 7940,
+    "centerSame": 942,
+    "meanD": 0.006341734830347151
+  }
+}

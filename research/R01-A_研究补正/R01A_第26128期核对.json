@@ -1,0 +1,63 @@
+{
+  "issue": "26128",
+  "actualDraw": [
+    3,
+    13,
+    20,
+    25,
+    34
+  ],
+  "modelStructure": 30020,
+  "actualActionStructure": "20030",
+  "modelPath": [
+    0,
+    0,
+    0,
+    11,
+    23
+  ],
+  "actualDirectedPath": [
+    0,
+    0,
+    11,
+    23,
+    23
+  ],
+  "m0Pool": [
+    2,
+    3,
+    6,
+    10,
+    13,
+    14,
+    20,
+    21,
+    25
+  ],
+  "m2Pool": [
+    2,
+    3,
+    6,
+    10,
+    11,
+    13,
+    20,
+    25,
+    34
+  ],
+  "added": [
+    11,
+    34
+  ],
+  "removed": [
+    14,
+    21
+  ],
+  "actualInChosenPathCandidateSet": false,
+  "actualInTargetStructureCandidateSet": false,
+  "m2FullHit": true,
+  "m2FullHitFromChosenPathInternalCoverage": false,
+  "note": "九码池全含5个实际号码是“池含全部5码”，不等于结构/路径完整命中。26128 实际结构 20030 ≠ 选定结构 30020，且 one_hit=0（实际五码不在指定路径候选集合），因此 M2 全中不是来自指定路径内部覆盖。",
+  "m0Hit": 4,
+  "m2Hit": 5
+}

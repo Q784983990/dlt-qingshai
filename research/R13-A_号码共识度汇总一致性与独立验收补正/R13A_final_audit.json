@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "node": "v24.16.0",
+  "platform": "win32",
+  "arch": "x64",
+  "time": "2026-12-29T03:57:50.828Z",
+  "manifestEntries": 33,
+  "inputs": 21,
+  "normalExit": 0,
+  "copyExit": 0,
+  "restoredExit": 0,
+  "filesChecked": 18,
+  "leafChecks": 3133049,
+  "exploratory": 115,
+  "blockStatistics": 198,
+  "conditionalChecks": 21,
+  "injections": 34,
+  "intercepted": 34,
+  "failed": 0,
+  "originalUnchanged": true
+}

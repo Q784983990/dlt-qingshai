@@ -1,0 +1,24 @@
+{
+  "study": "R12",
+  "entry": [
+    "R12_verify.js"
+  ],
+  "before": "edea7f968cd31c8160c3fa040368d8a628539c0692a03d00402b257607f46b6b",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R12_verify.js",
+      "exit": 0,
+      "stdout": "f59b161de4322dbd8cd09cc44c9934dd958f4e21647ea63436c3caba2b02720a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": null,
+  "restore": null,
+  "final": "edea7f968cd31c8160c3fa040368d8a628539c0692a03d00402b257607f46b6b",
+  "changed": [],
+  "finalAudit": "c840f5fe7b95968c0c85edc292fbf4e08b0a165e3a5c4d2faead6ce5648817e1",
+  "state": "PASS"
+}

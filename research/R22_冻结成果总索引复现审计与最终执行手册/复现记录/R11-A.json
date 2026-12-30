@@ -1,0 +1,42 @@
+{
+  "study": "R11-A",
+  "entry": [
+    "R11A_verify.js"
+  ],
+  "before": "4a44eae2b0b2f69923fdab5758e369de00738b3efeb7c60bcd27ccbb857c4e01",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R11A_verify.js",
+      "exit": 1,
+      "stdout": "f727cc740a8c069dc03fdcb78dd8c45509ab5f2dd35c99f3d09ea31e01eb7882",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": ""
+    }
+  ],
+  "exit": 1,
+  "tests": 20,
+  "restore": null,
+  "final": "4a44eae2b0b2f69923fdab5758e369de00738b3efeb7c60bcd27ccbb857c4e01",
+  "changed": [],
+  "failedCases": [
+    "T01",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T16",
+    "T17",
+    "T18",
+    "T19"
+  ],
+  "finalAudit": "401d4b940f40eac96d710fe3650ab7071bbc87d264a05cd731a07d51cf13f393",
+  "state": "FAIL"
+}

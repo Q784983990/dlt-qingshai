@@ -1,0 +1,164 @@
+[
+  {
+    "name": "T01 修改D实际角色编号",
+    "changed": true,
+    "expectedCode": "ERR_D_R02A",
+    "actualCode": "ERR_D_R02A",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 与 R02A 不一致"
+  },
+  {
+    "name": "T02 修改D可承担角色编号",
+    "changed": true,
+    "expectedCode": "ERR_D_ROLES",
+    "actualCode": "ERR_D_ROLES",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 角色不一致"
+  },
+  {
+    "name": "T03 修改D池内同角色号码",
+    "changed": true,
+    "expectedCode": "ERR_D_POOL_ROLE",
+    "actualCode": "ERR_D_POOL_ROLE",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 池内同角色不一致"
+  },
+  {
+    "name": "T04 重复逐期基准记录",
+    "changed": true,
+    "expectedCode": "ERR_DUP_KEY",
+    "actualCode": "ERR_DUP_KEY",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "重复逐期基准 17012|M0"
+  },
+  {
+    "name": "T05 清空某一期U0",
+    "changed": true,
+    "expectedCode": "ERR_U0",
+    "actualCode": "ERR_U0",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "U0错误 17012"
+  },
+  {
+    "name": "T06 修改参与次数",
+    "changed": true,
+    "expectedCode": "ERR_PART_SUM",
+    "actualCode": "ERR_PART_SUM",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "参与次数和失败 17012"
+  },
+  {
+    "name": "T07 修改参与比例",
+    "changed": true,
+    "expectedCode": "ERR_PART_RATIO",
+    "actualCode": "ERR_PART_RATIO",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "参与比例失败 17012"
+  },
+  {
+    "name": "T08 修改J3候补号码",
+    "changed": true,
+    "expectedCode": "ERR_J",
+    "actualCode": "ERR_J",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "J包含失败 17012 M0"
+  },
+  {
+    "name": "T09 修改R03参考实际次数",
+    "changed": true,
+    "expectedCode": "ERR_42",
+    "actualCode": "ERR_42",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "42组不一致 M0|all|E3"
+  },
+  {
+    "name": "T10 修改R03参考比例ratio",
+    "changed": true,
+    "expectedCode": "ERR_42",
+    "actualCode": "ERR_42",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "42组不一致 M0|all|E3"
+  },
+  {
+    "name": "T11 修改原始联动J3布尔值",
+    "changed": true,
+    "expectedCode": "ERR_J_JOINT",
+    "actualCode": "ERR_J_JOINT",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "J与原始补全不一致"
+  },
+  {
+    "name": "T12 修改输入摘要校验值",
+    "changed": true,
+    "expectedCode": "ERR_FINGERPRINT",
+    "actualCode": "ERR_FINGERPRINT",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "npy 指纹不一致 issue.npy"
+  },
+  {
+    "name": "T13 删除1条D类角色记录",
+    "changed": true,
+    "expectedCode": "ERR_D_SET",
+    "actualCode": "ERR_D_SET",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 记录缺失 26128 M0"
+  },
+  {
+    "name": "T14 删除17012期M0候补03的原始补全记录",
+    "changed": true,
+    "expectedCode": "ERR_JOINT_SET",
+    "actualCode": "ERR_JOINT_SET",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "原始补全数量/去重错误"
+  },
+  {
+    "name": "T15 删除M0全部时段J3的ratio字段",
+    "changed": true,
+    "expectedCode": "ERR_42_FIELD",
+    "actualCode": "ERR_42_FIELD",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "42字段缺失 M0|all|J3.ratio"
+  },
+  {
+    "name": "T16 添加1条重复的原始补全记录",
+    "changed": true,
+    "expectedCode": "ERR_JOINT_DUP",
+    "actualCode": "ERR_JOINT_DUP",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "原始补全重复 17012|M0|2"
+  },
+  {
+    "name": "T17 删除1条D并复制另一条保持总数10",
+    "changed": true,
+    "expectedCode": "ERR_D_DUP",
+    "actualCode": "ERR_D_DUP",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "D 记录重复 17039|M0|14"
+  },
+  {
+    "name": "T18 删除1条补全并复制另一条保持总数1222",
+    "changed": true,
+    "expectedCode": "ERR_JOINT_DUP",
+    "actualCode": "ERR_JOINT_DUP",
+    "caught": true,
+    "passed": true,
+    "errorMessage": "原始补全重复 17012|M0|3"
+  }
+]

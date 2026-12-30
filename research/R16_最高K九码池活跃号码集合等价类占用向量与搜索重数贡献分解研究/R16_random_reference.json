@@ -1,0 +1,4961 @@
+{
+  "all.all": {
+    "denom": 1486,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": -0.00113056050356731,
+        "analyticMean": 1.2533734497716804e-16,
+        "variance": 0.00018922670130532238,
+        "simMean": -0.000031301827164360394,
+        "simVariance": 0.00018915217030751502,
+        "ci95": [
+          -0.026842528578617478,
+          0.0269558806835046
+        ],
+        "p": 0.9345553272233639,
+        "mcSE": 0.0005529994013640302,
+        "meanSE": 0.000030759283257686805,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": 0.012874614045220523,
+        "analyticMean": 6.600832971652152e-17,
+        "variance": 0.00025418732504856463,
+        "simMean": -0.000025065542931248155,
+        "simVariance": 0.00025428410027977387,
+        "ci95": [
+          -0.031204581391819412,
+          0.031313003134161355
+        ],
+        "p": 0.41933790331048343,
+        "mcSE": 0.0011033893831228646,
+        "meanSE": 0.000035650198109447066,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": 0.0007326346764394852,
+        "analyticMean": 1.5299833591672885e-17,
+        "variance": 0.000010233993995258819,
+        "simMean": 9.062367540199297e-8,
+        "simVariance": 0.00001026182877994465,
+        "ci95": [
+          -0.00621686542612996,
+          0.0063349210414926855
+        ],
+        "p": 0.8185759071204644,
+        "mcSE": 0.0008617116437717819,
+        "meanSE": 0.00000715331880851777,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": 0.004396316218335902,
+        "analyticMean": 1.8191471058830224e-17,
+        "variance": 0.000015250198304700651,
+        "simMean": 0.000006796869774791118,
+        "simVariance": 0.000015316671074905603,
+        "ci95": [
+          -0.007536662102875854,
+          0.007787634418928634
+        ],
+        "p": 0.26070869645651773,
+        "mcSE": 0.0009816813944668124,
+        "meanSE": 0.000008732181372572564,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": 0.00044266882799763526,
+        "analyticMean": 8.768440039470818e-19,
+        "variance": 5.417104073881516e-7,
+        "simMean": 1.49543275452625e-7,
+        "simVariance": 5.428543401001861e-7,
+        "ci95": [
+          -0.0014024024231840773,
+          0.001479806778506794
+        ],
+        "p": 0.5484172579137104,
+        "mcSE": 0.0011127797831020235,
+        "meanSE": 0.0000016457679170954688,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": 0.0025466175972804566,
+        "analyticMean": -3.826513698247498e-19,
+        "variance": 9.963950227884808e-7,
+        "simMean": 0.0000013563610085764748,
+        "simVariance": 0.0000010009602436571156,
+        "ci95": [
+          -0.0018752422651233487,
+          0.002048618180311806
+        ],
+        "p": 0.011359943200283999,
+        "mcSE": 0.00023696935340640908,
+        "meanSE": 0.000002232033851432904,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": 0.00006232983874243697,
+        "analyticMean": -1.898725506416606e-20,
+        "variance": 4.81336749145458e-9,
+        "simMean": -7.320581947991028e-8,
+        "simVariance": 4.806934724261302e-9,
+        "ci95": [
+          -0.0001261957756813207,
+          0.00014503148467016978
+        ],
+        "p": 0.36779816100919493,
+        "mcSE": 0.0010782455049000883,
+        "meanSE": 1.551349008356047e-7,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": 0.0002547749976093148,
+        "analyticMean": 1.6070080023589047e-19,
+        "variance": 1.4109861671223031e-8,
+        "simMean": 2.2935803355876503e-7,
+        "simVariance": 1.4090031476554946e-8,
+        "ci95": [
+          -0.00019280455465139088,
+          0.0002696428351845557
+        ],
+        "p": 0.031929840350798246,
+        "mcSE": 0.0003931305485838692,
+        "meanSE": 2.6561119772350554e-7,
+        "variableN": 1486,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.012788453278036339,
+        "analyticMean": -4.889587378714569e-17,
+        "variance": 0.000057259105384058707,
+        "simMean": 0.000008902274834972665,
+        "simVariance": 0.0000573376923518969,
+        "ci95": [
+          -0.014793331385424196,
+          0.014904571052382394
+        ],
+        "p": 0.09040454797726011,
+        "mcSE": 0.0006412158984393921,
+        "meanSE": 0.000016920269705896936,
+        "variableN": 1461,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0.001216721270751591,
+        "analyticMean": 5.610240885683917e-18,
+        "variance": 0.000005035222399617247,
+        "simMean": -0.000004776339680766572,
+        "simVariance": 0.000005013843030833949,
+        "ci95": [
+          -0.004411706999668372,
+          0.004369961928026625
+        ],
+        "p": 0.5857420712896435,
+        "mcSE": 0.0011014724172918758,
+        "meanSE": 0.0000050175802931379415,
+        "variableN": 862,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.014171692656288792,
+        "analyticMean": -4.971574707001076e-17,
+        "variance": 0.00006281490097032295,
+        "simMean": 0.00000763617899192998,
+        "simVariance": 0.00006296058100476418,
+        "ci95": [
+          -0.015474478074288811,
+          0.015642917218505456
+        ],
+        "p": 0.07417462912685437,
+        "mcSE": 0.0005859724973100187,
+        "meanSE": 0.000017722147297988884,
+        "variableN": 1461,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": -0.0001665181075008659,
+        "analyticMean": 6.742024005559759e-18,
+        "variance": 0.000004323833903859033,
+        "simMean": -0.000003510243837723808,
+        "simVariance": 0.000004316910341267888,
+        "ci95": [
+          -0.004087638681732318,
+          0.0040596446792787195
+        ],
+        "p": 0.936760316198419,
+        "mcSE": 0.0005442445507042629,
+        "meanSE": 0.000004649641870004094,
+        "variableN": 864,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": 0.0013832393782524566,
+        "analyticMean": -1.0711064384176708e-18,
+        "variance": 0.0000033815102227285904,
+        "simMean": -0.000001266095843042325,
+        "simVariance": 0.0000033969266623330343,
+        "ci95": [
+          -0.0036091486246231153,
+          0.0036186383307486684
+        ],
+        "p": 0.45167274163629184,
+        "mcSE": 0.0011127993442194496,
+        "meanSE": 0.000004111879267882625,
+        "variableN": 830,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": 0.001838902586196635,
+        "analyticMean": 5.1186325488124e-18,
+        "variance": 0.00001862617880864301,
+        "simMean": -0.00001544578312166136,
+        "simVariance": 0.00001866065263715806,
+        "ci95": [
+          -0.00852588803534284,
+          0.008436585884506834
+        ],
+        "p": 0.6705466472667637,
+        "mcSE": 0.0010509848740730431,
+        "meanSE": 0.000009650434914718354,
+        "variableN": 875,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.0037821974153525307,
+        "analyticMean": -5.083536336832188e-18,
+        "variance": 0.000004447553203305467,
+        "simMean": 0.000004849959473250466,
+        "simVariance": 0.000004432894145641308,
+        "ci95": [
+          -0.004100188606480182,
+          0.00416835577992485
+        ],
+        "p": 0.07280463597682012,
+        "mcSE": 0.0005809652354362645,
+        "meanSE": 0.000004715693588066058,
+        "variableN": 787,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": -0.00011851587345608167,
+        "analyticMean": 4.0259070587452655e-19,
+        "variance": 4.3767185316204823e-7,
+        "simMean": 5.287396727368089e-7,
+        "simVariance": 4.37950997824249e-7,
+        "ci95": [
+          -0.0012956073579802638,
+          0.001301776748701002
+        ],
+        "p": 0.8569507152464237,
+        "mcSE": 0.0007828990576219469,
+        "meanSE": 0.0000014793104021165543,
+        "variableN": 491,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.004343631918797867,
+        "analyticMean": -4.915655863019447e-18,
+        "variance": 0.0000048738279802056055,
+        "simMean": 0.000005433645686933597,
+        "simVariance": 0.000004863840922416008,
+        "ci95": [
+          -0.0042792169976000796,
+          0.004363160811638384
+        ],
+        "p": 0.04883975580122099,
+        "mcSE": 0.0004819462317235092,
+        "meanSE": 0.000004936510903566205,
+        "variableN": 787,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": -0.000679950376901419,
+        "analyticMean": 2.8444727279870334e-19,
+        "variance": 3.793353788476845e-7,
+        "simMean": -5.494654094636766e-8,
+        "simVariance": 3.7914330128422365e-7,
+        "ci95": [
+          -0.0012137464967068694,
+          0.0011979763144878018
+        ],
+        "p": 0.2696336518317408,
+        "mcSE": 0.000992298709138585,
+        "meanSE": 0.0000013771989305247164,
+        "variableN": 490,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": 0.0005614345034453379,
+        "analyticMean": 1.9202078824711284e-19,
+        "variance": 3.0877090467141006e-7,
+        "simMean": 5.836862136831965e-7,
+        "simVariance": 3.097522559610456e-7,
+        "ci95": [
+          -0.0010716566956582815,
+          0.001107828258538253
+        ],
+        "p": 0.31291343543282285,
+        "mcSE": 0.001036818733816214,
+        "meanSE": 0.0000012425194257463544,
+        "variableN": 469,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": -0.0007744865707019064,
+        "analyticMean": 3.0101855197340307e-19,
+        "variance": 0.0000015834661740376776,
+        "simMean": -0.000003582222567374172,
+        "simVariance": 0.0000015813398603992424,
+        "ci95": [
+          -0.002463750638454526,
+          0.0024703513674763367
+        ],
+        "p": 0.5374223128884356,
+        "mcSE": 0.0011148981354771386,
+        "meanSE": 0.0000028137751989432962,
+        "variableN": 494,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.0016528568845870703,
+        "analyticMean": -7.148059387991194e-19,
+        "variance": 4.4380862678555894e-7,
+        "simMean": 0.000002265716752218991,
+        "simVariance": 4.427903349000927e-7,
+        "ci95": [
+          -0.0012576370513806947,
+          0.001349367344959703
+        ],
+        "p": 0.013289933550332249,
+        "mcSE": 0.0002560596728944252,
+        "meanSE": 0.0000014896453047379416,
+        "variableN": 289,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0.00045109188469572486,
+        "analyticMean": 6.41148273848346e-20,
+        "variance": 4.940436098022345e-8,
+        "simMean": -5.282534417304901e-8,
+        "simVariance": 4.92774738769818e-8,
+        "ci95": [
+          -0.00042464189794564456,
+          0.0004499346802975628
+        ],
+        "p": 0.04315478422607887,
+        "mcSE": 0.00045438116611760796,
+        "meanSE": 4.970128820273346e-7,
+        "variableN": 181,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.002077707582075092,
+        "analyticMean": -7.235121772946951e-19,
+        "variance": 4.879241439058071e-7,
+        "simMean": 0.0000024687058059089582,
+        "simVariance": 4.870371952712457e-7,
+        "ci95": [
+          -0.001308861146106628,
+          0.0014214591101080873
+        ],
+        "p": 0.0032999835000824995,
+        "mcSE": 0.00012823988476643456,
+        "meanSE": 0.0000015619285257427868,
+        "variableN": 289,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0.000026241187207703276,
+        "analyticMean": 6.609634797443396e-20,
+        "variance": 4.118550180077914e-8,
+        "simMean": -2.5581439786305455e-7,
+        "simVariance": 4.107885047510723e-8,
+        "ci95": [
+          -0.0004030719799502841,
+          0.00039328963145856036
+        ],
+        "p": 0.8959505202473987,
+        "mcSE": 0.0006827268323268622,
+        "meanSE": 4.537923633159726e-7,
+        "variableN": 180,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": 0.00042485069748802144,
+        "analyticMean": 1.5947441430677626e-20,
+        "variance": 3.75369360945612e-8,
+        "simMean": 2.0298905369000535e-7,
+        "simVariance": 3.7456747523706923e-8,
+        "ci95": [
+          -0.0003581532794178754,
+          0.00040260749990765333
+        ],
+        "p": 0.029654851725741373,
+        "mcSE": 0.00037931149135549315,
+        "meanSE": 4.3322590004846894e-7,
+        "variableN": 172,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": -0.0009398642403872524,
+        "analyticMean": 1.3359818303928325e-20,
+        "variance": 1.8131791361500432e-7,
+        "simMean": 0.000001401965096070837,
+        "simVariance": 1.8087487473670294e-7,
+        "ci95": [
+          -0.0008220796622957127,
+          0.0008471597203789631
+        ],
+        "p": 0.028164859175704122,
+        "mcSE": 0.00036994323810090707,
+        "meanSE": 9.521499714199553e-7,
+        "variableN": 182,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": 0.00017169992754437338,
+        "analyticMean": -2.1732569943507527e-20,
+        "variance": 9.362895434969235e-9,
+        "simMean": 7.185958925924062e-8,
+        "simVariance": 9.333895779081435e-9,
+        "ci95": [
+          -0.00016617335823247275,
+          0.00021197275410603177
+        ],
+        "p": 0.07009464952675237,
+        "mcSE": 0.0005708826045452521,
+        "meanSE": 2.1636653432276945e-7,
+        "variableN": 54,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": 0.000020745231322502445,
+        "analyticMean": 1.0718285322892235e-21,
+        "variance": 1.428326291438903e-9,
+        "simMean": -3.597838594574809e-8,
+        "simVariance": 1.4245468122492082e-9,
+        "ci95": [
+          -0.0000668578540760857,
+          0.00008597821633093714
+        ],
+        "p": 0.5308623456882715,
+        "mcSE": 0.0011159021364318146,
+        "meanSE": 8.450817390758433e-8,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": 0.00020720433006441195,
+        "analyticMean": -2.541018933455205e-20,
+        "variance": 1.0244482980872419e-8,
+        "simMean": 1.995320210075267e-8,
+        "simVariance": 1.0206803676074883e-8,
+        "ci95": [
+          -0.00017153684145298852,
+          0.00022318063080085498
+        ],
+        "p": 0.03889480552597237,
+        "mcSE": 0.0004323308896497517,
+        "meanSE": 2.2632369496886997e-7,
+        "variableN": 54,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": -0.000014759171197536154,
+        "analyticMean": 2.7529566333301452e-21,
+        "variance": 9.97294254815984e-10,
+        "simMean": 1.5928001212745843e-8,
+        "simVariance": 9.927349968231486e-10,
+        "ci95": [
+          -0.00006151096367669973,
+          0.00006608756798743093
+        ],
+        "p": 0.5793321033394833,
+        "mcSE": 0.0011038714086788678,
+        "meanSE": 7.06149507829604e-8,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": 0.00003550440252003859,
+        "analyticMean": -2.036999145192411e-21,
+        "variance": 7.657880945169003e-10,
+        "simMean": -5.190638715849315e-8,
+        "simVariance": 7.594084889528567e-10,
+        "ci95": [
+          -0.00005074643024336458,
+          0.0000606175716942823
+        ],
+        "p": 0.1614441927790361,
+        "mcSE": 0.0008227392217372451,
+        "meanSE": 6.187843301655676e-8,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": -0.00003794020331094557,
+        "analyticMean": 5.787823414509445e-21,
+        "variance": 4.735023845825683e-9,
+        "simMean": -2.615393610158921e-7,
+        "simVariance": 4.6657828714078186e-9,
+        "ci95": [
+          -0.00013885621084910443,
+          0.00013860344315308332
+        ],
+        "p": 0.4964475177624112,
+        "mcSE": 0.0011180057689250792,
+        "meanSE": 1.5386721297641163e-7,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      }
+    }
+  },
+  "all.single": {
+    "denom": 595,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": -0.009943319817715882,
+        "analyticMean": 1.109685639454783e-16,
+        "variance": 0.0005016541433876389,
+        "simMean": -0.0000895309092509296,
+        "simVariance": 0.0005006170237845295,
+        "ci95": [
+          -0.04392187618862864,
+          0.043686699683568336
+        ],
+        "p": 0.6567017164914175,
+        "mcSE": 0.0010617075210448577,
+        "meanSE": 0.000050082638877541134,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": 0.00872348939575844,
+        "analyticMean": 5.858046007832336e-17,
+        "variance": 0.0006525429181629583,
+        "simMean": -0.00008811066426562658,
+        "simVariance": 0.0006517157722664777,
+        "ci95": [
+          -0.04984393757502993,
+          0.05005202080832337
+        ],
+        "p": 0.7348363258183709,
+        "mcSE": 0.000987045845126071,
+        "meanSE": 0.00005712017674005213,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": 0.0010699896047895205,
+        "analyticMean": 2.0848027359855683e-17,
+        "variance": 0.000027504923323574187,
+        "simMean": -0.000014990178495776953,
+        "simVariance": 0.00002745560817412757,
+        "ci95": [
+          -0.010125072781772014,
+          0.010420240804185152
+        ],
+        "p": 0.8385708071459643,
+        "mcSE": 0.0008227083582550084,
+        "meanSE": 0.000011727089008695676,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": 0.00528512943802747,
+        "analyticMean": 1.648319550385423e-17,
+        "variance": 0.000039349783121047216,
+        "simMean": -0.000016489890879611754,
+        "simVariance": 0.00003924530418801155,
+        "ci95": [
+          -0.012012043853057678,
+          0.012554438431466114
+        ],
+        "p": 0.3983830080849596,
+        "mcSE": 0.00109470084259157,
+        "meanSE": 0.000014026721484553547,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": 0.0007548429898019928,
+        "analyticMean": 6.9680575420159375e-19,
+        "variance": 0.0000014984293000512314,
+        "simMean": -0.0000020917844728514575,
+        "simVariance": 0.0000014993780632184031,
+        "ci95": [
+          -0.0022855082008980013,
+          0.002501842476660375
+        ],
+        "p": 0.5393023034884825,
+        "mcSE": 0.0011145746474339419,
+        "meanSE": 0.0000027371785656504322,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": 0.0026624857269631243,
+        "analyticMean": -9.553557468057689e-19,
+        "variance": 0.0000025913546349357887,
+        "simMean": -2.668273148222205e-7,
+        "simVariance": 0.0000025918416282020357,
+        "ci95": [
+          -0.0029333227551598855,
+          0.0033617209766185385
+        ],
+        "p": 0.09604451977740111,
+        "mcSE": 0.0006588625425615328,
+        "meanSE": 0.0000035995518019163086,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": 0.00009574965132739953,
+        "analyticMean": -4.525335757153366e-21,
+        "variance": 1.4030689549555822e-8,
+        "simMean": -2.305202347047945e-7,
+        "simVariance": 1.4028479780727928e-8,
+        "ci95": [
+          -0.00020583979831459342,
+          0.00025657858429730665
+        ],
+        "p": 0.4161229193854031,
+        "mcSE": 0.0011021901726734195,
+        "meanSE": 2.648649613440387e-7,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": 0.00024175825895223377,
+        "analyticMean": 3.192724505210433e-20,
+        "variance": 3.6843902689440744e-8,
+        "simMean": 5.629656597085553e-7,
+        "simVariance": 3.712259808920822e-8,
+        "ci95": [
+          -0.0002785959144631639,
+          0.00045981119441212997
+        ],
+        "p": 0.16371418142909286,
+        "mcSE": 0.0008273809528509069,
+        "meanSE": 4.292080072030387e-7,
+        "variableN": 595,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.018666809213474512,
+        "analyticMean": -5.165246730085296e-17,
+        "variance": 0.00014956045153114046,
+        "simMean": -0.00001954016627744644,
+        "simVariance": 0.00014923038318626666,
+        "ci95": [
+          -0.023902218397569962,
+          0.024012947668856616
+        ],
+        "p": 0.12631436842815785,
+        "mcSE": 0.000742829215758082,
+        "meanSE": 0.000027345973335313962,
+        "variableN": 584,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.018666809213474512,
+        "analyticMean": -5.165246730085296e-17,
+        "variance": 0.00014956045153114046,
+        "simMean": -0.00001954016627744644,
+        "simVariance": 0.00014923038318626666,
+        "ci95": [
+          -0.023902218397569962,
+          0.024012947668856616
+        ],
+        "p": 0.12631436842815785,
+        "mcSE": 0.000742829215758082,
+        "meanSE": 0.000027345973335313962,
+        "variableN": 584,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.004215139833237958,
+        "analyticMean": -5.355763374064929e-18,
+        "variance": 0.0000118776877742371,
+        "simMean": 0.00000195718328908409,
+        "simVariance": 0.000011837588364900454,
+        "ci95": [
+          -0.006606624246543616,
+          0.006852686461866732
+        ],
+        "p": 0.22039889800550996,
+        "mcSE": 0.0009268851702435065,
+        "meanSE": 0.000007706389483486123,
+        "variableN": 293,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.004215139833237958,
+        "analyticMean": -5.355763374064929e-18,
+        "variance": 0.0000118776877742371,
+        "simMean": 0.00000195718328908409,
+        "simVariance": 0.000011837588364900454,
+        "ci95": [
+          -0.006606624246543616,
+          0.006852686461866732
+        ],
+        "p": 0.22039889800550996,
+        "mcSE": 0.0009268851702435065,
+        "meanSE": 0.000007706389483486123,
+        "variableN": 293,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.0019076427371611361,
+        "analyticMean": -9.063734962083451e-19,
+        "variance": 0.00000112994150599171,
+        "simMean": 0.0000029207398235773774,
+        "simVariance": 0.000001130363916262913,
+        "ci95": [
+          -0.0019815573873331045,
+          0.0021824586952904203
+        ],
+        "p": 0.07208963955180224,
+        "mcSE": 0.000578328295266164,
+        "meanSE": 0.0000023769113424691613,
+        "variableN": 107,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.0019076427371611361,
+        "analyticMean": -9.063734962083451e-19,
+        "variance": 0.00000112994150599171,
+        "simMean": 0.0000029207398235773774,
+        "simVariance": 0.000001130363916262913,
+        "ci95": [
+          -0.0019815573873331045,
+          0.0021824586952904203
+        ],
+        "p": 0.07208963955180224,
+        "mcSE": 0.000578328295266164,
+        "meanSE": 0.0000023769113424691613,
+        "variableN": 107,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": 0.00014600860762483306,
+        "analyticMean": -4.952961706259508e-20,
+        "variance": 2.5834172823119172e-8,
+        "simMean": 4.993567117694e-7,
+        "simVariance": 2.5831679250830844e-8,
+        "ci95": [
+          -0.0002627110707226964,
+          0.00036293982455604996
+        ],
+        "p": 0.3541482292588537,
+        "mcSE": 0.0010694093252157288,
+        "meanSE": 3.5940348372768435e-7,
+        "variableN": 18,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": 0.00014600860762483306,
+        "analyticMean": -4.952961706259508e-20,
+        "variance": 2.5834172823119172e-8,
+        "simMean": 4.993567117694e-7,
+        "simVariance": 2.5831679250830844e-8,
+        "ci95": [
+          -0.0002627110707226964,
+          0.00036293982455604996
+        ],
+        "p": 0.3541482292588537,
+        "mcSE": 0.0010694093252157288,
+        "meanSE": 3.5940348372768435e-7,
+        "variableN": 18,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      }
+    }
+  },
+  "all.multi": {
+    "denom": 891,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": 0.00475450323595947,
+        "analyticMean": 1.3493265890966542e-16,
+        "variance": 0.0003026291557586052,
+        "simMean": 0.000007582913398499672,
+        "simVariance": 0.00030391529457747546,
+        "ci95": [
+          -0.034012664428159915,
+          0.034204019609899175
+        ],
+        "p": 0.7846260768696156,
+        "mcSE": 0.0009192061693815258,
+        "meanSE": 0.00003889917452585628,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": 0.015646689428419132,
+        "analyticMean": 7.096857936268054e-17,
+        "variance": 0.00041603077516693386,
+        "simMean": 0.00001703529567027323,
+        "simVariance": 0.00041698504802447695,
+        "ci95": [
+          -0.03992884954488691,
+          0.040210747769999736
+        ],
+        "p": 0.44305278473607634,
+        "mcSE": 0.0011107587827104595,
+        "meanSE": 0.00004560870394820126,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": 0.0005073527658129238,
+        "analyticMean": 1.1594810817184967e-17,
+        "variance": 0.000016200455892918472,
+        "simMean": 0.00001016141749341688,
+        "simVariance": 0.00001626981992444952,
+        "ci95": [
+          -0.00779260150068525,
+          0.008021896799811794
+        ],
+        "p": 0.8995955020224898,
+        "mcSE": 0.0006720246824462415,
+        "meanSE": 0.00000900012663603087,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": 0.0038027765261737807,
+        "analyticMean": 1.9332238685329363e-17,
+        "variance": 0.000024871007022737717,
+        "simMean": 0.00002234751241156964,
+        "simVariance": 0.00002500687751719898,
+        "ci95": [
+          -0.009576155762203577,
+          0.010042964191474988
+        ],
+        "p": 0.4463027684861576,
+        "mcSE": 0.0011115678281772752,
+        "meanSE": 0.00001115145887826739,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": 0.0002342023563101067,
+        "analyticMean": 9.970715669084342e-19,
+        "variance": 8.385656311238817e-7,
+        "simMean": 0.0000016462772936803785,
+        "simVariance": 8.384127745054583e-7,
+        "ci95": [
+          -0.0017218557892918862,
+          0.0018525259263625668
+        ],
+        "p": 0.7979460102699486,
+        "mcSE": 0.0008978534818226738,
+        "meanSE": 0.0000020476396547291736,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": 0.0024692421346977048,
+        "analyticMean": -2.0568598220636356e-22,
+        "variance": 0.0000016158985781348703,
+        "simMean": 0.0000024403083176924432,
+        "simVariance": 0.0000016197302239558616,
+        "ci95": [
+          -0.002356728524791657,
+          0.0026298854863997397
+        ],
+        "p": 0.05152474237628812,
+        "mcSE": 0.0004943174248362344,
+        "meanSE": 0.0000028424448790916515,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": 0.00004001245547862914,
+        "analyticMean": -2.864476571250785e-20,
+        "variance": 7.131602813744901e-9,
+        "simMean": 3.184701672526026e-8,
+        "simVariance": 7.118412999489793e-9,
+        "ci95": [
+          -0.00015043730154139375,
+          0.00017914553833077264
+        ],
+        "p": 0.6342518287408563,
+        "mcSE": 0.0010769782878028132,
+        "meanSE": 1.8883329703398312e-7,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": 0.00026346743251499526,
+        "analyticMean": 2.4669436402304293e-19,
+        "variance": 2.2816615403717596e-8,
+        "simMean": 6.578530125383254e-9,
+        "simVariance": 2.2706317409062608e-8,
+        "ci95": [
+          -0.00023168753973244294,
+          0.0003539640223310804
+        ],
+        "p": 0.06463967680161599,
+        "mcSE": 0.0005498244673739002,
+        "meanSE": 3.377618643639154e-7,
+        "variableN": 891,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.008862951839668563,
+        "analyticMean": -4.705505095812692e-17,
+        "variance": 0.00009257204621265014,
+        "simMean": 0.000027895824174915035,
+        "simVariance": 0.00009280560612618627,
+        "ci95": [
+          -0.018887749782327136,
+          0.01886326600964479
+        ],
+        "p": 0.3577482112589437,
+        "mcSE": 0.0010718312101258526,
+        "meanSE": 0.00002151418673952726,
+        "variableN": 877,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0.0020292343527910936,
+        "analyticMean": 9.356698042790461e-18,
+        "variance": 0.00001400557257566966,
+        "simMean": -0.000007965926785206505,
+        "simVariance": 0.000013946105430556453,
+        "ci95": [
+          -0.0073577964102213254,
+          0.007288174438886155
+        ],
+        "p": 0.5857420712896435,
+        "mcSE": 0.0011014724172918758,
+        "meanSE": 0.000008368265225143638,
+        "variableN": 862,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.011169903260637286,
+        "analyticMean": -4.842242660160323e-17,
+        "variance": 0.00010802560359770693,
+        "simMean": 0.000025784243453522325,
+        "simVariance": 0.0001083316695084125,
+        "ci95": [
+          -0.020346185038559898,
+          0.02038752925455796
+        ],
+        "p": 0.2829035854820726,
+        "mcSE": 0.001007147324882165,
+        "meanSE": 0.000023240654422553048,
+        "variableN": 877,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": -0.0002777170681776506,
+        "analyticMean": 1.1244273481775311e-17,
+        "variance": 0.000012026831138628964,
+        "simMean": -0.000005854346063813307,
+        "simVariance": 0.000012007573109756577,
+        "ci95": [
+          -0.006817318833955359,
+          0.006770630744565856
+        ],
+        "p": 0.936760316198419,
+        "mcSE": 0.0005442445507042629,
+        "meanSE": 0.00000775462156995071,
+        "variableN": 864,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": 0.002306951420968743,
+        "analyticMean": -1.7863795370243083e-18,
+        "variance": 0.000009405738829608446,
+        "simMean": -0.0000021115807213926545,
+        "simVariance": 0.000009448619967044182,
+        "ci95": [
+          -0.0060192983795622325,
+          0.006035125207062313
+        ],
+        "p": 0.45167274163629184,
+        "mcSE": 0.0011127993442194496,
+        "meanSE": 0.000006857747016917599,
+        "variableN": 830,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": 0.003066901507394163,
+        "analyticMean": 8.536799065696103e-18,
+        "variance": 0.00005180909171592501,
+        "simMean": -0.000025760307204026734,
+        "simVariance": 0.00005190498136466663,
+        "ci95": [
+          -0.0142193822901453,
+          0.014070445145204438
+        ],
+        "p": 0.6705466472667637,
+        "mcSE": 0.0010509848740730431,
+        "meanSE": 0.000016094889206814225,
+        "variableN": 875,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.003493083230569337,
+        "analyticMean": -4.90174611556005e-18,
+        "variance": 0.000007074197239954132,
+        "simMean": 0.00000678172359174524,
+        "simVariance": 0.000007073996163517878,
+        "ci95": [
+          -0.005143228403761601,
+          0.005281626878252917
+        ],
+        "p": 0.18912905435472824,
+        "mcSE": 0.0008756690446556121,
+        "meanSE": 0.000005947351191898008,
+        "variableN": 494,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": -0.00019765947020845945,
+        "analyticMean": 6.714363512116122e-19,
+        "variance": 0.000001217393079649245,
+        "simMean": 8.818262106474761e-7,
+        "simVariance": 0.0000012181695261525344,
+        "ci95": [
+          -0.0021607997014126508,
+          0.0021710889434003243
+        ],
+        "p": 0.8569507152464237,
+        "mcSE": 0.0007828990576219469,
+        "meanSE": 0.000002467177617895847,
+        "variableN": 491,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.004429437520266052,
+        "analyticMean": -4.6217569078319506e-18,
+        "variance": 0.000008259889122303973,
+        "simMean": 0.00000775518903903282,
+        "simVariance": 0.000008268172682094314,
+        "ci95": [
+          -0.005555815514394131,
+          0.005713188805189767
+        ],
+        "p": 0.12303438482807585,
+        "mcSE": 0.0007344961707798509,
+        "meanSE": 0.000006426464472127724,
+        "variableN": 494,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": -0.0011340137599051723,
+        "analyticMean": 4.743980329729216e-19,
+        "variance": 0.000001055129000731774,
+        "simMean": -9.16392366400108e-8,
+        "simVariance": 0.0000010545947331181769,
+        "ci95": [
+          -0.0020242730573584826,
+          0.001997971720907827
+        ],
+        "p": 0.2696336518317408,
+        "mcSE": 0.000992298709138585,
+        "meanSE": 0.0000022968772286865638,
+        "variableN": 490,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": 0.000936354289696714,
+        "analyticMean": 3.2025015862537566e-19,
+        "variance": 8.588524937765093e-7,
+        "simMean": 9.734654472875971e-7,
+        "simVariance": 8.615821421650843e-7,
+        "ci95": [
+          -0.001787297249997987,
+          0.0018476237847226081
+        ],
+        "p": 0.31291343543282285,
+        "mcSE": 0.001036818733816214,
+        "meanSE": 0.0000020722602319406092,
+        "variableN": 469,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": -0.0012916801841335948,
+        "analyticMean": 5.020354301150135e-19,
+        "variance": 0.0000044044430735151786,
+        "simMean": -0.0000059743913974388875,
+        "simVariance": 0.000004398528689279863,
+        "ci95": [
+          -0.004109016216322588,
+          0.004120024839584553
+        ],
+        "p": 0.5374223128884356,
+        "mcSE": 0.0011148981354771386,
+        "meanSE": 0.0000046927833284284384,
+        "variableN": 494,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.0014827136945965312,
+        "analyticMean": -5.868792309893675e-19,
+        "variance": 7.305740945741855e-7,
+        "simMean": 0.000001828299549684401,
+        "simVariance": 7.29923531511382e-7,
+        "ci95": [
+          -0.001591078262862012,
+          0.0017541316537262794
+        ],
+        "p": 0.08068959655201724,
+        "mcSE": 0.0006090106138660061,
+        "meanSE": 0.0000019112484068982052,
+        "variableN": 182,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0.0007523260837910742,
+        "analyticMean": 1.069300039212842e-19,
+        "variance": 1.374192256762481e-7,
+        "simMean": -8.810152799229261e-8,
+        "simVariance": 1.370662866415177e-7,
+        "ci95": [
+          -0.0007082130868094589,
+          0.0007503961110237691
+        ],
+        "p": 0.04315478422607887,
+        "mcSE": 0.00045438116611760796,
+        "meanSE": 8.289126180613011e-7,
+        "variableN": 181,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.0021912750149862053,
+        "analyticMean": -6.013993997934355e-19,
+        "variance": 8.532822944717305e-7,
+        "simMean": 0.000002166842460776803,
+        "simVariance": 8.52613847372108e-7,
+        "ci95": [
+          -0.0017166288018722374,
+          0.0018958319790228874
+        ],
+        "p": 0.017639911800441,
+        "mcSE": 0.0002943530644660733,
+        "meanSE": 0.0000020655293443470257,
+        "variableN": 182,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0.000043764763401399634,
+        "analyticMean": 1.1023476216611543e-19,
+        "variance": 1.1455830323999854e-7,
+        "simMean": -4.2664443908473063e-7,
+        "simVariance": 1.1426165042837636e-7,
+        "ci95": [
+          -0.0006722390148216859,
+          0.0006559241216020434
+        ],
+        "p": 0.8959505202473987,
+        "mcSE": 0.0006827268323268622,
+        "meanSE": 7.568299123316894e-7,
+        "variableN": 180,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": 0.0007085613203896743,
+        "analyticMean": 2.6596967414126768e-20,
+        "variance": 1.0440974420129172e-7,
+        "simMean": 3.3854291109242414e-7,
+        "simVariance": 1.0418669807547983e-7,
+        "ci95": [
+          -0.0005973241001290267,
+          0.0006714643601153455
+        ],
+        "p": 0.029654851725741373,
+        "mcSE": 0.00037931149135549315,
+        "meanSE": 7.225293911021604e-7,
+        "variableN": 172,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": -0.0015674952426660573,
+        "analyticMean": 2.22813580242845e-20,
+        "variance": 5.043394306867126e-7,
+        "simMean": 0.000002338181967184315,
+        "simVariance": 5.031071091184717e-7,
+        "ci95": [
+          -0.0013710554188231527,
+          0.001412883663841907
+        ],
+        "p": 0.028164859175704122,
+        "mcSE": 0.00036994323810090707,
+        "meanSE": 0.0000015879852497531464,
+        "variableN": 182,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": 0.0001888563084109575,
+        "analyticMean": -3.170007613701581e-21,
+        "variance": 1.4522535763184358e-8,
+        "simMean": -2.136182871644808e-7,
+        "simVariance": 1.4449978520349393e-8,
+        "ci95": [
+          -0.00019474542978896567,
+          0.00027574206055307323
+        ],
+        "p": 0.10115949420252898,
+        "mcSE": 0.0006742634905406694,
+        "meanSE": 2.694673984286815e-7,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": 0.000034598668625408115,
+        "analyticMean": 1.787583837241062e-21,
+        "variance": 3.972918363646718e-9,
+        "simMean": -6.000435635845343e-8,
+        "simVariance": 3.962405666115495e-9,
+        "ci95": [
+          -0.00011150479366673777,
+          0.00014339352353285364
+        ],
+        "p": 0.5308573457132715,
+        "mcSE": 0.0011159028277935577,
+        "meanSE": 1.4094180294800257e-7,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": 0.00024807016042529797,
+        "analyticMean": -9.303500784399858e-21,
+        "variance": 1.6974689288099587e-8,
+        "simMean": -3.0018718875540527e-7,
+        "simVariance": 1.690837937293283e-8,
+        "ci95": [
+          -0.0002059520386071891,
+          0.00030036524950022243
+        ],
+        "p": 0.04925475372623137,
+        "mcSE": 0.0004838838856667975,
+        "meanSE": 2.9133047633314635e-7,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": -0.00002461518338893235,
+        "analyticMean": 4.591350793634788e-21,
+        "variance": 2.773994067508401e-9,
+        "simMean": 2.656454523247955e-8,
+        "simVariance": 2.76131239952197e-9,
+        "ci95": [
+          -0.00010258730866843524,
+          0.0001102201190003618
+        ],
+        "p": 0.5793321033394833,
+        "mcSE": 0.0011038714086788678,
+        "meanSE": 1.1777083823061635e-7,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": 0.00005921385201434046,
+        "analyticMean": -3.397284769647501e-21,
+        "variance": 2.1300550172630923e-9,
+        "simMean": -8.65689015909336e-8,
+        "simVariance": 2.112310015823256e-9,
+        "ci95": [
+          -0.00008463433820610524,
+          0.00010109731934646858
+        ],
+        "p": 0.1614441927790361,
+        "mcSE": 0.0008227392217372451,
+        "meanSE": 1.0320016999169847e-7,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": -0.0000632762537823402,
+        "analyticMean": 9.652868231157166e-21,
+        "variance": 1.3170564248617727e-8,
+        "simMean": -4.3619246966286755e-7,
+        "simVariance": 1.2977969082911635e-8,
+        "ci95": [
+          -0.00023158286119166012,
+          0.0002311612980083971
+        ],
+        "p": 0.4964475177624112,
+        "mcSE": 0.0011180057689250792,
+        "meanSE": 2.5661804543540705e-7,
+        "variableN": 36,
+        "degenerate": false,
+        "rare": true
+      }
+    }
+  },
+  "early.all": {
+    "denom": 740,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": -0.02540168121524948,
+        "analyticMean": 1.251171679345072e-16,
+        "variance": 0.00037852242419276566,
+        "simMean": -0.00005624464037180009,
+        "simVariance": 0.00037877095767106073,
+        "ci95": [
+          -0.03825743736577946,
+          0.03805077909097652
+        ],
+        "p": 0.19061904690476547,
+        "mcSE": 0.0008783035519166603,
+        "meanSE": 0.00004350416211081221,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": -0.019191484088529515,
+        "analyticMean": 6.383128350551401e-17,
+        "variance": 0.0005089496586743987,
+        "simMean": -0.0000442393044189345,
+        "simVariance": 0.0005083553167791909,
+        "ci95": [
+          -0.04389545553634054,
+          0.044254268097964816
+        ],
+        "p": 0.3952080239598802,
+        "mcSE": 0.0010932031873298004,
+        "meanSE": 0.00005044549824684056,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": -0.004933304118548069,
+        "analyticMean": 1.3158627347408196e-17,
+        "variance": 0.000020468043208622025,
+        "simMean": -0.000005161117256175648,
+        "simVariance": 0.000020465568686400093,
+        "ci95": [
+          -0.008747583613269085,
+          0.008970338578337334
+        ],
+        "p": 0.2748486257568712,
+        "mcSE": 0.000998265642693443,
+        "meanSE": 0.000010116334120772708,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": -0.004263591290869363,
+        "analyticMean": 1.8284443755409576e-17,
+        "variance": 0.00003054284704917314,
+        "simMean": 0.000004435778918577688,
+        "simVariance": 0.0000305669261606635,
+        "ci95": [
+          -0.010640516613458184,
+          0.011039707667731798
+        ],
+        "p": 0.44017779911100446,
+        "mcSE": 0.0011100029375654746,
+        "meanSE": 0.000012357760122524862,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": -0.0005606822140068058,
+        "analyticMean": 5.821983902327978e-19,
+        "variance": 0.0000010834013619858054,
+        "simMean": -0.000001565397698456079,
+        "simVariance": 0.0000010855883793064278,
+        "ci95": [
+          -0.0019643891872386165,
+          0.002109408606575324
+        ],
+        "p": 0.5897970510147449,
+        "mcSE": 0.001099855648776364,
+        "meanSE": 0.0000023274464139758464,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": -0.0005310063593598431,
+        "analyticMean": -4.316610660948375e-19,
+        "variance": 0.000001997086763504934,
+        "simMean": 0.0000010920212657238788,
+        "simVariance": 0.000001995621012299838,
+        "ci95": [
+          -0.002602107889652363,
+          0.0029250645770686323
+        ],
+        "p": 0.707721461392693,
+        "mcSE": 0.001016985237053331,
+        "meanSE": 0.000003159973705195135,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": -0.00003362557647964939,
+        "analyticMean": -1.6068499844843355e-20,
+        "variance": 9.659119950813347e-9,
+        "simMean": -2.4465408882784094e-7,
+        "simVariance": 9.663636783162563e-9,
+        "ci95": [
+          -0.0001730413598246287,
+          0.0002114381705695601
+        ],
+        "p": 0.7336763316183419,
+        "mcSE": 0.0009884213980924197,
+        "meanSE": 2.1976259862421252e-7,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": -0.00012388132558612024,
+        "analyticMean": 1.6360215734586993e-19,
+        "variance": 2.8384934088871664e-8,
+        "simMean": 2.990553870655441e-7,
+        "simVariance": 2.8465221666168945e-8,
+        "ci95": [
+          -0.0002510883141485759,
+          0.00039992889708177987
+        ],
+        "p": 0.4370078149609252,
+        "mcSE": 0.00110912574720814,
+        "meanSE": 3.7672890842668064e-7,
+        "variableN": 740,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.005472947166869359,
+        "analyticMean": -4.3193999663655483e-17,
+        "variance": 0.0001126485945441064,
+        "simMean": -0.00003889404531697977,
+        "simVariance": 0.00011325699203116289,
+        "ci95": [
+          -0.02084042856788487,
+          0.020882768825582182
+        ],
+        "p": 0.608556957215214,
+        "mcSE": 0.0010913647122758143,
+        "meanSE": 0.00002373274052275742,
+        "variableN": 727,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0.000737249959850651,
+        "analyticMean": 6.3347719775174235e-18,
+        "variance": 0.000010505068318638305,
+        "simMean": -0.000008126113528678129,
+        "simVariance": 0.000010479193970044429,
+        "ci95": [
+          -0.006380558646549888,
+          0.00630926746601965
+        ],
+        "p": 0.8202108989455053,
+        "mcSE": 0.0008586762492246756,
+        "meanSE": 0.00000724743689818625,
+        "variableN": 442,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.0027540487819029394,
+        "analyticMean": -4.744673848357359e-17,
+        "variance": 0.00012387347882708092,
+        "simMean": -0.000038704444577116305,
+        "simVariance": 0.00012456192852329512,
+        "ci95": [
+          -0.021854579121367863,
+          0.02187741411062535
+        ],
+        "p": 0.8055259723701381,
+        "mcSE": 0.0008850250849757921,
+        "meanSE": 0.000024887092922545303,
+        "variableN": 727,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": 0.0034561483448170885,
+        "analyticMean": 1.0896302694350653e-17,
+        "variance": 0.000008704279381002348,
+        "simMean": -0.000008315714268541234,
+        "simVariance": 0.00000870621833211167,
+        "ci95": [
+          -0.005817976458184266,
+          0.00576686371392329
+        ],
+        "p": 0.24053879730601346,
+        "mcSE": 0.0009557193214971382,
+        "meanSE": 0.000006597074874898097,
+        "variableN": 442,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": -0.0027188983849664376,
+        "analyticMean": -4.7148074121636715e-18,
+        "variance": 0.000006839780687235673,
+        "simMean": 1.8960073986362972e-7,
+        "simVariance": 0.000006837563820470416,
+        "ci95": [
+          -0.005106088379886818,
+          0.00514960757175419
+        ],
+        "p": 0.2985635071824641,
+        "mcSE": 0.0010232872015259714,
+        "meanSE": 0.000005847982851905293,
+        "variableN": 423,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": 0.006981059378104918,
+        "analyticMean": 3.648700238110301e-18,
+        "variance": 0.000038050060949454505,
+        "simMean": -0.000021891869147956,
+        "simVariance": 0.000038047853089320516,
+        "ci95": [
+          -0.012133472352795037,
+          0.012031085874354868
+        ],
+        "p": 0.2573687131564342,
+        "mcSE": 0.0009775736766214486,
+        "meanSE": 0.000013793125271209296,
+        "variableN": 447,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.00123283918881575,
+        "analyticMean": -4.412868908867594e-18,
+        "variance": 0.000008509858033670642,
+        "simMean": -0.000004048745140742474,
+        "simVariance": 0.000008507997318028675,
+        "ci95": [
+          -0.005657422272176319,
+          0.005784320783392902
+        ],
+        "p": 0.6715566422167889,
+        "mcSE": 0.0010501626505244335,
+        "meanSE": 0.000006522981693087388,
+        "variableN": 376,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": -0.0005631263611370195,
+        "analyticMean": 3.463166188095186e-19,
+        "variance": 8.500213177102844e-7,
+        "simMean": -3.9539862414094066e-7,
+        "simVariance": 8.485738190368132e-7,
+        "ci95": [
+          -0.0017980350723066137,
+          0.0018139707844268308
+        ],
+        "p": 0.5408972955135224,
+        "mcSE": 0.0011142876900057715,
+        "meanSE": 0.0000020615786641676863,
+        "variableN": 250,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.000632081665597518,
+        "analyticMean": -4.333803603098396e-18,
+        "variance": 0.000009321537568278885,
+        "simMean": -0.0000020162154171620554,
+        "simVariance": 0.000009324104168082894,
+        "ci95": [
+          -0.005901589887270466,
+          0.006067257620862758
+        ],
+        "p": 0.8358108209458953,
+        "mcSE": 0.0008283450142773959,
+        "meanSE": 0.000006826982337855755,
+        "variableN": 376,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": 0.00003763116208121393,
+        "analyticMean": 3.571447969576677e-19,
+        "variance": 7.239590408900573e-7,
+        "simMean": -0.0000024279283477211843,
+        "simVariance": 7.229396118661123e-7,
+        "ci95": [
+          -0.00168475464012183,
+          0.0016511324089577076
+        ],
+        "p": 0.9645651771741142,
+        "mcSE": 0.0004133956709811069,
+        "meanSE": 0.0000019025759392072335,
+        "variableN": 248,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": -0.0006007575232182334,
+        "analyticMean": 6.35685978155809e-20,
+        "variance": 5.505501999747718e-7,
+        "simMean": 0.000002032529723580292,
+        "simVariance": 5.508303821648584e-7,
+        "ci95": [
+          -0.0014227914899809086,
+          0.0014861021609815176
+        ],
+        "p": 0.41823790881045597,
+        "mcSE": 0.0011029844977249515,
+        "meanSE": 0.0000016591416455124798,
+        "variableN": 239,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": -0.00009375756106475438,
+        "analyticMean": 3.344458789265657e-19,
+        "variance": 0.0000030516622903799533,
+        "simMean": -0.000006465555867271914,
+        "simVariance": 0.000003043682276215771,
+        "ci95": [
+          -0.0034119221360029033,
+          0.0034366765124558287
+        ],
+        "p": 0.9576902115489423,
+        "mcSE": 0.00045010926591375816,
+        "meanSE": 0.000003906188865364777,
+        "variableN": 251,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.00002900773257526443,
+        "analyticMean": -6.442114296957437e-19,
+        "variance": 7.903347095855361e-7,
+        "simMean": 0.000002728817041296853,
+        "simVariance": 7.941182665610213e-7,
+        "ci95": [
+          -0.0016471817321638258,
+          0.0018393773241168337
+        ],
+        "p": 0.9739301303493483,
+        "mcSE": 0.0003563020596842639,
+        "meanSE": 0.000001987881673522768,
+        "variableN": 141,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 6.681220717031299e-7,
+        "analyticMean": 6.622927620516305e-20,
+        "variance": 9.59035395733451e-8,
+        "simMean": 3.8010495886360685e-7,
+        "simVariance": 9.573442074485044e-8,
+        "ci95": [
+          -0.0005812636318005346,
+          0.0006420134792935847
+        ],
+        "p": 0.9983900080499597,
+        "mcSE": 0.0000896493133259008,
+        "meanSE": 6.924721639652568e-7,
+        "variableN": 95,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.000020985808918356205,
+        "analyticMean": -5.810204525200402e-19,
+        "variance": 8.637540018431366e-7,
+        "simMean": 0.0000030937887063550362,
+        "simVariance": 8.665517395062301e-7,
+        "ci95": [
+          -0.0017243861770786298,
+          0.0019190402539966097
+        ],
+        "p": 0.9817750911245444,
+        "mcSE": 0.00029910501142522603,
+        "meanSE": 0.000002078165058222201,
+        "variableN": 141,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0.000008690045728611468,
+        "analyticMean": 8.48558441898677e-20,
+        "variance": 7.922557413378263e-8,
+        "simMean": 1.5133293805406424e-8,
+        "simVariance": 7.911730639403502e-8,
+        "ci95": [
+          -0.0005559783938806615,
+          0.0005577206622191842
+        ],
+        "p": 0.9737951310243449,
+        "mcSE": 0.000357198640938231,
+        "meanSE": 6.293869006175083e-7,
+        "variableN": 94,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": -0.000008021923656908423,
+        "analyticMean": 1.215837315105806e-20,
+        "variance": 5.694581558730863e-8,
+        "simMean": 3.649716650581853e-7,
+        "simVariance": 5.679972543821011e-8,
+        "ci95": [
+          -0.00044052088301780305,
+          0.0004956194925092957
+        ],
+        "p": 0.9734551327243364,
+        "mcSE": 0.00035944566555309187,
+        "meanSE": 5.336001105102426e-7,
+        "variableN": 90,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": -0.0005985086221543307,
+        "analyticMean": 8.801542521965607e-21,
+        "variance": 2.7328368154689734e-7,
+        "simMean": 4.637625899815543e-7,
+        "simVariance": 2.7330086874920934e-7,
+        "ci95": [
+          -0.0010225598802874993,
+          0.0010528976360392498
+        ],
+        "p": 0.2410237948810256,
+        "mcSE": 0.0009563768221317758,
+        "meanSE": 0.0000011689390094160116,
+        "variableN": 96,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": -0.000041848642048727765,
+        "analyticMean": -5.0668636075705284e-21,
+        "variance": 1.3453663135345305e-8,
+        "simMean": 1.1620491702244208e-7,
+        "simVariance": 1.3500982175101993e-8,
+        "ci95": [
+          -0.0001861451566356412,
+          0.00026619386813303455
+        ],
+        "p": 0.7172564137179314,
+        "mcSE": 0.0010069748028089457,
+        "meanSE": 2.593613611869095e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": -0.000048407107057743705,
+        "analyticMean": -7.602851388973488e-22,
+        "variance": 2.2641862844784325e-9,
+        "simMean": -2.652906938344452e-8,
+        "simVariance": 2.2641854131290955e-9,
+        "ci95": [
+          -0.00007932107313393007,
+          0.00011480417947541525
+        ],
+        "p": 0.21008894955525223,
+        "mcSE": 0.000910910486354238,
+        "meanSE": 1.0639986570664534e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": -0.00006385431981767773,
+        "analyticMean": -9.568311878719056e-21,
+        "variance": 1.4119118308558411e-8,
+        "simMean": 1.367000343465942e-7,
+        "simVariance": 1.4151783345389356e-8,
+        "ci95": [
+          -0.00018988172739270432,
+          0.0002735470074646019
+        ],
+        "p": 0.5889270553647232,
+        "mcSE": 0.0011002090229228249,
+        "meanSE": 2.6569830925843707e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": -0.00002640142928879374,
+        "analyticMean": 1.6595444903442347e-21,
+        "variance": 2.0017693312460747e-9,
+        "simMean": -4.702418670759481e-8,
+        "simVariance": 2.008362270841083e-9,
+        "ci95": [
+          -0.00008424561633894467,
+          0.00009928567730231942
+        ],
+        "p": 0.4207228963855181,
+        "mcSE": 0.001103891165021486,
+        "meanSE": 1.0004422350256097e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": -0.000022005677768949963,
+        "analyticMean": -2.6120765197990783e-21,
+        "variance": 9.867514424030188e-10,
+        "simMean": 2.0495117324148974e-8,
+        "simVariance": 9.884913881925113e-10,
+        "ci95": [
+          -0.000053822316703536606,
+          0.00008053562097837111
+        ],
+        "p": 0.3470882645586772,
+        "mcSE": 0.0010644670055110278,
+        "meanSE": 7.024070907967184e-8,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": -0.000023350382963018507,
+        "analyticMean": 9.816949312802143e-21,
+        "variance": 3.0478293165350886e-9,
+        "simMean": -1.0591300001637689e-8,
+        "simVariance": 3.0425690154293953e-9,
+        "ci95": [
+          -0.00010251010026122469,
+          0.0001244298563253496
+        ],
+        "p": 0.5335323323383383,
+        "mcSE": 0.0011155168817367832,
+        "meanSE": 1.2344693832847958e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      }
+    }
+  },
+  "early.single": {
+    "denom": 284,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": -0.054423202611669316,
+        "analyticMean": 1.0804695181493971e-16,
+        "variance": 0.0010630330387149918,
+        "simMean": -0.00010071385105967988,
+        "simVariance": 0.0010626648042023877,
+        "ci95": [
+          -0.06393621305210374,
+          0.06384378231989865
+        ],
+        "p": 0.09472952635236824,
+        "mcSE": 0.0006548123517062893,
+        "meanSE": 0.00007290517947015122,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": -0.029149899396378146,
+        "analyticMean": 5.99048679578946e-17,
+        "variance": 0.0013724307914000768,
+        "simMean": -0.0001432151659958982,
+        "simVariance": 0.0013730551104079824,
+        "ci95": [
+          -0.07249329309188458,
+          0.0727280348759223
+        ],
+        "p": 0.4316428417857911,
+        "mcSE": 0.001107536227219854,
+        "meanSE": 0.00008283811898516518,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": -0.008186615556500406,
+        "analyticMean": 2.0228298534669645e-17,
+        "variance": 0.00005851831134567632,
+        "simMean": -0.000011587577272553054,
+        "simVariance": 0.000058188008460136636,
+        "ci95": [
+          -0.014612292800999585,
+          0.01527760537913536
+        ],
+        "p": 0.28331358343208285,
+        "mcSE": 0.0010075886980185792,
+        "meanSE": 0.000017105307852487825,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": -0.003910596544869926,
+        "analyticMean": 1.5349113936238808e-17,
+        "variance": 0.0000829565012180341,
+        "simMean": -0.000024192094370637354,
+        "simVariance": 0.00008256543055744752,
+        "ci95": [
+          -0.01730957507211809,
+          0.018289029784535015
+        ],
+        "p": 0.6687016564917175,
+        "mcSE": 0.0010524726863366824,
+        "meanSE": 0.00002036620990980331,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": -0.00020909618142186937,
+        "analyticMean": 7.633939572301755e-19,
+        "variance": 0.000003216288385981347,
+        "simMean": -0.0000012865265117654537,
+        "simVariance": 0.0000032082013353163396,
+        "ci95": [
+          -0.0032597711041285637,
+          0.003732489136772807
+        ],
+        "p": 0.9077904610476948,
+        "mcSE": 0.0006469425781261755,
+        "meanSE": 0.0000040101673194402664,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": 0.0011222215998501785,
+        "analyticMean": -1.0701967747327484e-18,
+        "variance": 0.000005486743830522932,
+        "simMean": -0.0000010619235610164974,
+        "simVariance": 0.000005488353211392417,
+        "ci95": [
+          -0.004110510773224254,
+          0.005028875810830341
+        ],
+        "p": 0.632676836615817,
+        "mcSE": 0.0010779537490672312,
+        "meanSE": 0.000005237720797504833,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": 0.00011819836861543132,
+        "analyticMean": -9.293135136454541e-21,
+        "variance": 3.075631479061051e-8,
+        "simMean": -1.8008650679505935e-7,
+        "simVariance": 3.0721279830939845e-8,
+        "ci95": [
+          -0.00028320657537007167,
+          0.0003957341912718247
+        ],
+        "p": 0.4991125044374778,
+        "mcSE": 0.001118032227513202,
+        "meanSE": 3.9214993810155386e-7,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": 0.00003727780815353605,
+        "analyticMean": 3.011872879586348e-20,
+        "variance": 7.86645975213502e-8,
+        "simMean": 8.501618380337755e-7,
+        "simVariance": 7.917026420262741e-8,
+        "ci95": [
+          -0.0003529205247007294,
+          0.0007078887755451879
+        ],
+        "p": 0.8920505397473013,
+        "mcSE": 0.0006938889474687204,
+        "meanSE": 6.27154675982529e-7,
+        "variableN": 284,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.02527330321529134,
+        "analyticMean": -4.8457184037587204e-17,
+        "variance": 0.00030166145774066183,
+        "simMean": -0.00010042448423920588,
+        "simVariance": 0.00030101828071875137,
+        "ci95": [
+          -0.033973846348759634,
+          0.03415157283299755
+        ],
+        "p": 0.1451642741786291,
+        "mcSE": 0.0007876915883796808,
+        "meanSE": 0.00003883693201970657,
+        "variableN": 278,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.02527330321529134,
+        "analyticMean": -4.8457184037587204e-17,
+        "variance": 0.00030166145774066183,
+        "simMean": -0.00010042448423920588,
+        "simVariance": 0.00030101828071875137,
+        "ci95": [
+          -0.033973846348759634,
+          0.03415157283299755
+        ],
+        "p": 0.1451642741786291,
+        "mcSE": 0.0007876915883796808,
+        "meanSE": 0.00003883693201970657,
+        "variableN": 278,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.004276019011630485,
+        "analyticMean": -4.634759103581769e-18,
+        "variance": 0.000023008480504115843,
+        "simMean": -0.000011660250316864096,
+        "simVariance": 0.000022964666070538872,
+        "ci95": [
+          -0.00915037267180345,
+          0.009599520869337566
+        ],
+        "p": 0.37268313658431707,
+        "mcSE": 0.0010811808736053195,
+        "meanSE": 0.000010725782140272065,
+        "variableN": 125,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.004276019011630485,
+        "analyticMean": -4.634759103581769e-18,
+        "variance": 0.000023008480504115843,
+        "simMean": -0.000011660250316864096,
+        "simVariance": 0.000022964666070538872,
+        "ci95": [
+          -0.00915037267180345,
+          0.009599520869337566
+        ],
+        "p": 0.37268313658431707,
+        "mcSE": 0.0010811808736053195,
+        "meanSE": 0.000010725782140272065,
+        "variableN": 125,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.0013313177812720493,
+        "analyticMean": -8.097573208477467e-19,
+        "variance": 0.0000022640773477943807,
+        "simMean": 0.0000013005679125269417,
+        "simVariance": 0.0000022728432778538662,
+        "ci95": [
+          -0.002732243480478346,
+          0.003161212493460525
+        ],
+        "p": 0.3756531217343913,
+        "mcSE": 0.0010829077843140613,
+        "meanSE": 0.000003364578240875356,
+        "variableN": 45,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.0013313177812720493,
+        "analyticMean": -8.097573208477467e-19,
+        "variance": 0.0000022640773477943807,
+        "simMean": 0.0000013005679125269417,
+        "simVariance": 0.0000022728432778538662,
+        "ci95": [
+          -0.002732243480478346,
+          0.003161212493460525
+        ],
+        "p": 0.3756531217343913,
+        "mcSE": 0.0010829077843140613,
+        "meanSE": 0.000003364578240875356,
+        "variableN": 45,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": -0.00008092056046189519,
+        "analyticMean": -5.650629010832664e-20,
+        "variance": 6.063342554885075e-8,
+        "simMean": 1.2435893544119748e-7,
+        "simVariance": 6.088028211207066e-8,
+        "ci95": [
+          -0.00035821927337429017,
+          0.0005937145517989715
+        ],
+        "p": 0.7468812655936721,
+        "mcSE": 0.0009722387584818525,
+        "meanSE": 5.506061457559784e-7,
+        "variableN": 8,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": -0.00008092056046189519,
+        "analyticMean": -5.650629010832664e-20,
+        "variance": 6.063342554885075e-8,
+        "simMean": 1.2435893544119748e-7,
+        "simVariance": 6.088028211207066e-8,
+        "ci95": [
+          -0.00035821927337429017,
+          0.0005937145517989715
+        ],
+        "p": 0.7468812655936721,
+        "mcSE": 0.0009722387584818525,
+        "meanSE": 5.506061457559784e-7,
+        "variableN": 8,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      }
+    }
+  },
+  "early.multi": {
+    "denom": 456,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": -0.007326874029759905,
+        "analyticMean": 1.3574861832476407e-16,
+        "variance": 0.0005845014173465007,
+        "simMean": -0.00002854890389075385,
+        "simVariance": 0.0005853748892678866,
+        "ci95": [
+          -0.04742593838200872,
+          0.047381529731524374
+        ],
+        "p": 0.7606261968690157,
+        "mcSE": 0.0009541330764248588,
+        "meanSE": 0.000054060217227944096,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": -0.012989313151185188,
+        "analyticMean": 6.627668266236465e-17,
+        "variance": 0.000807970025291131,
+        "simMean": 0.00001740355673864545,
+        "simVariance": 0.0008062700542609847,
+        "ci95": [
+          -0.05541605434344097,
+          0.05580211375257093
+        ],
+        "p": 0.6465917670411648,
+        "mcSE": 0.0010689033020712137,
+        "meanSE": 0.00006355981534315259,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": -0.0029071189247356446,
+        "analyticMean": 8.75558652025411e-18,
+        "variance": 0.00003120406058183546,
+        "simMean": -0.0000011586728600106244,
+        "simVariance": 0.00003128633273257019,
+        "ci95": [
+          -0.01079300764028553,
+          0.01115667860472981
+        ],
+        "p": 0.6026969865150674,
+        "mcSE": 0.0010941968035063985,
+        "meanSE": 0.000012490808737194613,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": -0.004483438895833884,
+        "analyticMean": 2.0112587765594908e-17,
+        "variance": 0.00004825678805923671,
+        "simMean": 0.000022265419300456915,
+        "simVariance": 0.00004836547451467064,
+        "ci95": [
+          -0.01331092369952006,
+          0.013935578123711581
+        ],
+        "p": 0.5195024024879875,
+        "mcSE": 0.001117183190656744,
+        "meanSE": 0.000015533317105376546,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": -0.0007796524623711086,
+        "analyticMean": 4.693485195589909e-19,
+        "variance": 0.0000016055787827202461,
+        "simMean": -0.0000017390806305177311,
+        "simVariance": 0.000001609111057798967,
+        "ci95": [
+          -0.0023700591486325935,
+          0.00260002451039057
+        ],
+        "p": 0.5386223068884656,
+        "mcSE": 0.0011146934946670614,
+        "meanSE": 0.0000028333538278162913,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": -0.0015606483339555598,
+        "analyticMean": -3.397654580280486e-20,
+        "variance": 0.000003131087937156829,
+        "simMean": 0.00000243351321922005,
+        "simVariance": 0.000003132200351879137,
+        "ci95": [
+          -0.0031978046130420206,
+          0.0037258971390959033
+        ],
+        "p": 0.3769531152344238,
+        "mcSE": 0.0010836499991913602,
+        "meanSE": 0.000003956695551313513,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": -0.00012818259491605916,
+        "analyticMean": -2.0288244531646927e-20,
+        "variance": 1.3507294356503357e-8,
+        "simMean": -2.848672320236978e-7,
+        "simVariance": 1.3525477494453055e-8,
+        "ci95": [
+          -0.00020024199107694806,
+          0.0002543848787010719
+        ],
+        "p": 0.26223368883155584,
+        "mcSE": 0.0009835323616265775,
+        "meanSE": 2.5987780163476214e-7,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": -0.00022425236502046717,
+        "analyticMean": 2.4673657337262856e-19,
+        "variance": 4.423869906790599e-8,
+        "simMean": -4.417757801114458e-8,
+        "simVariance": 4.422978774729246e-8,
+        "ci95": [
+          -0.0002916282370545525,
+          0.0005148169737265251
+        ],
+        "p": 0.22929385353073234,
+        "mcSE": 0.0009399951655826731,
+        "meanSE": 4.703121254438694e-7,
+        "variableN": 456,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": -0.006858853529954845,
+        "analyticMean": -3.991605150094371e-17,
+        "variance": 0.00017964933362583598,
+        "simMean": -5.724561636638171e-7,
+        "simVariance": 0.0001806785710169205,
+        "ci95": [
+          -0.02632584746183485,
+          0.02626470978599624
+        ],
+        "p": 0.6104819475902621,
+        "mcSE": 0.001090398411720832,
+        "meanSE": 0.000029970763555992027,
+        "variableN": 449,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0.0011964144085295655,
+        "analyticMean": 1.0280112419655468e-17,
+        "variance": 0.000027665124900384425,
+        "simMean": -0.000013187114059697088,
+        "simVariance": 0.00002759698473566996,
+        "ci95": [
+          -0.01035441534747131,
+          0.010238723519417854
+        ],
+        "p": 0.8202108989455053,
+        "mcSE": 0.0008586762492246756,
+        "meanSE": 0.000011761191457582948,
+        "variableN": 442,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": -0.011271100909067057,
+        "analyticMean": -4.6817425901687924e-17,
+        "variance": 0.00020921009575147493,
+        "simMean": -2.64770752482248e-7,
+        "simVariance": 0.00021023129033625516,
+        "ci95": [
+          -0.028365811898671562,
+          0.028466793645556807
+        ],
+        "p": 0.4376578117109414,
+        "mcSE": 0.0011093093607270506,
+        "meanSE": 0.00003234270364019333,
+        "variableN": 449,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": 0.005608661787641767,
+        "analyticMean": 1.7682596477674304e-17,
+        "variance": 0.00002292274252191485,
+        "simMean": -0.000013494799470878423,
+        "simVariance": 0.00002292784875473359,
+        "ci95": [
+          -0.009441453024246397,
+          0.00935850690417376
+        ],
+        "p": 0.24053879730601346,
+        "mcSE": 0.0009557193214971382,
+        "meanSE": 0.000010705779402246911,
+        "variableN": 442,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": -0.004412247379112201,
+        "analyticMean": -7.65122255482701e-18,
+        "variance": 0.000018012580333998223,
+        "simMean": 3.076854111823424e-7,
+        "simVariance": 0.000018006742209572146,
+        "ci95": [
+          -0.008286196055079485,
+          0.008356819305039695
+        ],
+        "p": 0.2985635071824641,
+        "mcSE": 0.0010232872015259714,
+        "meanSE": 0.000009490147610548063,
+        "variableN": 423,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": 0.011328912148679034,
+        "analyticMean": 5.9211363513193476e-18,
+        "variance": 0.00010020493505656205,
+        "simMean": -0.00003552627888045525,
+        "simVariance": 0.00010019912065112201,
+        "ci95": [
+          -0.019690284081290192,
+          0.019524130585575884
+        ],
+        "p": 0.2573687131564342,
+        "mcSE": 0.0009775736766214486,
+        "meanSE": 0.00002238358048398,
+        "variableN": 447,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": -0.0006624745604811436,
+        "analyticMean": -4.2746741384754366e-18,
+        "variance": 0.000013486006539021975,
+        "simMean": 6.917536970175446e-7,
+        "simVariance": 0.000013515721123352753,
+        "ci95": [
+          -0.007097764403474123,
+          0.007323677072275754
+        ],
+        "p": 0.8556857215713921,
+        "mcSE": 0.000785772446291667,
+        "meanSE": 0.000008211579184000473,
+        "variableN": 251,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": -0.0009138454106170932,
+        "analyticMean": 5.620050392961486e-19,
+        "variance": 0.0000022385333640069623,
+        "simMean": -6.416556619830585e-7,
+        "simVariance": 0.0000022347213724634575,
+        "ci95": [
+          -0.002917863933129154,
+          0.002943724518587401
+        ],
+        "p": 0.5408972955135224,
+        "mcSE": 0.0011142876900057715,
+        "meanSE": 0.0000033455443234300174,
+        "variableN": 250,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": -0.001637388085001961,
+        "analyticMean": -4.1463664054289295e-18,
+        "variance": 0.000015623566716920346,
+        "simMean": 0.000003990157195810345,
+        "simVariance": 0.00001567195725162795,
+        "ci95": [
+          -0.007618086860761306,
+          0.007920208727646535
+        ],
+        "p": 0.6793316033419833,
+        "mcSE": 0.0010436478717527132,
+        "meanSE": 0.000008838429361860721,
+        "variableN": 251,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": 0.00006106811390372435,
+        "analyticMean": 5.7957708278218e-19,
+        "variance": 0.0000019065480281980772,
+        "simMean": -0.000003940059160775564,
+        "simVariance": 0.0000019038633591964435,
+        "ci95": [
+          -0.0027340316528292855,
+          0.0026794692601506656
+        ],
+        "p": 0.9645651771741142,
+        "mcSE": 0.0004133956709811069,
+        "meanSE": 0.0000030875135855555983,
+        "variableN": 248,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": -0.0009749135245208174,
+        "analyticMean": 1.0315956663054795e-19,
+        "variance": 0.000001449875391977267,
+        "simMean": 0.000003298403498792618,
+        "simVariance": 0.0000014506132525078582,
+        "ci95": [
+          -0.0023089160144427025,
+          0.002411657015627901
+        ],
+        "p": 0.41823790881045597,
+        "mcSE": 0.0011029844977249515,
+        "meanSE": 0.000002692466705436919,
+        "variableN": 239,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": -0.00015215042804368035,
+        "analyticMean": 5.427411193106549e-19,
+        "variance": 0.000008036560625442744,
+        "simMean": -0.000010492349433730676,
+        "simVariance": 0.000008015545237264428,
+        "ci95": [
+          -0.0055368911856187464,
+          0.0055770627614414765
+        ],
+        "p": 0.9576902115489423,
+        "mcSE": 0.00045010926591375816,
+        "meanSE": 0.000006338990702565648,
+        "variableN": 251,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": -0.0007820801047709792,
+        "analyticMean": -5.411082869607236e-19,
+        "variance": 0.00000120313877541809,
+        "simMean": 0.000003618340621495548,
+        "simVariance": 0.0000012115860953368767,
+        "ci95": [
+          -0.0019972870480139833,
+          0.0023205716048969806
+        ],
+        "p": 0.4751326243368783,
+        "mcSE": 0.0011166503786495332,
+        "meanSE": 0.0000024526911499596623,
+        "variableN": 96,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0.000001084233186535781,
+        "analyticMean": 1.0747733419258915e-19,
+        "variance": 2.525622223682469e-7,
+        "simMean": 6.168369946470779e-7,
+        "simVariance": 2.5211684749096063e-7,
+        "ci95": [
+          -0.0009432787007289377,
+          0.0010418639795553787
+        ],
+        "p": 0.9983900080499597,
+        "mcSE": 0.0000896493133259008,
+        "meanSE": 0.000001123748687136601,
+        "variableN": 95,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": -0.0007950981387756108,
+        "analyticMean": -4.385615257545387e-19,
+        "variance": 0.00000139648867365727,
+        "simMean": 0.000004210619200756703,
+        "simVariance": 0.000001403729828059826,
+        "ci95": [
+          -0.0021440018674960684,
+          0.0025001011390005526
+        ],
+        "p": 0.5008774956125219,
+        "mcSE": 0.0011180322669794688,
+        "meanSE": 0.000002642431336532011,
+        "variableN": 96,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0.000014102267191167733,
+        "analyticMean": 1.3770465943092566e-19,
+        "variance": 2.086407567504394e-7,
+        "simMean": 2.455841538598729e-8,
+        "simVariance": 2.083556333745664e-7,
+        "ci95": [
+          -0.0009022456391923016,
+          0.0009050730044785005
+        ],
+        "p": 0.9737951310243449,
+        "mcSE": 0.000357198640938231,
+        "meanSE": 0.0000010213734790722721,
+        "variableN": 94,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": -0.000013018034004632089,
+        "analyticMean": 1.973069327145387e-20,
+        "variance": 1.499669543302276e-7,
+        "simMean": 5.922785792610785e-7,
+        "simVariance": 1.495822255403734e-7,
+        "ci95": [
+          -0.0007148803803359085,
+          0.0008042947904756114
+        ],
+        "p": 0.9734551327243364,
+        "mcSE": 0.00035944566555309187,
+        "meanSE": 8.659300038982008e-7,
+        "variableN": 90,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": -0.0009712639920925543,
+        "analyticMean": 1.428320496985647e-20,
+        "variance": 7.196932903156788e-7,
+        "simMean": 7.525971854963812e-7,
+        "simVariance": 7.197385528579185e-7,
+        "ci95": [
+          -0.001659417349589363,
+          0.0017086496725198352
+        ],
+        "p": 0.2410237948810256,
+        "mcSE": 0.0009563768221317758,
+        "meanSE": 0.0000018969624275610716,
+        "variableN": 96,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": -0.000017514377072105933,
+        "analyticMean": 2.6969972195531952e-20,
+        "variance": 1.1911243660775345e-8,
+        "simMean": 1.1112653713005377e-7,
+        "simVariance": 1.1906771390188712e-8,
+        "ci95": [
+          -0.00016802678525540082,
+          0.00025159656057036555
+        ],
+        "p": 0.8746556267218664,
+        "mcSE": 0.0007403822032087398,
+        "meanSE": 2.440414274336977e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": -0.00007855539303230338,
+        "analyticMean": -1.2337960587369258e-21,
+        "variance": 5.962740503714555e-9,
+        "simMean": -4.305155996436048e-8,
+        "simVariance": 5.9627382090136675e-9,
+        "ci95": [
+          -0.00012872279412085144,
+          0.0001863050280960686
+        ],
+        "p": 0.21008894955525223,
+        "mcSE": 0.000910910486354238,
+        "meanSE": 1.726664487344683e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": -0.00005322534538136682,
+        "analyticMean": 1.9664990352001457e-20,
+        "variance": 1.366372160038896e-8,
+        "simMean": 1.4438615734907013e-7,
+        "simVariance": 1.3643021794297373e-8,
+        "ci95": [
+          -0.00017411344749205667,
+          0.00027368741149301284
+        ],
+        "p": 0.651476742616287,
+        "mcSE": 0.0010654923661067666,
+        "meanSE": 2.6137828525327963e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": -0.000042844424723042474,
+        "analyticMean": 2.693120444856872e-21,
+        "variance": 5.271664770844638e-9,
+        "simMean": -7.63111801833771e-8,
+        "simVariance": 5.2890272945164384e-9,
+        "ci95": [
+          -0.00013671437739214707,
+          0.00016112149386779905
+        ],
+        "p": 0.4207228963855181,
+        "mcSE": 0.001103891165021486,
+        "meanSE": 1.623524679646823e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": -0.0000357109683092609,
+        "analyticMean": -4.238896106691487e-21,
+        "variance": 2.598612505097208e-9,
+        "simMean": 3.325962021901548e-8,
+        "simVariance": 2.6031946568859413e-9,
+        "ci95": [
+          -0.0000873432332469673,
+          0.0001306937708859531
+        ],
+        "p": 0.3470882645586772,
+        "mcSE": 0.0010644670055110278,
+        "meanSE": 1.1398711561174817e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": -0.000037893165334723015,
+        "analyticMean": 1.593101423568769e-20,
+        "variance": 8.026466478794507e-9,
+        "simMean": -1.718763596756996e-8,
+        "simVariance": 8.012613462070627e-9,
+        "ci95": [
+          -0.00016635411007304005,
+          0.00020192564403675154
+        ],
+        "p": 0.5335273323633382,
+        "mcSE": 0.0011155176331743893,
+        "meanSE": 2.0033055781376073e-7,
+        "variableN": 14,
+        "degenerate": false,
+        "rare": true
+      }
+    }
+  },
+  "late.all": {
+    "denom": 746,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": 0.022945350121961843,
+        "analyticMean": 1.2555575115889577e-16,
+        "variance": 0.0003783732461019048,
+        "simMean": -0.000006559626395585121,
+        "simVariance": 0.00037916458559381457,
+        "ci95": [
+          -0.03803817426972331,
+          0.03825924004135991
+        ],
+        "p": 0.23921380393098035,
+        "mcSE": 0.0009539144614163547,
+        "meanSE": 0.000043495588632751296,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": 0.04468280790443639,
+        "analyticMean": 6.816786617248051e-17,
+        "variance": 0.000507792410879185,
+        "simMean": -0.000006045994002442553,
+        "simVariance": 0.0005098723383351186,
+        "ci95": [
+          -0.04395839300322833,
+          0.044401752086126574
+        ],
+        "p": 0.047394763026184866,
+        "mcSE": 0.0004751236652908201,
+        "meanSE": 0.00005038811421750099,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": 0.006353002918116115,
+        "analyticMean": 1.7423818337994476e-17,
+        "variance": 0.000020467271638754173,
+        "simMean": 0.0000053001254037764355,
+        "simVariance": 0.000020583872679659282,
+        "ci95": [
+          -0.008758465610879264,
+          0.008995758204415292
+        ],
+        "p": 0.16057419712901436,
+        "mcSE": 0.0008209449565756122,
+        "meanSE": 0.00001011614344470119,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": 0.01298657299690413,
+        "analyticMean": 1.8099246131928465e-17,
+        "variance": 0.000030457639765109335,
+        "simMean": 0.000009138970624118482,
+        "simVariance": 0.00003071014936376926,
+        "ci95": [
+          -0.010618737465379275,
+          0.011099466857958505
+        ],
+        "p": 0.019114904425477874,
+        "mcSE": 0.0003061823382747829,
+        "meanSE": 0.00001234051047670017,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": 0.001437950022479246,
+        "analyticMean": 1.1691198137977111e-18,
+        "variance": 0.0000010834049136583113,
+        "simMean": 0.0000018506911584183907,
+        "simVariance": 0.000001084567480820513,
+        "ci95": [
+          -0.0019523260845503048,
+          0.0021246684336648897
+        ],
+        "p": 0.16657916710416448,
+        "mcSE": 0.0008331582928563074,
+        "meanSE": 0.000002327450228961203,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": 0.0055994885462266495,
+        "analyticMean": -3.340358534174232e-19,
+        "variance": 0.000001988497710840536,
+        "simMean": 0.0000016185746945161575,
+        "simVariance": 0.0000020003036547790997,
+        "ci95": [
+          -0.0026088278968256005,
+          0.0029229215118468624
+        ],
+        "p": 0.00028999855000724995,
+        "mcSE": 0.00003807324853806434,
+        "meanSE": 0.0000031531711901199844,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": 0.00015751349459276642,
+        "analyticMean": -2.188253504043787e-20,
+        "variance": 9.5945574899818e-9,
+        "simMean": 9.686350936388045e-8,
+        "simVariance": 9.599711241770395e-9,
+        "ci95": [
+          -0.0001729380961136351,
+          0.00021009234282227352
+        ],
+        "p": 0.10330448347758261,
+        "mcSE": 0.0006805610449144606,
+        "meanSE": 2.1902691033274655e-7,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": 0.0006303858275886977,
+        "analyticMean": 1.5782277843778797e-19,
+        "variance": 2.80562467132694e-8,
+        "simMean": 1.6022124857883443e-7,
+        "simVariance": 2.8017224992531063e-8,
+        "ci95": [
+          -0.0002526664533557698,
+          0.00039285052746114023
+        ],
+        "p": 0.003954980225098875,
+        "mcSE": 0.00014034490294481577,
+        "meanSE": 3.7454136429284686e-7,
+        "variableN": 746,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.020045121538443265,
+        "analyticMean": -5.455188833323525e-17,
+        "variance": 0.00011635416969198398,
+        "simMean": 0.00005631417418141379,
+        "simVariance": 0.00011636094718964949,
+        "ci95": [
+          -0.02108583700401542,
+          0.0212723583269364
+        ],
+        "p": 0.06344968275158624,
+        "mcSE": 0.0005450863257792719,
+        "meanSE": 0.000024119926377580837,
+        "variableN": 734,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0.001692336244031342,
+        "analyticMean": 4.891537121666765e-18,
+        "variance": 0.000009642458708570599,
+        "simMean": -0.0000014535077136688418,
+        "simVariance": 0.000009616264436732921,
+        "ci95": [
+          -0.006115191102145521,
+          0.006053358924347965
+        ],
+        "p": 0.5849520752396238,
+        "mcSE": 0.0011017784371471454,
+        "meanSE": 0.0000069435072940735785,
+        "variableN": 420,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.025497505614794885,
+        "analyticMean": -5.196650625762939e-17,
+        "variance": 0.00012735392344039294,
+        "simMean": 0.00005360408977087691,
+        "simVariance": 0.000127477021310684,
+        "ci95": [
+          -0.02204870227323609,
+          0.0221820784093351
+        ],
+        "p": 0.023754881225593872,
+        "mcSE": 0.00034051862536102045,
+        "meanSE": 0.00002523429446610237,
+        "variableN": 734,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": -0.0037600478323202833,
+        "analyticMean": 2.6211577459012338e-18,
+        "variance": 0.00000859168351337432,
+        "simMean": 0.0000012565766968672507,
+        "simVariance": 0.000008577789542008398,
+        "ci95": [
+          -0.005791383663020271,
+          0.005717593456307224
+        ],
+        "p": 0.1985840070799646,
+        "mcSE": 0.0008920437186932857,
+        "meanSE": 0.0000065542671266032175,
+        "variableN": 422,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": 0.0054523840763516275,
+        "analyticMean": 2.5432886293732724e-18,
+        "variance": 0.000006687271243698526,
+        "simMean": -0.0000027100844105362757,
+        "simVariance": 0.000006692956781446225,
+        "ci95": [
+          -0.0050543851558135745,
+          0.005086592531449924
+        ],
+        "p": 0.03516982415087925,
+        "mcSE": 0.00041190355436725406,
+        "meanSE": 0.000005782417852290911,
+        "variableN": 407,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": -0.003261896376286114,
+        "analyticMean": 6.576742347632175e-18,
+        "variance": 0.00003646622947877324,
+        "simMean": -0.000009051542291287894,
+        "simVariance": 0.00003661765205583488,
+        "ci95": [
+          -0.011887330858258707,
+          0.01182842912704778
+        ],
+        "p": 0.5904920475397623,
+        "mcSE": 0.0010995708011130101,
+        "meanSE": 0.000013503005124558985,
+        "variableN": 428,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.006311051420228163,
+        "analyticMean": -5.748809656797068e-18,
+        "variance": 0.000009273894971731757,
+        "simMean": 0.000013677092736460383,
+        "simVariance": 0.000009237022978559634,
+        "ci95": [
+          -0.005883772852079361,
+          0.006048498234013667
+        ],
+        "p": 0.038089809550952244,
+        "mcSE": 0.00042801270985406753,
+        "meanSE": 0.000006809513555215143,
+        "variableN": 411,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": 0.00032251865855986256,
+        "analyticMean": 4.584121863411569e-19,
+        "variance": 9.002320901588992e-7,
+        "simMean": 0.0000014454452219184613,
+        "simVariance": 8.969572023864508e-7,
+        "ci95": [
+          -0.0018460349101255904,
+          0.001862114880964849
+        ],
+        "p": 0.7347263263683682,
+        "mcSE": 0.0009871766602528908,
+        "meanSE": 0.0000021215938468035053,
+        "variableN": 241,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.008025330561382662,
+        "analyticMean": -5.492828346051058e-18,
+        "variance": 0.000010166632187014523,
+        "simMean": 0.000012823588337109122,
+        "simVariance": 0.000010142574877213953,
+        "ci95": [
+          -0.006155821444616367,
+          0.006342337357963064
+        ],
+        "p": 0.011954940225298874,
+        "mcSE": 0.00024302283462165038,
+        "meanSE": 0.000007129737788661839,
+        "variableN": 411,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": -0.001391760482594647,
+        "analyticMean": 2.123344472254679e-19,
+        "variance": 7.928018160098649e-7,
+        "simMean": 0.0000022989496212699736,
+        "simVariance": 7.929792965495713e-7,
+        "ci95": [
+          -0.0017585922406860095,
+          0.0017304857922459615
+        ],
+        "p": 0.11789441052794736,
+        "mcSE": 0.0007210940247090361,
+        "meanSE": 0.0000019909819386547243,
+        "variableN": 242,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": 0.0017142791411545084,
+        "analyticMean": 3.1943985114166175e-19,
+        "variance": 6.834401654320879e-7,
+        "simMean": -8.535043993514343e-7,
+        "simVariance": 6.844653384045299e-7,
+        "ci95": [
+          -0.001583520444248421,
+          0.001665330510261096
+        ],
+        "p": 0.038529807350963244,
+        "mcSE": 0.00043037925888953394,
+        "meanSE": 0.0000018485672363104457,
+        "variableN": 230,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": -0.0014497405480899661,
+        "analyticMean": 2.678600775158421e-19,
+        "variance": 0.00000328025322081169,
+        "simMean": -7.220796157330094e-7,
+        "simVariance": 0.00000328530202833019,
+        "ci95": [
+          -0.0035395087506957844,
+          0.003569047877569545
+        ],
+        "p": 0.42321788391058046,
+        "mcSE": 0.0011047726160817685,
+        "meanSE": 0.0000040498476643027515,
+        "variableN": 243,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.0032636455876550808,
+        "analyticMean": -7.848326636469726e-19,
+        "variance": 9.833125147602663e-7,
+        "simMean": 0.0000018063411303454735,
+        "simVariance": 9.768913476855402e-7,
+        "ci95": [
+          -0.0018517764917099356,
+          0.002026070405621086
+        ],
+        "p": 0.0012699936500317499,
+        "mcSE": 0.00007963607116629464,
+        "meanSE": 0.0000022173323101874764,
+        "variableN": 148,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0.0008978929360922077,
+        "analyticMean": 6.201738485528624e-20,
+        "variance": 1.0166416424455325e-7,
+        "simMean": -4.822736340485388e-7,
+        "simVariance": 1.0149217098488503e-7,
+        "ci95": [
+          -0.0006096715048191816,
+          0.0006421458530940167
+        ],
+        "p": 0.005714971425142874,
+        "mcSE": 0.0001685572681131353,
+        "meanSE": 7.12966213240688e-7,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.004117887357056304,
+        "analyticMean": -8.648578560255858e-19,
+        "variance": 0.0000010861151367919804,
+        "simMean": 0.000001848650381874064,
+        "simVariance": 0.0000010830293016557546,
+        "ci95": [
+          -0.0019340664786569486,
+          0.0021311336738533034
+        ],
+        "p": 0.00020999895000524998,
+        "mcSE": 0.00003240021994109351,
+        "meanSE": 0.0000023303595610892115,
+        "variableN": 148,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0.00004365116669098472,
+        "analyticMean": 4.7487732425612204e-20,
+        "variance": 8.546337560611716e-8,
+        "simMean": -5.245828855770747e-7,
+        "simVariance": 8.502990664702918e-8,
+        "ci95": [
+          -0.000600592164070094,
+          0.0005533657399534499
+        ],
+        "p": 0.8774356128219359,
+        "mcSE": 0.0007332883408787081,
+        "meanSE": 6.536947896614948e-7,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": 0.0008542417694012227,
+        "analyticMean": 1.9706034630300236e-20,
+        "variance": 9.290906913845327e-8,
+        "simMean": 4.230925152854798e-8,
+        "simVariance": 9.297855505482675e-8,
+        "ci95": [
+          -0.0005519191593240919,
+          0.0006547555830109103
+        ],
+        "p": 0.008124959375203125,
+        "mcSE": 0.00020073545290200264,
+        "meanSE": 6.815756346087105e-7,
+        "variableN": 82,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": -0.0012784743710740638,
+        "analyticMean": 1.788143235037928e-20,
+        "variance": 4.5054472388559724e-7,
+        "simMean": 0.0000023326217374998984,
+        "simVariance": 4.4999742489123156e-7,
+        "ci95": [
+          -0.001290514965636141,
+          0.0013548987929531454
+        ],
+        "p": 0.05732971335143324,
+        "mcSE": 0.0005198221682386955,
+        "meanSE": 0.0000015009075985642774,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": 0.00038353094832037186,
+        "analyticMean": -3.826423574591151e-20,
+        "variance": 2.3912847636010896e-8,
+        "simMean": 2.7870926330602705e-8,
+        "simVariance": 2.3763319060327696e-8,
+        "ci95": [
+          -0.0002535224191087437,
+          0.00034860950367113084
+        ],
+        "p": 0.017764911175444122,
+        "mcSE": 0.00029537534685864273,
+        "meanSE": 3.4578062146403535e-7,
+        "variableN": 32,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": 0.00008934138467556162,
+        "analyticMean": 2.8892067047799244e-21,
+        "variance": 3.4395345220439847e-9,
+        "simMean": -4.535170264294138e-8,
+        "simVariance": 3.424503406279676e-9,
+        "ci95": [
+          -0.0001071189667338256,
+          0.00013474105065523965
+        ],
+        "p": 0.11187444062779686,
+        "mcSE": 0.0007048352650159271,
+        "meanSE": 1.3113989709550608e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": 0.0004760828835667529,
+        "analyticMean": -4.112465222639711e-20,
+        "variance": 2.6756098934557076e-8,
+        "simMean": -9.585464758011165e-8,
+        "simVariance": 2.6595194560270244e-8,
+        "ci95": [
+          -0.0002621854030945504,
+          0.0003724515318104808
+        ],
+        "p": 0.009924950375248124,
+        "mcSE": 0.0002216579091223341,
+        "meanSE": 3.6576016004040867e-7,
+        "variableN": 32,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": -0.000003210550570819505,
+        "analyticMean": 3.837574576774616e-21,
+        "variance": 1.9874582195611377e-9,
+        "simMean": 7.837387126777378e-8,
+        "simVariance": 1.96576945329287e-9,
+        "ci95": [
+          -0.00009039397778851174,
+          0.00009064067346647912
+        ],
+        "p": 0.9273803630981845,
+        "mcSE": 0.0005802845217566293,
+        "meanSE": 9.968596239092888e-8,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": 0.00009255193524638111,
+        "analyticMean": -1.4665470577809696e-21,
+        "variance": 2.067622705007489e-9,
+        "simMean": -1.2372557391071362e-7,
+        "simVariance": 2.050803442461462e-9,
+        "ci95": [
+          -0.00008534005880078636,
+          0.00009724407481606908
+        ],
+        "p": 0.04753476232618837,
+        "mcSE": 0.00047578991528184555,
+        "meanSE": 1.0167651412709547e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": -0.00005241267925929145,
+        "analyticMean": 1.7911033545408138e-21,
+        "variance": 1.578906874649116e-8,
+        "simMean": -5.104690730139367e-7,
+        "simVariance": 1.5583487409420764e-8,
+        "ci95": [
+          -0.00025967590627034226,
+          0.00024721674974903307
+        ],
+        "p": 0.5800070999645002,
+        "mcSE": 0.0011036277994760518,
+        "meanSE": 2.8097214049164343e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      }
+    }
+  },
+  "late.single": {
+    "denom": 311,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": 0.030674965434640093,
+        "analyticMean": 1.136365312929797e-16,
+        "variance": 0.0009497225560344966,
+        "simMean": -0.00007931883377284225,
+        "simVariance": 0.0009552744817761295,
+        "ci95": [
+          -0.060777460122540705,
+          0.0605345271694322
+        ],
+        "p": 0.3208833955830221,
+        "mcSE": 0.0010438324626637454,
+        "meanSE": 0.00006891017907517353,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": 0.04330883478793457,
+        "analyticMean": 5.737103294713936e-17,
+        "variance": 0.0012440083197183312,
+        "simMean": -0.00003779015464698634,
+        "simVariance": 0.0012509673511360985,
+        "ci95": [
+          -0.06889450313887599,
+          0.06955290154647074
+        ],
+        "p": 0.22085389573052136,
+        "mcSE": 0.0009275706239181288,
+        "meanSE": 0.00007886724033837912,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": 0.009522966665260063,
+        "analyticMean": 2.1413953360990167e-17,
+        "variance": 0.00005187681640731048,
+        "simMean": -0.000018097377040456636,
+        "simVariance": 0.00005221663524898105,
+        "ci95": [
+          -0.013917971667007539,
+          0.014432053766728686
+        ],
+        "p": 0.18774906125469373,
+        "mcSE": 0.0008732106024684853,
+        "meanSE": 0.000016105405367036012,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": 0.013682512650705452,
+        "analyticMean": 1.7518819829265065e-17,
+        "variance": 0.00007485310746566909,
+        "simMean": -0.00000945636743443118,
+        "simVariance": 0.00007514389566169123,
+        "ci95": [
+          -0.016437301415889907,
+          0.017450512884024903
+        ],
+        "p": 0.11385443072784636,
+        "mcSE": 0.0007102520655777229,
+        "meanSE": 0.000019345943691852962,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": 0.001635096123652723,
+        "analyticMean": 6.359985205677746e-19,
+        "variance": 0.0000028025814134564913,
+        "simMean": -0.000002827132578794881,
+        "simVariance": 0.000002813501146951151,
+        "ci95": [
+          -0.0030872680276721573,
+          0.0034763169621203757
+        ],
+        "p": 0.3280233598832006,
+        "mcSE": 0.0010498191159769783,
+        "meanSE": 0.0000037433817688398357,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": 0.004069029174230249,
+        "analyticMean": -8.504848402743768e-19,
+        "variance": 0.00000490964231385619,
+        "simMean": 4.592412829886266e-7,
+        "simVariance": 0.000004903369255203202,
+        "ci95": [
+          -0.0039185113224971995,
+          0.004720352654676379
+        ],
+        "p": 0.06260468697656511,
+        "mcSE": 0.0005416887489376691,
+        "meanSE": 0.000004954615178727905,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": 0.00007524985804829672,
+        "analyticMean": -1.7146108280759488e-22,
+        "variance": 2.5708310935887802e-8,
+        "simMean": -2.765754717670631e-7,
+        "simVariance": 2.5770434839782095e-8,
+        "ci95": [
+          -0.0002661842148323221,
+          0.00035798699739023765
+        ],
+        "p": 0.6409417952910236,
+        "mcSE": 0.0010726961600102407,
+        "meanSE": 3.585269232281434e-7,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": 0.0004284863876558671,
+        "analyticMean": 3.357875185844655e-20,
+        "variance": 6.925994222503124e-8,
+        "simMean": 3.007029116559716e-7,
+        "simVariance": 6.977572057797989e-8,
+        "ci95": [
+          -0.00034261782803132534,
+          0.0006490826647519126
+        ],
+        "p": 0.06539467302663486,
+        "mcSE": 0.0005528029023366936,
+        "meanSE": 5.884723537475284e-7,
+        "variableN": 311,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.012633869353294464,
+        "analyticMean": -5.457034655090913e-17,
+        "variance": 0.00029587506661201985,
+        "simMean": 0.00005432204047862848,
+        "simVariance": 0.00029579556309955706,
+        "ci95": [
+          -0.03341574020113828,
+          0.03384807850962579
+        ],
+        "p": 0.4633726831365843,
+        "mcSE": 0.001115030133358258,
+        "meanSE": 0.00003846264854453083,
+        "variableN": 306,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.012633869353294464,
+        "analyticMean": -5.457034655090913e-17,
+        "variance": 0.00029587506661201985,
+        "simMean": 0.00005432204047862848,
+        "simVariance": 0.00029579556309955706,
+        "ci95": [
+          -0.03341574020113828,
+          0.03384807850962579
+        ],
+        "p": 0.4633726831365843,
+        "mcSE": 0.001115030133358258,
+        "meanSE": 0.00003846264854453083,
+        "variableN": 306,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.004159545985445422,
+        "analyticMean": -6.0141724184932884e-18,
+        "variance": 0.000024288690261001466,
+        "simMean": 0.00001439239597104325,
+        "simVariance": 0.000024231203956866352,
+        "ci95": [
+          -0.009418579236980607,
+          0.0099210181341477
+        ],
+        "p": 0.3976480117599412,
+        "mcSE": 0.001094358420498757,
+        "meanSE": 0.000011020138443096227,
+        "variableN": 168,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.004159545985445422,
+        "analyticMean": -6.0141724184932884e-18,
+        "variance": 0.000024288690261001466,
+        "simMean": 0.00001439239597104325,
+        "simVariance": 0.000024231203956866352,
+        "ci95": [
+          -0.009418579236980607,
+          0.0099210181341477
+        ],
+        "p": 0.3976480117599412,
+        "mcSE": 0.001094358420498757,
+        "meanSE": 0.000011020138443096227,
+        "variableN": 168,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.002433933050577539,
+        "analyticMean": -9.946017721003375e-19,
+        "variance": 0.000002247868809203912,
+        "simMean": 0.000004400253723057819,
+        "simVariance": 0.000002242185967576451,
+        "ci95": [
+          -0.0027533301362263002,
+          0.0031190356017802272
+        ],
+        "p": 0.10259948700256499,
+        "mcSE": 0.0006785014085076592,
+        "meanSE": 0.0000033525130940862203,
+        "variableN": 62,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.002433933050577539,
+        "analyticMean": -9.946017721003375e-19,
+        "variance": 0.000002247868809203912,
+        "simMean": 0.000004400253723057819,
+        "simVariance": 0.000002242185967576451,
+        "ci95": [
+          -0.0027533301362263002,
+          0.0031190356017802272
+        ],
+        "p": 0.10259948700256499,
+        "mcSE": 0.0006785014085076592,
+        "meanSE": 0.0000033525130940862203,
+        "variableN": 62,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": 0.0003532365296075688,
+        "analyticMean": -4.315863588900098e-20,
+        "variance": 4.399761647043206e-8,
+        "simMean": 8.417984110529886e-7,
+        "simVariance": 4.3934339169128e-8,
+        "ci95": [
+          -0.000329405230204609,
+          0.0004752188702394271
+        ],
+        "p": 0.07526462367688161,
+        "mcSE": 0.000589914655266586,
+        "meanSE": 4.690288715550038e-7,
+        "variableN": 10,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": 0.0003532365296075688,
+        "analyticMean": -4.315863588900098e-20,
+        "variance": 4.399761647043206e-8,
+        "simMean": 8.417984110529886e-7,
+        "simVariance": 4.3934339169128e-8,
+        "ci95": [
+          -0.000329405230204609,
+          0.0004752188702394271
+        ],
+        "p": 0.07526462367688161,
+        "mcSE": 0.000589914655266586,
+        "meanSE": 4.690288715550038e-7,
+        "variableN": 10,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": 0,
+        "analyticMean": 0,
+        "variance": 0,
+        "simMean": 0,
+        "simVariance": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "mcSE": 0,
+        "meanSE": 0,
+        "variableN": 0,
+        "degenerate": true,
+        "rare": true
+      }
+    }
+  },
+  "late.multi": {
+    "denom": 435,
+    "effective": 200000,
+    "invalid": 0,
+    "tests": {
+      "uniform.mean.entry": {
+        "point": 0.01741911940416192,
+        "analyticMean": 1.340773083503897e-16,
+        "variance": 0.0006273623997116391,
+        "simMean": 0.00004545902531551082,
+        "simVariance": 0.0006306841543254636,
+        "ci95": [
+          -0.04926237969658186,
+          0.04921592421160314
+        ],
+        "p": 0.4866825665871671,
+        "mcSE": 0.001117637342717428,
+        "meanSE": 0.00005600724951788112,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.mean.retained": {
+        "point": 0.04566511971876298,
+        "analyticMean": 7.588698142094283e-17,
+        "variance": 0.0008575657161652204,
+        "simMean": 0.000016649256481357988,
+        "simVariance": 0.0008613015086863207,
+        "ci95": [
+          -0.0574501967346873,
+          0.05789761080546385
+        ],
+        "p": 0.11913940430297848,
+        "mcSE": 0.0007243797576040826,
+        "meanSE": 0.00006548151327532146,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.entry": {
+        "point": 0.0040866610207327915,
+        "analyticMean": 1.457110111465728e-17,
+        "variance": 0.00003367835425330387,
+        "simMean": 0.000022027994967355143,
+        "simVariance": 0.00003386010517185136,
+        "ci95": [
+          -0.011195438343969265,
+          0.011568687376408985
+        ],
+        "p": 0.48222258888705555,
+        "mcSE": 0.0011173270865197024,
+        "meanSE": 0.000012976585501067657,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge3.retained": {
+        "point": 0.012489016140967995,
+        "analyticMean": 1.8514217580499314e-17,
+        "variance": 0.00005131613922226238,
+        "simMean": 0.000022433568638391477,
+        "simVariance": 0.000051721801424161424,
+        "ci95": [
+          -0.013764964441910202,
+          0.014428569526159065
+        ],
+        "p": 0.08265458672706637,
+        "mcSE": 0.0006157223644632548,
+        "meanSE": 0.0000160181364743628,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.entry": {
+        "point": 0.0012970018903759207,
+        "analyticMean": 1.550270899302333e-18,
+        "variance": 0.000001753804687744982,
+        "simMean": 0.000005195066290081106,
+        "simVariance": 0.0000017571978894962092,
+        "ci95": [
+          -0.002455531594121305,
+          0.002725416869489239
+        ],
+        "p": 0.32663336683316585,
+        "mcSE": 0.0010486753799541504,
+        "meanSE": 0.0000029612536937460984,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.ge4.retained": {
+        "point": 0.006693679039768747,
+        "analyticMean": 3.519549120904171e-20,
+        "variance": 0.0000033386987861416188,
+        "simMean": 0.0000024474314554012636,
+        "simVariance": 0.0000033569340142843654,
+        "ci95": [
+          -0.00329764655760745,
+          0.003875048312131156
+        ],
+        "p": 0.0008049959750201249,
+        "mcSE": 0.00006341718838376258,
+        "meanSE": 0.000004085767238929317,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": false
+      },
+      "uniform.eq5.entry": {
+        "point": 0.00021632726692685607,
+        "analyticMean": -3.7404705157272404e-20,
+        "variance": 1.507724251058094e-8,
+        "simMean": 3.638509188620827e-7,
+        "simVariance": 1.5104036601001252e-8,
+        "ci95": [
+          -0.0002090778724138855,
+          0.0002695656206511885
+        ],
+        "p": 0.07160964195179025,
+        "mcSE": 0.0005765487886177832,
+        "meanSE": 2.745654977467211e-7,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": true
+      },
+      "uniform.eq5.retained": {
+        "point": 0.0007747323237245902,
+        "analyticMean": 2.4665011698071914e-19,
+        "variance": 4.711248156392968e-8,
+        "simMean": 5.978493313746726e-8,
+        "simVariance": 4.6943614525425306e-8,
+        "ci95": [
+          -0.0003010389465312819,
+          0.0005280749860084173
+        ],
+        "p": 0.006879965600171999,
+        "mcSE": 0.00018483278488288339,
+        "meanSE": 4.853477184654816e-7,
+        "variableN": 435,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.mean.restriction": {
+        "point": 0.02534374091679103,
+        "analyticMean": -5.453869176841545e-17,
+        "variance": 0.00019096644091701963,
+        "simMean": 0.00005773843528846198,
+        "simVariance": 0.0001910966181551982,
+        "ci95": [
+          -0.027070759395214593,
+          0.027161129870529786
+        ],
+        "p": 0.0670996645016775,
+        "mcSE": 0.0005594519618583878,
+        "meanSE": 0.00003090035929540461,
+        "variableN": 428,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicity": {
+        "point": 0.0029022593978100717,
+        "analyticMean": 8.388705040835417e-18,
+        "variance": 0.000028358739863437048,
+        "simMean": -0.0000024926821940161316,
+        "simVariance": 0.000028281701779748235,
+        "ci95": [
+          -0.010487201292415078,
+          0.010381162661065705
+        ],
+        "p": 0.5849520752396238,
+        "mcSE": 0.0011017784371471454,
+        "meanSE": 0.00001190771595719285,
+        "variableN": 420,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalRestriction": {
+        "point": 0.03469426625232736,
+        "analyticMean": -5.0104910093928294e-17,
+        "variance": 0.0002233170233297532,
+        "simMean": 0.00005309079627636803,
+        "simVariance": 0.0002238936659555218,
+        "ci95": [
+          -0.029182343636597805,
+          0.029370168893747217
+        ],
+        "p": 0.020374898125509373,
+        "mcSE": 0.0003159094937785543,
+        "meanSE": 0.00003341534253376383,
+        "variableN": 428,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.multiplicityEqual": {
+        "point": -0.0064482659377262785,
+        "analyticMean": 4.495134892970851e-18,
+        "variance": 0.000025268380722045306,
+        "simMean": 0.000002154956818075867,
+        "simVariance": 0.000025227518164938024,
+        "ci95": [
+          -0.009931890143938213,
+          0.009805344180241815
+        ],
+        "p": 0.1985840070799646,
+        "mcSE": 0.0008920437186932857,
+        "meanSE": 0.000011240191440105748,
+        "variableN": 422,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.equalOrbit": {
+        "point": 0.009350525335536354,
+        "analyticMean": 4.36159383336198e-18,
+        "variance": 0.000019667451147882832,
+        "simMean": -0.000004647639012092091,
+        "simVariance": 0.000019684172472894615,
+        "ci95": [
+          -0.008667980060314774,
+          0.008723213858532513
+        ],
+        "p": 0.03516982415087925,
+        "mcSE": 0.00041190355436725406,
+        "meanSE": 0.000009916514293813838,
+        "variableN": 407,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.mean.decision": {
+        "point": -0.005593964820021703,
+        "analyticMean": 1.1278735152491039e-17,
+        "variance": 0.0001072481974612708,
+        "simMean": -0.00001552287482597924,
+        "simVariance": 0.00010769353548159777,
+        "ci95": [
+          -0.0203860892419793,
+          0.020285076158109525
+        ],
+        "p": 0.5904920475397623,
+        "mcSE": 0.0010995708011130101,
+        "meanSE": 0.000023156877753841385,
+        "variableN": 428,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.restriction": {
+        "point": 0.007849254156360185,
+        "analyticMean": -5.559090532917707e-18,
+        "variance": 0.000014859794019574318,
+        "simMean": 0.0000131656920331149,
+        "simVariance": 0.000014845747872960014,
+        "ci95": [
+          -0.007454246750038865,
+          0.007668361705465351
+        ],
+        "p": 0.04154479227603862,
+        "mcSE": 0.00044619963307234703,
+        "meanSE": 0.00000861968503472555,
+        "variableN": 243,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicity": {
+        "point": 0.0005531009638750746,
+        "analyticMean": 7.861505540471334e-19,
+        "variance": 0.000002647607672806817,
+        "simMean": 0.0000024788554840257383,
+        "simVariance": 0.0000026379761365743864,
+        "ci95": [
+          -0.0031658437769050357,
+          0.003193420002758109
+        ],
+        "p": 0.7347263263683682,
+        "mcSE": 0.0009871766602528908,
+        "meanSE": 0.000003638411516587161,
+        "variableN": 241,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalRestriction": {
+        "point": 0.010789144361650444,
+        "analyticMean": -5.12009729655788e-18,
+        "variance": 0.000017485359056436824,
+        "simMean": 0.000011701981040204321,
+        "simVariance": 0.000017508970965954526,
+        "ci95": [
+          -0.008062316007937996,
+          0.008367140998596184
+        ],
+        "p": 0.009999950000249998,
+        "mcSE": 0.00022248540401835915,
+        "meanSE": 0.000009350229691413154,
+        "variableN": 243,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.multiplicityEqual": {
+        "point": -0.002386789241415188,
+        "analyticMean": 3.6414137386252654e-19,
+        "variance": 0.000002331652241715133,
+        "simMean": 0.00000394256647693656,
+        "simVariance": 0.0000023321742169300324,
+        "ci95": [
+          -0.003015884624256927,
+          0.002967683680495373
+        ],
+        "p": 0.11789441052794736,
+        "mcSE": 0.0007210940247090361,
+        "meanSE": 0.0000034144196005435044,
+        "variableN": 242,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.equalOrbit": {
+        "point": 0.0029398902052902606,
+        "analyticMean": 5.4782098609581525e-19,
+        "variance": 0.000002010016578705794,
+        "simMean": -0.000001463710992910733,
+        "simVariance": 0.0000020130316409963674,
+        "ci95": [
+          -0.0027156465549639584,
+          0.0028559461164477645
+        ],
+        "p": 0.038529807350963244,
+        "mcSE": 0.00043037925888953394,
+        "meanSE": 0.0000031701865707760752,
+        "variableN": 230,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge3.decision": {
+        "point": -0.0024862217215519877,
+        "analyticMean": 4.593646386823406e-19,
+        "variance": 0.000009647316165587203,
+        "simMean": -0.000001238325042153619,
+        "simVariance": 0.000009662164849244024,
+        "ci95": [
+          -0.006070054087400127,
+          0.0061207119923376565
+        ],
+        "p": 0.42321788391058046,
+        "mcSE": 0.0011047726160817685,
+        "meanSE": 0.000006945255994413453,
+        "variableN": 243,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.restriction": {
+        "point": 0.003856842367036955,
+        "analyticMean": -6.348598067987055e-19,
+        "variance": 0.0000017429675168149704,
+        "simMean": -4.8157298007335704e-8,
+        "simVariance": 0.0000017372724376057591,
+        "ci95": [
+          -0.0024246119645179903,
+          0.0027365705003036295
+        ],
+        "p": 0.0041399793001035,
+        "mcSE": 0.00014357645822867714,
+        "meanSE": 0.000002952090375323027,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicity": {
+        "point": 0.0015398347823558322,
+        "analyticMean": 1.0635625080929548e-19,
+        "variance": 2.9899714112153146e-7,
+        "simMean": -8.270715655177252e-7,
+        "simVariance": 2.984913041502222e-7,
+        "ci95": [
+          -0.0010455515921726655,
+          0.0011012432331221527
+        ],
+        "p": 0.005714971425142874,
+        "mcSE": 0.0001685572681131353,
+        "meanSE": 0.0000012226960806380535,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalRestriction": {
+        "point": 0.005321817907205488,
+        "analyticMean": -7.720984125790388e-19,
+        "variance": 0.0000020453128940251777,
+        "simMean": 2.4400636797952273e-8,
+        "simVariance": 0.0000020453936545806987,
+        "ci95": [
+          -0.0026143919577536925,
+          0.00298096200410273
+        ],
+        "p": 0.000519997400013,
+        "mcSE": 0.00005097680858571767,
+        "meanSE": 0.000003197900009400839,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.multiplicityEqual": {
+        "point": 0.00007485924218729792,
+        "analyticMean": 8.143873192990047e-20,
+        "variance": 2.5135017010867435e-7,
+        "simMean": -8.996295003229921e-7,
+        "simVariance": 2.500753258162379e-7,
+        "ci95": [
+          -0.0010299810445891728,
+          0.0009489904413914335
+        ],
+        "p": 0.8774356128219359,
+        "mcSE": 0.0007332883408787081,
+        "meanSE": 0.000001121048995603391,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.equalOrbit": {
+        "point": 0.0014649755401685335,
+        "analyticMean": 3.3794716860239025e-20,
+        "variance": 2.732481623498769e-7,
+        "simMean": 7.255793480527747e-8,
+        "simVariance": 2.734525223669862e-7,
+        "ci95": [
+          -0.0009465096387489024,
+          0.0011228681952325037
+        ],
+        "p": 0.008124959375203125,
+        "mcSE": 0.00020073545290200264,
+        "meanSE": 0.000001168863042340455,
+        "variableN": 82,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.ge4.decision": {
+        "point": -0.002192510070853452,
+        "analyticMean": 3.066562881237458e-20,
+        "variance": 0.0000013250645927225105,
+        "simMean": 0.000004000312221091799,
+        "simVariance": 0.0000013234549711230783,
+        "ci95": [
+          -0.0022131589985392207,
+          0.0023235735621679227
+        ],
+        "p": 0.05732971335143324,
+        "mcSE": 0.0005198221682386955,
+        "meanSE": 0.0000025739702724803473,
+        "variableN": 86,
+        "degenerate": false,
+        "rare": false
+      },
+      "fixedH.eq5.restriction": {
+        "point": 0.0004051897166414791,
+        "analyticMean": -3.4765020930967076e-20,
+        "variance": 4.783928578340906e-8,
+        "simMean": -5.540404478042595e-7,
+        "simVariance": 4.747768346419546e-8,
+        "ci95": [
+          -0.0003325838911867869,
+          0.0005179172862016109
+        ],
+        "p": 0.05411472942635287,
+        "mcSE": 0.0005058968545339331,
+        "meanSE": 4.890771196008307e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicity": {
+        "point": 0.00015321534015625053,
+        "analyticMean": 4.954823452335227e-21,
+        "variance": 1.0115766912774899e-8,
+        "simMean": -7.777556361295383e-8,
+        "simVariance": 1.0071559982291283e-8,
+        "ci95": [
+          -0.00018370287168605493,
+          0.00023107315813519262
+        ],
+        "p": 0.11187444062779686,
+        "mcSE": 0.0007048352650159271,
+        "meanSE": 2.248973867430978e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalRestriction": {
+        "point": 0.0005639109665122845,
+        "analyticMean": -3.967047080324813e-20,
+        "variance": 5.620136711336931e-8,
+        "simMean": -7.662226963959723e-7,
+        "simVariance": 5.587875542977302e-8,
+        "ci95": [
+          -0.000349343204462193,
+          0.0005680941042203263
+        ],
+        "p": 0.025579872100639497,
+        "mcSE": 0.00035302650214930336,
+        "meanSE": 5.301007786891532e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.multiplicityEqual": {
+        "point": -0.000005505909714554829,
+        "analyticMean": 6.581219848905433e-21,
+        "variance": 5.845170027836101e-9,
+        "simMean": 1.3440668497875577e-7,
+        "simVariance": 5.781382761626243e-9,
+        "ci95": [
+          -0.0001550204768511029,
+          0.00015544354576090441
+        ],
+        "p": 0.9273803630981845,
+        "mcSE": 0.0005802845217566293,
+        "meanSE": 1.7095569642214472e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.equalOrbit": {
+        "point": 0.00015872124987080532,
+        "analyticMean": -2.5150439197806973e-21,
+        "variance": 6.080936014268452e-9,
+        "simMean": -2.1218224859170623e-7,
+        "simVariance": 6.031470094252292e-9,
+        "ci95": [
+          -0.0001463532962422681,
+          0.00016676799956962652
+        ],
+        "p": 0.04753476232618837,
+        "mcSE": 0.00047578991528184555,
+        "meanSE": 1.7436937825014536e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      },
+      "fixedH.eq5.decision": {
+        "point": -0.0000898847327067389,
+        "analyticMean": 3.071639316063097e-21,
+        "variance": 4.6436091333186814e-8,
+        "simMean": -8.754251229158673e-7,
+        "simVariance": 4.583147088989875e-8,
+        "ci95": [
+          -0.0004453292553509777,
+          0.00042396251796041073
+        ],
+        "p": 0.5800070999645002,
+        "mcSE": 0.0011036277994760518,
+        "meanSE": 4.818510731190023e-7,
+        "variableN": 22,
+        "degenerate": false,
+        "rare": true
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "node": "v24.16.0",
+  "platform": "win32",
+  "arch": "x64",
+  "time": "2026-12-29T03:41:46.411Z",
+  "inputs": 21,
+  "timeline": 1490,
+  "empty": [
+    "21046",
+    "22043",
+    "25002",
+    "26147"
+  ],
+  "valid": 1486,
+  "pools": 33181,
+  "numbers": 52010,
+  "opportunities": 101,
+  "miss": 76,
+  "full": 7,
+  "fullPools": 9,
+  "checks": [
+    "SHA-256 and frozen/dynamic isolation",
+    "R12 corrected input and B1",
+    "raw NPZ roles, counts, distances",
+    "all pool membership, 35 counts, D A B, finite variance",
+    "pair eligibility and three-level weighting",
+    "strata and segments",
+    "unconditional coefficients and conditional opportunity moments by direct pool subsets",
+    "high hit cases and set differences",
+    "simulation replay and Holm",
+    "independent block summation"
+  ],
+  "injections": 11,
+  "failed": 0
+}

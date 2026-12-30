@@ -1,0 +1,518 @@
+[
+  {
+    "issue": "17039",
+    "segment": "early",
+    "structure": 20111,
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "candidateCount": 588,
+    "activeCount": 19,
+    "Kmax": 24,
+    "searchType": "heuristic",
+    "frontierSize": 16,
+    "actual": [
+      5,
+      6,
+      14,
+      17,
+      26
+    ],
+    "m0Pool": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      15,
+      17,
+      24,
+      26
+    ],
+    "m0Hit": 4,
+    "N5": 1,
+    "B1_5": 0.0625,
+    "fullHitPools": [
+      [
+        3,
+        4,
+        5,
+        6,
+        8,
+        14,
+        17,
+        24,
+        26
+      ]
+    ],
+    "m0Missing": [
+      14
+    ],
+    "m0Extra": [
+      3,
+      4,
+      8,
+      15,
+      24
+    ],
+    "diffCounts": [
+      {
+        "diff": 1,
+        "score": 2304,
+        "m0Score": 3204
+      }
+    ]
+  },
+  {
+    "issue": "19121",
+    "segment": "early",
+    "structure": 20111,
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "candidateCount": 1941,
+    "activeCount": 24,
+    "Kmax": 24,
+    "searchType": "heuristic",
+    "frontierSize": 28,
+    "actual": [
+      1,
+      2,
+      3,
+      7,
+      17
+    ],
+    "m0Pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      20,
+      21,
+      35
+    ],
+    "m0Hit": 4,
+    "N5": 1,
+    "B1_5": 0.03571428571428571,
+    "fullHitPools": [
+      [
+        1,
+        2,
+        3,
+        4,
+        7,
+        17,
+        20,
+        21,
+        35
+      ]
+    ],
+    "m0Missing": [
+      17
+    ],
+    "m0Extra": [
+      4,
+      5,
+      20,
+      21,
+      35
+    ],
+    "diffCounts": [
+      {
+        "diff": 1,
+        "score": 3411,
+        "m0Score": 3510
+      }
+    ]
+  },
+  {
+    "issue": "22022",
+    "segment": "late",
+    "structure": 30110,
+    "path": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "candidateCount": 1575,
+    "activeCount": 20,
+    "Kmax": 36,
+    "searchType": "heuristic",
+    "frontierSize": 27,
+    "actual": [
+      1,
+      5,
+      14,
+      17,
+      28
+    ],
+    "m0Pool": [
+      1,
+      2,
+      4,
+      6,
+      14,
+      17,
+      18,
+      22,
+      29
+    ],
+    "m0Hit": 3,
+    "N5": 1,
+    "B1_5": 0.037037037037037035,
+    "fullHitPools": [
+      [
+        1,
+        2,
+        4,
+        5,
+        8,
+        14,
+        17,
+        21,
+        28
+      ]
+    ],
+    "m0Missing": [
+      5,
+      28
+    ],
+    "m0Extra": [
+      2,
+      4,
+      6,
+      18,
+      22,
+      29
+    ],
+    "diffCounts": [
+      {
+        "diff": 4,
+        "score": 144,
+        "m0Score": 3222
+      }
+    ]
+  },
+  {
+    "issue": "22062",
+    "segment": "late",
+    "structure": 20201,
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "candidateCount": 720,
+    "activeCount": 17,
+    "Kmax": 36,
+    "searchType": "heuristic",
+    "frontierSize": 19,
+    "actual": [
+      5,
+      9,
+      11,
+      12,
+      31
+    ],
+    "m0Pool": [
+      1,
+      2,
+      5,
+      10,
+      11,
+      12,
+      15,
+      32,
+      35
+    ],
+    "m0Hit": 3,
+    "N5": 1,
+    "B1_5": 0.05263157894736842,
+    "fullHitPools": [
+      [
+        1,
+        2,
+        5,
+        9,
+        10,
+        11,
+        12,
+        31,
+        35
+      ]
+    ],
+    "m0Missing": [
+      9,
+      31
+    ],
+    "m0Extra": [
+      1,
+      2,
+      10,
+      15,
+      32,
+      35
+    ],
+    "diffCounts": [
+      {
+        "diff": 2,
+        "score": 1422,
+        "m0Score": 3222
+      }
+    ]
+  },
+  {
+    "issue": "23003",
+    "segment": "late",
+    "structure": 30020,
+    "path": [
+      0,
+      0,
+      11,
+      12,
+      23
+    ],
+    "candidateCount": 882,
+    "activeCount": 21,
+    "Kmax": 24,
+    "searchType": "heuristic",
+    "frontierSize": 36,
+    "actual": [
+      5,
+      6,
+      14,
+      21,
+      22
+    ],
+    "m0Pool": [
+      4,
+      5,
+      6,
+      9,
+      18,
+      20,
+      22,
+      30,
+      35
+    ],
+    "m0Hit": 3,
+    "N5": 2,
+    "B1_5": 0.05555555555555555,
+    "fullHitPools": [
+      [
+        4,
+        5,
+        6,
+        9,
+        12,
+        14,
+        15,
+        21,
+        22
+      ],
+      [
+        4,
+        5,
+        6,
+        9,
+        14,
+        18,
+        21,
+        22,
+        35
+      ]
+    ],
+    "m0Missing": [
+      14,
+      21
+    ],
+    "m0Extra": [
+      4,
+      9,
+      18,
+      20,
+      30,
+      35
+    ],
+    "diffCounts": [
+      {
+        "diff": 4,
+        "score": 333,
+        "m0Score": 3231
+      },
+      {
+        "diff": 2,
+        "score": 2232,
+        "m0Score": 3231
+      }
+    ]
+  },
+  {
+    "issue": "26128",
+    "segment": "late",
+    "structure": 30020,
+    "path": [
+      0,
+      0,
+      0,
+      11,
+      23
+    ],
+    "candidateCount": 513,
+    "activeCount": 17,
+    "Kmax": 40,
+    "searchType": "heuristic",
+    "frontierSize": 16,
+    "actual": [
+      3,
+      13,
+      20,
+      25,
+      34
+    ],
+    "m0Pool": [
+      2,
+      3,
+      6,
+      10,
+      13,
+      14,
+      20,
+      21,
+      25
+    ],
+    "m0Hit": 4,
+    "N5": 2,
+    "B1_5": 0.125,
+    "fullHitPools": [
+      [
+        2,
+        3,
+        6,
+        10,
+        11,
+        13,
+        20,
+        25,
+        34
+      ],
+      [
+        2,
+        3,
+        6,
+        10,
+        13,
+        14,
+        20,
+        25,
+        34
+      ]
+    ],
+    "m0Missing": [
+      34
+    ],
+    "m0Extra": [
+      2,
+      6,
+      10,
+      14,
+      21
+    ],
+    "diffCounts": [
+      {
+        "diff": 2,
+        "score": 2223,
+        "m0Score": 2322
+      },
+      {
+        "diff": 1,
+        "score": 2322,
+        "m0Score": 2322
+      }
+    ]
+  },
+  {
+    "issue": "26129",
+    "segment": "late",
+    "structure": 20201,
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "candidateCount": 840,
+    "activeCount": 17,
+    "Kmax": 36,
+    "searchType": "heuristic",
+    "frontierSize": 17,
+    "actual": [
+      2,
+      12,
+      14,
+      17,
+      33
+    ],
+    "m0Pool": [
+      2,
+      3,
+      6,
+      10,
+      12,
+      20,
+      24,
+      27,
+      33
+    ],
+    "m0Hit": 3,
+    "N5": 1,
+    "B1_5": 0.058823529411764705,
+    "fullHitPools": [
+      [
+        2,
+        3,
+        6,
+        12,
+        13,
+        14,
+        17,
+        27,
+        33
+      ]
+    ],
+    "m0Missing": [
+      14,
+      17
+    ],
+    "m0Extra": [
+      3,
+      6,
+      10,
+      20,
+      24,
+      27
+    ],
+    "diffCounts": [
+      {
+        "diff": 3,
+        "score": 342,
+        "m0Score": 3231
+      }
+    ]
+  }
+]

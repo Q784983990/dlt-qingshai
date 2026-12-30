@@ -1,0 +1,1646 @@
+[
+  {
+    "id": 1,
+    "name": "删除零共识活跃成员",
+    "file": "R15_frontier_classes.jsonl",
+    "field": "17.groups.0",
+    "other": null,
+    "original": [
+      1
+    ],
+    "modified": [],
+    "modifiedSHA256": "a120769841fa2716c566d6c723f3d0bb73c840ea46a58717fe29a5d888ac8350",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "17.groups.0",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 2,
+    "name": "合并等价类",
+    "file": "R15_frontier_classes.jsonl",
+    "field": "0.groups",
+    "other": null,
+    "original": [
+      [
+        1,
+        4,
+        6,
+        7,
+        13,
+        23,
+        29
+      ],
+      [
+        2,
+        10,
+        15,
+        32,
+        33
+      ],
+      [
+        11,
+        12,
+        16,
+        18
+      ],
+      [
+        17,
+        24,
+        34
+      ]
+    ],
+    "modified": [
+      [
+        1,
+        4,
+        6,
+        7,
+        13,
+        23,
+        29,
+        17,
+        24,
+        34
+      ],
+      [
+        2,
+        10,
+        15,
+        32,
+        33
+      ],
+      [
+        11,
+        12,
+        16,
+        18
+      ]
+    ],
+    "modifiedSHA256": "9fcfe79b6ea47340cef72156943b9ccb941ab4d818a1aacbb4516e61badd7dc7",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "0.groups",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 3,
+    "name": "拆分等价类",
+    "file": "R15_frontier_classes.jsonl",
+    "field": "0.groups",
+    "other": null,
+    "original": [
+      [
+        1,
+        4,
+        6,
+        7,
+        13,
+        23,
+        29
+      ],
+      [
+        2,
+        10,
+        15,
+        32,
+        33
+      ],
+      [
+        11,
+        12,
+        16,
+        18
+      ],
+      [
+        17,
+        24,
+        34
+      ]
+    ],
+    "modified": [
+      [
+        1,
+        4,
+        6,
+        7,
+        13,
+        23
+      ],
+      [
+        2,
+        10,
+        15,
+        32,
+        33
+      ],
+      [
+        11,
+        12,
+        16,
+        18
+      ],
+      [
+        17,
+        24,
+        34
+      ],
+      [
+        29
+      ]
+    ],
+    "modifiedSHA256": "3f3376d4b56778e24b6f822dc5165606873466575341beec5819dc74d1f7b33b",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "0.groups",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 4,
+    "name": "占用合计错误",
+    "file": "R15_pool_distributions.jsonl",
+    "field": "0.r.0",
+    "other": null,
+    "original": 4,
+    "modified": 5,
+    "modifiedSHA256": "9c5a762ea6443733b6f98fb93bfce7f02eba316b486f11aab115fbe1377307d2",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_pool_distributions.jsonl",
+        "field": "0.r.0",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 5,
+    "name": "轨道规模错误",
+    "file": "R15_pool_distributions.jsonl",
+    "field": "0.size",
+    "other": null,
+    "original": 6300,
+    "modified": 6301,
+    "modifiedSHA256": "869c3506674ba635bc3c2edcd3f45f4ce8fde402e703d5fe5c0974ce3c69796e",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_pool_distributions.jsonl",
+        "field": "0.size",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 6,
+    "name": "错误超几何概率，保留总和",
+    "file": "R15_pool_distributions.jsonl",
+    "field": "0.probabilities.0",
+    "other": "0.probabilities.1",
+    "original": [
+      0.2571428571428571,
+      0.5142857142857142
+    ],
+    "modified": [
+      0.12857142857142856,
+      0.6428571428571428
+    ],
+    "modifiedSHA256": "491f42431f2edc4e0f16fd595df9bcf0d6a738aed45dd51ac1191ea994b06443",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_pool_distributions.jsonl",
+        "field": "0.probabilities.0",
+        "code": "VALUE"
+      },
+      {
+        "file": "R15_pool_distributions.jsonl",
+        "field": "0.probabilities.1",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 7,
+    "name": "概率和错误",
+    "file": "R15_pool_distributions.jsonl",
+    "field": "0.probabilities.0",
+    "other": null,
+    "original": 0.2571428571428571,
+    "modified": 0.27714285714285714,
+    "modifiedSHA256": "dbf1f5b374c215d64f19057d9b2bfb161d01ca5c56182a6fbfccc9ab2d6fbe91",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_pool_distributions.jsonl",
+        "field": "0.probabilities.0",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 8,
+    "name": "期望错误",
+    "file": "R15_pool_distributions.jsonl",
+    "field": "0.mean",
+    "other": null,
+    "original": 0.9714285714285714,
+    "modified": 1.1714285714285715,
+    "modifiedSHA256": "58e1e9906576d60646dcb2278e32cc8ca1f8f2df1261e95ab3c119f939debd52",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_pool_distributions.jsonl",
+        "field": "0.mean",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 9,
+    "name": "向量错误等权",
+    "file": "R15_frontier_classes.jsonl",
+    "field": "2.vectors.0.weight",
+    "other": null,
+    "original": 0.45454545454545453,
+    "modified": 0.3333333333333333,
+    "modifiedSHA256": "baa7e3259d3e4383254b95cd91a63b79a743392493e19c81e21816710339dd4c",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "2.vectors.0.weight",
+        "code": "VALUE"
+      },
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "2.vectors.1.weight",
+        "code": "VALUE"
+      },
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "2.vectors.2.weight",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 10,
+    "name": "轨道规模加权",
+    "file": "R15_frontier_classes.jsonl",
+    "field": "2.vectors.0.weight",
+    "other": null,
+    "original": 0.45454545454545453,
+    "modified": 0.5454545454545454,
+    "modifiedSHA256": "26f4a05d4e7a6a1218deb52fb7f23359d24b4a1a24aae6419b04e00c5ec4bf39",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "2.vectors.0.weight",
+        "code": "VALUE"
+      },
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "2.vectors.2.weight",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 11,
+    "name": "将交换池并入正式前沿",
+    "file": "R15_frontier_classes.jsonl",
+    "field": "0.frontier",
+    "other": null,
+    "original": [
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        24
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        16,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        17,
+        18
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        13,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        17,
+        23
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        17,
+        29
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        15,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        17,
+        32
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        17,
+        33
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        16,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        18,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        15,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        32,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        33,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        13,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        23,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        29,
+        34
+      ]
+    ],
+    "modified": [
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        24
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        16,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        17,
+        18
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        13,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        17,
+        23
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        17,
+        29
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        15,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        17,
+        32
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        17,
+        33
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        16,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        10,
+        11,
+        18,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        15,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        32,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        7,
+        11,
+        12,
+        33,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        13,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        23,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        29,
+        34
+      ],
+      [
+        1,
+        2,
+        4,
+        6,
+        10,
+        11,
+        12,
+        24,
+        29
+      ]
+    ],
+    "modifiedSHA256": "c99666b0d9735167304ecf1f34680d2e97bde63cf47023bbe7c2562a90982d0a",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R15_frontier_classes.jsonl",
+        "field": "0.frontier",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 12,
+    "name": "篡改K",
+    "file": "R15_pool_distributions.jsonl",
+    "field": "0.K",
+    "other": null,
+    "original": 24,
+    "modified": 25,
+    "modifiedSHA256": "22123813e5273b2c132abb55886cc5df5ffe305c2ad9b004edd8f512ff84d0da",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_pool_distributions.jsonl",
+        "field": "0.K",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 13,
+    "name": "删除原成功窗口",
+    "file": "R15_ge4_cases.jsonl",
+    "field": "rows",
+    "original": 234,
+    "removed": "17012",
+    "modified": 233,
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R15_ge4_cases.jsonl",
+        "field": "rows",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 14,
+    "name": "数学机会冒充实际成功",
+    "file": "R15_ge4_cases.jsonl",
+    "field": "0.originalHits",
+    "other": null,
+    "original": 0,
+    "modified": 1,
+    "modifiedSHA256": "a14b177682a634d7c31c2e769e98b0a8097bb3af25d23a6f42fa06b3dbd6dcbc",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_ge4_cases.jsonl",
+        "field": "0.originalHits",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 15,
+    "name": "B1-S偏离Sstar",
+    "file": "R15_perwindow.jsonl",
+    "field": "0.scores.B1S.mean",
+    "other": null,
+    "original": 0.9714285714285713,
+    "modified": 1.9714285714285713,
+    "modifiedSHA256": "ba37619074b916ed37dfddaf563e2e8c12e0f8f2b08be9979421f31c49df379a",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_perwindow.jsonl",
+        "field": "0.scores.B1S.mean",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 16,
+    "name": "联动篡改，保持总和",
+    "file": "R15_perwindow.jsonl",
+    "field": "0.diff.ge4.occupancy",
+    "other": "0.diff.ge4.frontIdentity",
+    "original": [
+      -0.010479558392271864,
+      0
+    ],
+    "modified": [
+      0.08952044160772814,
+      -0.1
+    ],
+    "modifiedSHA256": "2782d27b55580bf79ffa3f30463b9ed789b908f06ee2d0e187260f2fd51adb17",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_perwindow.jsonl",
+        "field": "0.diff.ge4.occupancy",
+        "code": "VALUE"
+      },
+      {
+        "file": "R15_perwindow.jsonl",
+        "field": "0.diff.ge4.frontIdentity",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 17,
+    "name": "分段分母",
+    "file": "R15_decomposition.json",
+    "field": "early.validN",
+    "other": null,
+    "original": 740,
+    "modified": 741,
+    "modifiedSHA256": "132ef8f62b5eef9ce71fbaad879757e32b0e71117c0f92e91cd43b53e39058e9",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_decomposition.json",
+        "field": "early.validN",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 18,
+    "name": "错误模拟p",
+    "file": "R15_conditional_reference.json",
+    "field": "segments.all.ge4.frontIdentity.twoSided",
+    "other": null,
+    "original": 0.157919210403948,
+    "modified": 0.99,
+    "modifiedSHA256": "1d18653f98b101aeeaba67f25d0b91ead5ff1da7b45ad3d2dc2ae97a84d35b32",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_conditional_reference.json",
+        "field": "segments.all.ge4.frontIdentity.twoSided",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 19,
+    "name": "区间篡改",
+    "file": "R15_block_bootstrap.json",
+    "field": "segments.all.metrics.ge4.frontIdentity.mean.ci95.0",
+    "other": null,
+    "original": -0.0017445223644780804,
+    "modified": 0.9982554776355219,
+    "modifiedSHA256": "9a50b68052e89fe708efd2b857bb3d865a1c937bc0631ee5953300b25a7d7310",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_block_bootstrap.json",
+        "field": "segments.all.metrics.ge4.frontIdentity.mean.ci95.0",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 20,
+    "name": "重复ID",
+    "file": "R15_exploratory_tests.json",
+    "field": "family.1.id",
+    "other": null,
+    "original": "late.ge3.frontIdentity.block",
+    "modified": "late.ge3.m0Identity.block",
+    "modifiedSHA256": "c1a83a6b4f6084b41acbb15ec7a50cdddbd5f5a3578657a74916b7e8a6809504",
+    "expected": "DUPLICATE",
+    "actual": [
+      {
+        "file": "R15_exploratory_tests.json",
+        "field": "family.1.id",
+        "code": "DUPLICATE"
+      },
+      {
+        "file": "R15_exploratory_tests.json",
+        "field": "family.1.id",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 21,
+    "name": "遗漏检验",
+    "file": "R15_exploratory_tests.json",
+    "field": "family",
+    "other": null,
+    "original": [
+      {
+        "id": "late.ge3.m0Identity.block",
+        "n": 746,
+        "p": 0.0023997600239976003,
+        "mcSE": 0.0004892853130663972,
+        "degenerate": false,
+        "holm": 0.08159184081591841
+      },
+      {
+        "id": "late.ge3.frontIdentity.block",
+        "n": 746,
+        "p": 0.0035996400359964,
+        "mcSE": 0.0005988891907195898,
+        "degenerate": false,
+        "holm": 0.11878812118788121
+      },
+      {
+        "id": "all.ge3.frontIdentity.block",
+        "n": 1486,
+        "p": 0.004299570042995701,
+        "mcSE": 0.0006542999113893471,
+        "degenerate": false,
+        "holm": 0.13758624137586242
+      },
+      {
+        "id": "all.mean.m0Identity.block",
+        "n": 1486,
+        "p": 0.0046995300469953,
+        "mcSE": 0.0006839184501336902,
+        "degenerate": false,
+        "holm": 0.1456854314568543
+      },
+      {
+        "id": "late.ge3.frontIdentity.conditional",
+        "n": 746,
+        "p": 0.004814975925120374,
+        "mcSE": 0.00015478682004552076,
+        "degenerate": false,
+        "holm": 0.1456854314568543
+      },
+      {
+        "id": "all.ge3.frontIdentity.conditional",
+        "n": 1486,
+        "p": 0.006329968350158249,
+        "mcSE": 0.000177340066691713,
+        "degenerate": false,
+        "holm": 0.18356908215458922
+      },
+      {
+        "id": "late.ge3.m0Identity.conditional",
+        "n": 746,
+        "p": 0.007059964700176499,
+        "mcSE": 0.00018721807603178656,
+        "degenerate": false,
+        "holm": 0.19767901160494197
+      },
+      {
+        "id": "all.mean.m0Identity.conditional",
+        "n": 1486,
+        "p": 0.014219928900355498,
+        "mcSE": 0.00026474254023885484,
+        "degenerate": false,
+        "holm": 0.3839380803095985
+      },
+      {
+        "id": "all.mean.frontIdentity.block",
+        "n": 1486,
+        "p": 0.015398460153984602,
+        "mcSE": 0.001231314240105699,
+        "degenerate": false,
+        "holm": 0.40035996400359963
+      },
+      {
+        "id": "late.mean.frontIdentity.block",
+        "n": 746,
+        "p": 0.021497850214978503,
+        "mcSE": 0.0014503686652404225,
+        "degenerate": false,
+        "holm": 0.5374462553744626
+      },
+      {
+        "id": "all.mean.frontIdentity.conditional",
+        "n": 1486,
+        "p": 0.03648981755091225,
+        "mcSE": 0.00041927503363552057,
+        "degenerate": false,
+        "holm": 0.875755621221894
+      },
+      {
+        "id": "early.ge4.m0Identity.conditional",
+        "n": 740,
+        "p": 0.03749481252593737,
+        "mcSE": 0.0004247878974240096,
+        "degenerate": false,
+        "holm": 0.875755621221894
+      },
+      {
+        "id": "early.mean.m0Identity.block",
+        "n": 740,
+        "p": 0.0400959904009599,
+        "mcSE": 0.0019618435705918563,
+        "degenerate": false,
+        "holm": 0.8821117888211178
+      },
+      {
+        "id": "late.mean.m0Identity.block",
+        "n": 746,
+        "p": 0.0456954304569543,
+        "mcSE": 0.0020882374887044807,
+        "degenerate": false,
+        "holm": 0.9596040395960403
+      },
+      {
+        "id": "late.mean.frontIdentity.conditional",
+        "n": 746,
+        "p": 0.048219758901205494,
+        "mcSE": 0.00047903347353141776,
+        "degenerate": false,
+        "holm": 0.9643951780241099
+      },
+      {
+        "id": "late.mean.m0Identity.conditional",
+        "n": 746,
+        "p": 0.05834970825145874,
+        "mcSE": 0.000524142250722208,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge4.m0Identity.conditional",
+        "n": 1486,
+        "p": 0.06241468792656037,
+        "mcSE": 0.000540920949204181,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge3.m0Identity.block",
+        "n": 1486,
+        "p": 0.07069293070692931,
+        "mcSE": 0.002563112175754206,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge3.m0Identity.conditional",
+        "n": 1486,
+        "p": 0.07468962655186724,
+        "mcSE": 0.0005878396305005722,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge4.m0Identity.block",
+        "n": 740,
+        "p": 0.08029197080291971,
+        "mcSE": 0.002717446783793618,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge4.m0Identity.block",
+        "n": 1486,
+        "p": 0.09809019098090191,
+        "mcSE": 0.002974365569566594,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.mean.m0Identity.conditional",
+        "n": 740,
+        "p": 0.12282438587807061,
+        "mcSE": 0.0007339569337220863,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.frontIdentity.conditional",
+        "n": 746,
+        "p": 0.13549932250338748,
+        "mcSE": 0.0007653079644970071,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.frontIdentity.block",
+        "n": 746,
+        "p": 0.23247675232476753,
+        "mcSE": 0.004224113066115729,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.mean.frontIdentity.block",
+        "n": 740,
+        "p": 0.2582741725827417,
+        "mcSE": 0.004376855313572084,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge3.frontIdentity.block",
+        "n": 740,
+        "p": 0.2786721327867213,
+        "mcSE": 0.0044834582098512,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge3.frontIdentity.conditional",
+        "n": 740,
+        "p": 0.31428342858285707,
+        "mcSE": 0.0010380495053249176,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.mean.frontIdentity.conditional",
+        "n": 740,
+        "p": 0.3297883510582447,
+        "mcSE": 0.0010512563782553918,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.m0Identity.block",
+        "n": 746,
+        "p": 0.5235476452354765,
+        "mcSE": 0.004994452006014916,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.m0Identity.conditional",
+        "n": 746,
+        "p": 0.6057569712151439,
+        "mcSE": 0.0010927384477527073,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge4.frontIdentity.conditional",
+        "n": 740,
+        "p": 0.6888365558172209,
+        "mcSE": 0.0010352312668845778,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge4.frontIdentity.block",
+        "n": 740,
+        "p": 0.7338266173382662,
+        "mcSE": 0.004419560080190607,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge3.m0Identity.block",
+        "n": 740,
+        "p": 0.7862213778622138,
+        "mcSE": 0.0040997234401195385,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge3.m0Identity.conditional",
+        "n": 740,
+        "p": 0.8205458972705136,
+        "mcSE": 0.0008580510699924606,
+        "degenerate": false,
+        "holm": 1
+      }
+    ],
+    "modified": [
+      {
+        "id": "late.ge3.m0Identity.block",
+        "n": 746,
+        "p": 0.0023997600239976003,
+        "mcSE": 0.0004892853130663972,
+        "degenerate": false,
+        "holm": 0.08159184081591841
+      },
+      {
+        "id": "late.ge3.frontIdentity.block",
+        "n": 746,
+        "p": 0.0035996400359964,
+        "mcSE": 0.0005988891907195898,
+        "degenerate": false,
+        "holm": 0.11878812118788121
+      },
+      {
+        "id": "all.ge3.frontIdentity.block",
+        "n": 1486,
+        "p": 0.004299570042995701,
+        "mcSE": 0.0006542999113893471,
+        "degenerate": false,
+        "holm": 0.13758624137586242
+      },
+      {
+        "id": "all.mean.m0Identity.block",
+        "n": 1486,
+        "p": 0.0046995300469953,
+        "mcSE": 0.0006839184501336902,
+        "degenerate": false,
+        "holm": 0.1456854314568543
+      },
+      {
+        "id": "late.ge3.frontIdentity.conditional",
+        "n": 746,
+        "p": 0.004814975925120374,
+        "mcSE": 0.00015478682004552076,
+        "degenerate": false,
+        "holm": 0.1456854314568543
+      },
+      {
+        "id": "all.ge3.frontIdentity.conditional",
+        "n": 1486,
+        "p": 0.006329968350158249,
+        "mcSE": 0.000177340066691713,
+        "degenerate": false,
+        "holm": 0.18356908215458922
+      },
+      {
+        "id": "late.ge3.m0Identity.conditional",
+        "n": 746,
+        "p": 0.007059964700176499,
+        "mcSE": 0.00018721807603178656,
+        "degenerate": false,
+        "holm": 0.19767901160494197
+      },
+      {
+        "id": "all.mean.m0Identity.conditional",
+        "n": 1486,
+        "p": 0.014219928900355498,
+        "mcSE": 0.00026474254023885484,
+        "degenerate": false,
+        "holm": 0.3839380803095985
+      },
+      {
+        "id": "all.mean.frontIdentity.block",
+        "n": 1486,
+        "p": 0.015398460153984602,
+        "mcSE": 0.001231314240105699,
+        "degenerate": false,
+        "holm": 0.40035996400359963
+      },
+      {
+        "id": "late.mean.frontIdentity.block",
+        "n": 746,
+        "p": 0.021497850214978503,
+        "mcSE": 0.0014503686652404225,
+        "degenerate": false,
+        "holm": 0.5374462553744626
+      },
+      {
+        "id": "all.mean.frontIdentity.conditional",
+        "n": 1486,
+        "p": 0.03648981755091225,
+        "mcSE": 0.00041927503363552057,
+        "degenerate": false,
+        "holm": 0.875755621221894
+      },
+      {
+        "id": "early.ge4.m0Identity.conditional",
+        "n": 740,
+        "p": 0.03749481252593737,
+        "mcSE": 0.0004247878974240096,
+        "degenerate": false,
+        "holm": 0.875755621221894
+      },
+      {
+        "id": "early.mean.m0Identity.block",
+        "n": 740,
+        "p": 0.0400959904009599,
+        "mcSE": 0.0019618435705918563,
+        "degenerate": false,
+        "holm": 0.8821117888211178
+      },
+      {
+        "id": "late.mean.m0Identity.block",
+        "n": 746,
+        "p": 0.0456954304569543,
+        "mcSE": 0.0020882374887044807,
+        "degenerate": false,
+        "holm": 0.9596040395960403
+      },
+      {
+        "id": "late.mean.frontIdentity.conditional",
+        "n": 746,
+        "p": 0.048219758901205494,
+        "mcSE": 0.00047903347353141776,
+        "degenerate": false,
+        "holm": 0.9643951780241099
+      },
+      {
+        "id": "late.mean.m0Identity.conditional",
+        "n": 746,
+        "p": 0.05834970825145874,
+        "mcSE": 0.000524142250722208,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge4.m0Identity.conditional",
+        "n": 1486,
+        "p": 0.06241468792656037,
+        "mcSE": 0.000540920949204181,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge3.m0Identity.block",
+        "n": 1486,
+        "p": 0.07069293070692931,
+        "mcSE": 0.002563112175754206,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge3.m0Identity.conditional",
+        "n": 1486,
+        "p": 0.07468962655186724,
+        "mcSE": 0.0005878396305005722,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge4.m0Identity.block",
+        "n": 740,
+        "p": 0.08029197080291971,
+        "mcSE": 0.002717446783793618,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "all.ge4.m0Identity.block",
+        "n": 1486,
+        "p": 0.09809019098090191,
+        "mcSE": 0.002974365569566594,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.mean.m0Identity.conditional",
+        "n": 740,
+        "p": 0.12282438587807061,
+        "mcSE": 0.0007339569337220863,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.frontIdentity.conditional",
+        "n": 746,
+        "p": 0.13549932250338748,
+        "mcSE": 0.0007653079644970071,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.frontIdentity.block",
+        "n": 746,
+        "p": 0.23247675232476753,
+        "mcSE": 0.004224113066115729,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.mean.frontIdentity.block",
+        "n": 740,
+        "p": 0.2582741725827417,
+        "mcSE": 0.004376855313572084,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge3.frontIdentity.block",
+        "n": 740,
+        "p": 0.2786721327867213,
+        "mcSE": 0.0044834582098512,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge3.frontIdentity.conditional",
+        "n": 740,
+        "p": 0.31428342858285707,
+        "mcSE": 0.0010380495053249176,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.mean.frontIdentity.conditional",
+        "n": 740,
+        "p": 0.3297883510582447,
+        "mcSE": 0.0010512563782553918,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.m0Identity.block",
+        "n": 746,
+        "p": 0.5235476452354765,
+        "mcSE": 0.004994452006014916,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "late.ge4.m0Identity.conditional",
+        "n": 746,
+        "p": 0.6057569712151439,
+        "mcSE": 0.0010927384477527073,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge4.frontIdentity.conditional",
+        "n": 740,
+        "p": 0.6888365558172209,
+        "mcSE": 0.0010352312668845778,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge4.frontIdentity.block",
+        "n": 740,
+        "p": 0.7338266173382662,
+        "mcSE": 0.004419560080190607,
+        "degenerate": false,
+        "holm": 1
+      },
+      {
+        "id": "early.ge3.m0Identity.block",
+        "n": 740,
+        "p": 0.7862213778622138,
+        "mcSE": 0.0040997234401195385,
+        "degenerate": false,
+        "holm": 1
+      }
+    ],
+    "modifiedSHA256": "5c34ac5adf71d0317b213086809bccd6f46edd3b03a16cd9f010ef009247a29d",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R15_exploratory_tests.json",
+        "field": "family",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 22,
+    "name": "错误Holm",
+    "file": "R15_exploratory_tests.json",
+    "field": "family.0.holm",
+    "other": null,
+    "original": 0.08159184081591841,
+    "modified": 0.99,
+    "modifiedSHA256": "bcae8a2b91a3c233e659ce6638973a10d5acd78e9fe5f6e15adb833176ae90ee",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_exploratory_tests.json",
+        "field": "family.0.holm",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 23,
+    "name": "混入动态期",
+    "file": "R15_perwindow.jsonl",
+    "field": "1489.issue",
+    "other": null,
+    "original": "26147",
+    "modified": "26149",
+    "modifiedSHA256": "401be3292b8bdf12818839958224ddab4188f69008189a4e887ea782f4842442",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R15_perwindow.jsonl",
+        "field": "1489.issue",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 24,
+    "name": "缺失汇总",
+    "file": "R15_decomposition.json",
+    "field": "all.validN",
+    "other": null,
+    "original": 1486,
+    "modified": {
+      "deleted": true
+    },
+    "modifiedSHA256": "a265eba49daac9f85c451a198401890e8af4c92a5621326212a016f9347f9ba1",
+    "expected": "MISSING",
+    "actual": [
+      {
+        "file": "R15_decomposition.json",
+        "field": "all.validN",
+        "code": "MISSING"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 25,
+    "name": "错误字段类型",
+    "file": "R15_decomposition.json",
+    "field": "all.validN",
+    "other": null,
+    "original": 1486,
+    "modified": "1486",
+    "modifiedSHA256": "84f0a706f322a5f147ed2d4faca0ead20fd88d0d0657c58c84bb62fb3590bf46",
+    "expected": "TYPE",
+    "actual": [
+      {
+        "file": "R15_decomposition.json",
+        "field": "all.validN",
+        "code": "TYPE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 26,
+    "name": "错误报告数字",
+    "file": "R15_研究报告.md",
+    "field": "report",
+    "original": 33181,
+    "modified": 33182,
+    "expected": "REPORT",
+    "actual": [
+      {
+        "file": "R15_研究报告.md",
+        "field": "report",
+        "code": "REPORT"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  }
+]

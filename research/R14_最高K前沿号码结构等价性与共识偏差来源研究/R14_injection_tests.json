@@ -1,0 +1,1357 @@
+[
+  {
+    "id": 1,
+    "name": "遗漏合法五码",
+    "file": "R14_legal_frontier.jsonl",
+    "field": "0.legalSets",
+    "original": {
+      "length": 1260,
+      "first": [
+        1,
+        2,
+        4,
+        11,
+        17
+      ],
+      "last": [
+        18,
+        23,
+        29,
+        33,
+        34
+      ]
+    },
+    "modified": {
+      "length": 1259,
+      "first": [
+        1,
+        2,
+        4,
+        11,
+        17
+      ],
+      "last": [
+        18,
+        23,
+        29,
+        32,
+        34
+      ]
+    },
+    "sha256": "cdce9b0417ad4fad6a679523ba910773f5d8ff0b2665d81b81312d1c6e33b129",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R14_legal_frontier.jsonl",
+        "field": "0.legalSets",
+        "reason": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 2,
+    "name": "添加非法组合",
+    "file": "R14_legal_frontier.jsonl",
+    "field": "0.legalSets",
+    "original": {
+      "length": 1260,
+      "first": [
+        1,
+        2,
+        4,
+        11,
+        17
+      ],
+      "last": [
+        18,
+        23,
+        29,
+        33,
+        34
+      ]
+    },
+    "modified": {
+      "length": 1261,
+      "first": [
+        1,
+        2,
+        4,
+        11,
+        17
+      ],
+      "last": [
+        1,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "sha256": "6b2f6d948c8a19d5d0cad21508f5763fad1d7b762f299d7b657f921a4aed8c95",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R14_legal_frontier.jsonl",
+        "field": "0.legalSets",
+        "reason": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 3,
+    "name": "不等价伪称等价",
+    "file": "R14_equivalence_pairs.jsonl",
+    "field": "0.rows.0.7",
+    "original": false,
+    "modified": true,
+    "sha256": "35d03a9865ba0c7d651c8fe9ef3f8b2070813f8537b192c43ddf8d46ecf9e89b",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_equivalence_pairs.jsonl",
+        "field": "0.rows.0.7",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 4,
+    "name": "错误拆类",
+    "file": "R14_equivalence_classes.jsonl",
+    "field": "0.classes",
+    "original": [
+      {
+        "id": 1,
+        "members": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23,
+          29
+        ],
+        "positive": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23,
+          29
+        ],
+        "counts": [
+          19,
+          19,
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5714285714285714,
+        "positiveMean": 0.5714285714285714,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.17366725083385157,
+        "unequal": 15,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 2,
+        "members": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "positive": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "counts": [
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.4,
+        "positiveMean": 0.4,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.1402770083102493,
+        "unequal": 7,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 11,
+        "members": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "positive": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "counts": [
+          19,
+          15,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5,
+        "positiveMean": 0.5,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.16135734072022162,
+        "unequal": 5,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 17,
+        "members": [
+          17,
+          24,
+          34
+        ],
+        "positive": [
+          17,
+          24,
+          34
+        ],
+        "counts": [
+          9,
+          1,
+          9
+        ],
+        "min": 0.05263157894736842,
+        "max": 0.47368421052631576,
+        "mean": 0.3333333333333333,
+        "positiveMean": 0.3333333333333333,
+        "delta": 0.42105263157894735,
+        "bin": 3,
+        "variance": 0.03939673745767929,
+        "unequal": 2,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": false,
+        "mixedCore": false
+      }
+    ],
+    "modified": [
+      {
+        "id": 1,
+        "members": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23
+        ],
+        "positive": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23,
+          29
+        ],
+        "counts": [
+          19,
+          19,
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5714285714285714,
+        "positiveMean": 0.5714285714285714,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.17366725083385157,
+        "unequal": 15,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 2,
+        "members": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "positive": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "counts": [
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.4,
+        "positiveMean": 0.4,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.1402770083102493,
+        "unequal": 7,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 11,
+        "members": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "positive": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "counts": [
+          19,
+          15,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5,
+        "positiveMean": 0.5,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.16135734072022162,
+        "unequal": 5,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 17,
+        "members": [
+          17,
+          24,
+          34
+        ],
+        "positive": [
+          17,
+          24,
+          34
+        ],
+        "counts": [
+          9,
+          1,
+          9
+        ],
+        "min": 0.05263157894736842,
+        "max": 0.47368421052631576,
+        "mean": 0.3333333333333333,
+        "positiveMean": 0.3333333333333333,
+        "delta": 0.42105263157894735,
+        "bin": 3,
+        "variance": 0.03939673745767929,
+        "unequal": 2,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": false,
+        "mixedCore": false
+      },
+      {
+        "members": [
+          29
+        ]
+      }
+    ],
+    "sha256": "799c5ae31ad3e433806baacaab21023b452bf1d5aed4b32e860d7cdb117792f7",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R14_equivalence_classes.jsonl",
+        "field": "0.classes",
+        "reason": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 5,
+    "name": "错误合类",
+    "file": "R14_equivalence_classes.jsonl",
+    "field": "0.classes",
+    "original": [
+      {
+        "id": 1,
+        "members": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23,
+          29
+        ],
+        "positive": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23,
+          29
+        ],
+        "counts": [
+          19,
+          19,
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5714285714285714,
+        "positiveMean": 0.5714285714285714,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.17366725083385157,
+        "unequal": 15,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 2,
+        "members": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "positive": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "counts": [
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.4,
+        "positiveMean": 0.4,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.1402770083102493,
+        "unequal": 7,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 11,
+        "members": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "positive": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "counts": [
+          19,
+          15,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5,
+        "positiveMean": 0.5,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.16135734072022162,
+        "unequal": 5,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 17,
+        "members": [
+          17,
+          24,
+          34
+        ],
+        "positive": [
+          17,
+          24,
+          34
+        ],
+        "counts": [
+          9,
+          1,
+          9
+        ],
+        "min": 0.05263157894736842,
+        "max": 0.47368421052631576,
+        "mean": 0.3333333333333333,
+        "positiveMean": 0.3333333333333333,
+        "delta": 0.42105263157894735,
+        "bin": 3,
+        "variance": 0.03939673745767929,
+        "unequal": 2,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": false,
+        "mixedCore": false
+      }
+    ],
+    "modified": [
+      {
+        "id": 1,
+        "members": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23,
+          29,
+          17,
+          24,
+          34
+        ],
+        "positive": [
+          1,
+          4,
+          6,
+          7,
+          13,
+          23,
+          29
+        ],
+        "counts": [
+          19,
+          19,
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5714285714285714,
+        "positiveMean": 0.5714285714285714,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.17366725083385157,
+        "unequal": 15,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 2,
+        "members": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "positive": [
+          2,
+          10,
+          15,
+          32,
+          33
+        ],
+        "counts": [
+          19,
+          13,
+          2,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.4,
+        "positiveMean": 0.4,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.1402770083102493,
+        "unequal": 7,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      },
+      {
+        "id": 11,
+        "members": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "positive": [
+          11,
+          12,
+          16,
+          18
+        ],
+        "counts": [
+          19,
+          15,
+          2,
+          2
+        ],
+        "min": 0.10526315789473684,
+        "max": 1,
+        "mean": 0.5,
+        "positiveMean": 0.5,
+        "delta": 0.8947368421052632,
+        "bin": 5,
+        "variance": 0.16135734072022162,
+        "unequal": 5,
+        "equal": false,
+        "mixedZero": false,
+        "hasCore": true,
+        "mixedCore": true
+      }
+    ],
+    "sha256": "4fb54668a0aed6c2d03c264861632d4e3721dc6052de5bb5fb310d4dd870fe41",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R14_equivalence_classes.jsonl",
+        "field": "0.classes",
+        "reason": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 6,
+    "name": "删除零共识记录",
+    "file": "R14_equivalence_classes.jsonl",
+    "field": "0.numbers",
+    "original": {
+      "length": 35,
+      "first": {
+        "num": 1,
+        "F": 19,
+        "consensus": 1,
+        "bar": 0.5714285714285714,
+        "star": 0.5714285714285714,
+        "seedCount": 16,
+        "band": 0,
+        "pos": 1,
+        "roles": [
+          0
+        ],
+        "participation": 360,
+        "roleCounts": [
+          360
+        ]
+      },
+      "last": {
+        "num": 35,
+        "F": 0,
+        "consensus": 0,
+        "bar": 0,
+        "star": 0,
+        "seedCount": 0,
+        "band": 1,
+        "pos": 6,
+        "roles": [],
+        "participation": 0,
+        "roleCounts": []
+      }
+    },
+    "modified": {
+      "length": 34,
+      "first": {
+        "num": 1,
+        "F": 19,
+        "consensus": 1,
+        "bar": 0.5714285714285714,
+        "star": 0.5714285714285714,
+        "seedCount": 16,
+        "band": 0,
+        "pos": 1,
+        "roles": [
+          0
+        ],
+        "participation": 360,
+        "roleCounts": [
+          360
+        ]
+      },
+      "last": {
+        "num": 35,
+        "F": 0,
+        "consensus": 0,
+        "bar": 0,
+        "star": 0,
+        "seedCount": 0,
+        "band": 1,
+        "pos": 6,
+        "roles": [],
+        "participation": 0,
+        "roleCounts": []
+      }
+    },
+    "sha256": "859d933caf7ce6d9a57ae930a020cdc97d70716d4ec232e4f41ded728ea7747b",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R14_equivalence_classes.jsonl",
+        "field": "0.numbers",
+        "reason": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 7,
+    "name": "篡改原前沿",
+    "file": "R14_legal_frontier.jsonl",
+    "field": "0.frontier.0.0",
+    "original": 1,
+    "modified": 35,
+    "sha256": "25af34192e1aef35a04fb6ee5ef29a5f46fe2e3b4c02edc34ec0cfe053b46ceb",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_legal_frontier.jsonl",
+        "field": "0.frontier.0.0",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 8,
+    "name": "错误K值",
+    "file": "R14_legal_frontier.jsonl",
+    "field": "0.K",
+    "original": 24,
+    "modified": 25,
+    "sha256": "578047243c015fc957bf0b3e2f2dd4bca28395b1ee0a4e90bde1c4ffcc7b6142",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_legal_frontier.jsonl",
+        "field": "0.K",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 9,
+    "name": "错误封闭性",
+    "file": "R14_frontier_symmetry.jsonl",
+    "field": "0.closed",
+    "original": false,
+    "modified": true,
+    "sha256": "000313c9c740b7f753ef4f0feec455a89e51755e7e7cc60bedf07db95bdb5a5e",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_frontier_symmetry.jsonl",
+        "field": "0.closed",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 10,
+    "name": "错误类均值",
+    "file": "R14_equivalence_classes.jsonl",
+    "field": "0.classes.0.mean",
+    "original": 0.5714285714285714,
+    "modified": 0.5814285714285714,
+    "sha256": "fcb5e3b5ce05449f4ab780b79532440734519dbdac247e7134d11b5fae2be52f",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_equivalence_classes.jsonl",
+        "field": "0.classes.0.mean",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 11,
+    "name": "联动贡献",
+    "file": "R14_perwindow.jsonl",
+    "field": "0.between",
+    "original": 0.024060150375939893,
+    "modified": 0.1240601503759399,
+    "sha256": "0428171402de7a048248531a94e9675b09668093fa8de4176ce1e8f06aed2df5",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_perwindow.jsonl",
+        "field": "0.between",
+        "reason": "VALUE"
+      },
+      {
+        "file": "R14_perwindow.jsonl",
+        "field": "0.within",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 12,
+    "name": "重复L4对",
+    "file": "R14_L4_pair_details.jsonl",
+    "field": "0.items",
+    "original": [
+      {
+        "key": "[0,[0],360,3]",
+        "high": 1,
+        "low": 23,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[4,[23],252,1]",
+        "high": 2,
+        "low": 15,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,1]",
+        "high": 6,
+        "low": 13,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,2]",
+        "high": 7,
+        "low": 29,
+        "tag": "highOnly",
+        "diff": 1,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[2,[12],315,3]",
+        "high": 12,
+        "low": 18,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      }
+    ],
+    "modified": [
+      {
+        "key": "[0,[0],360,3]",
+        "high": 1,
+        "low": 23,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[4,[23],252,1]",
+        "high": 2,
+        "low": 15,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,1]",
+        "high": 6,
+        "low": 13,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,2]",
+        "high": 7,
+        "low": 29,
+        "tag": "highOnly",
+        "diff": 1,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[2,[12],315,3]",
+        "high": 12,
+        "low": 18,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,3]",
+        "high": 1,
+        "low": 23,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      }
+    ],
+    "sha256": "7a932f5ba9cb90d058d4dce2a16d32c52fdec43da7ee4cfddf5f7d87a7ffeaf5",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R14_L4_pair_details.jsonl",
+        "field": "0.items",
+        "reason": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 13,
+    "name": "遗漏L4对",
+    "file": "R14_L4_pair_details.jsonl",
+    "field": "0.items",
+    "original": [
+      {
+        "key": "[0,[0],360,3]",
+        "high": 1,
+        "low": 23,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[4,[23],252,1]",
+        "high": 2,
+        "low": 15,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,1]",
+        "high": 6,
+        "low": 13,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,2]",
+        "high": 7,
+        "low": 29,
+        "tag": "highOnly",
+        "diff": 1,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[2,[12],315,3]",
+        "high": 12,
+        "low": 18,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      }
+    ],
+    "modified": [
+      {
+        "key": "[0,[0],360,3]",
+        "high": 1,
+        "low": 23,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[4,[23],252,1]",
+        "high": 2,
+        "low": 15,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,1]",
+        "high": 6,
+        "low": 13,
+        "tag": "neither",
+        "diff": 0,
+        "kind": "E",
+        "weight": 0.2
+      },
+      {
+        "key": "[0,[0],360,2]",
+        "high": 7,
+        "low": 29,
+        "tag": "highOnly",
+        "diff": 1,
+        "kind": "E",
+        "weight": 0.2
+      }
+    ],
+    "sha256": "ab725609131a97347a51f1349c907deb86bbe8dd16f7ebf8e89e1067cf93d87b",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R14_L4_pair_details.jsonl",
+        "field": "0.items",
+        "reason": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 14,
+    "name": "错误共同核心分类",
+    "file": "R14_core_details.jsonl",
+    "field": "0.rows.0.type",
+    "original": "K3",
+    "modified": "K1",
+    "sha256": "ce44bc6037e3b9d28bc6345b576b1c53d1615ff251637f88f78e73d0c23e619a",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_core_details.jsonl",
+        "field": "0.rows.0.type",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 15,
+    "name": "分段分母",
+    "file": "R14_segment_summary.json",
+    "field": "early.valid",
+    "original": 740,
+    "modified": 741,
+    "sha256": "b2b8e0dc7dd84413b5e42dcca8ddcaa555bb2684a9880cfd91cacf3a01852538",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_segment_summary.json",
+        "field": "early.valid",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 16,
+    "name": "错误区间",
+    "file": "R14_block_bootstrap.json",
+    "field": "all.within.mean.ci95.0",
+    "original": 0.002740397733660708,
+    "modified": 1.0027403977336606,
+    "sha256": "2b4391437955d719f24c7e6986f199e98a9327f753dcfe2251370db24eb8bfaa",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_block_bootstrap.json",
+        "field": "all.within.mean.ci95.0",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 17,
+    "name": "篡改模拟p",
+    "file": "R14_conditional_reference.json",
+    "field": "segments.all.uniform.within.twoSided",
+    "modified": "deleted",
+    "sha256": "b0fe8e3d7522b60cd47601fe4a3ade7e37abd552dd710299b82e1b80fbdc403b",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_conditional_reference.json",
+        "field": "segments.all.uniform.within.twoSided",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 18,
+    "name": "重复检验ID",
+    "file": "R14_exploratory_tests.json",
+    "field": "1.id",
+    "original": "all.block.L4E",
+    "modified": "late.block.K3",
+    "sha256": "9000eaf78083227e54814b16fb2e3a03deade511fbf2c40aeace425b7fc4c379",
+    "expected": "DUPLICATE",
+    "actual": [
+      {
+        "file": "R14_exploratory_tests.json",
+        "field": "1.id",
+        "reason": "DUPLICATE"
+      },
+      {
+        "file": "R14_exploratory_tests.json",
+        "field": "1.id",
+        "reason": "VALUE"
+      },
+      {
+        "file": "R14_exploratory_tests.json",
+        "field": "1.p",
+        "reason": "VALUE"
+      },
+      {
+        "file": "R14_exploratory_tests.json",
+        "field": "1.n",
+        "reason": "VALUE"
+      },
+      {
+        "file": "R14_exploratory_tests.json",
+        "field": "1.holm",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 19,
+    "name": "动态期混入",
+    "file": "R14_perwindow.jsonl",
+    "field": "1489.issue",
+    "original": "26147",
+    "modified": "26149",
+    "sha256": "9c1f840ac64db06681ebc1d82e64b12caf356a54d307d80bea34f8995f244f0a",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_perwindow.jsonl",
+        "field": "1489.issue",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 20,
+    "name": "四元交集",
+    "file": "R14_equivalence_pairs.jsonl",
+    "field": "0.rows.0.4",
+    "original": 0,
+    "modified": 1,
+    "sha256": "f389ce956516280021fecdf214a7f6f58eb924af53fc40b098c24e6d9dc5dde2",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_equivalence_pairs.jsonl",
+        "field": "0.rows.0.4",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 21,
+    "name": "修改交换K",
+    "file": "R14_swap_validation.jsonl",
+    "field": "0.rows.0.6",
+    "original": 24,
+    "modified": 25,
+    "sha256": "9edd47049edd16dad74deef5bc30b306637d15004c875ad8264007148feff691",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_swap_validation.jsonl",
+        "field": "0.rows.0.6",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 22,
+    "name": "错误Holm",
+    "file": "R14_exploratory_tests.json",
+    "field": "0.holm",
+    "original": 0.19038096190380963,
+    "modified": 0.2,
+    "sha256": "c22facb6d1e0f40b338ff49b70287e347b0173ba1b4ab7c5c72951c28c7a0dc5",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R14_exploratory_tests.json",
+        "field": "0.holm",
+        "reason": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 23,
+    "name": "缺少汇总字段",
+    "file": "R14_consensus_asymmetry.json",
+    "field": "all.pairCount",
+    "original": 47809,
+    "modified": "deleted",
+    "sha256": "0a1a4b7d891167d87b4c67687d19fe57071d3eeafad1f309581670595efdc338",
+    "expected": "MISSING",
+    "actual": [
+      {
+        "file": "R14_consensus_asymmetry.json",
+        "field": "all.pairCount",
+        "reason": "MISSING"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 24,
+    "name": "计数类型",
+    "file": "R14_core_classification.json",
+    "field": "all.K3.hits",
+    "original": 846,
+    "modified": "846",
+    "sha256": "b70a1e779dfaabb4f015a40f1e65eec564a990b4271b40571125c9de08e38518",
+    "expected": "TYPE",
+    "actual": [
+      {
+        "file": "R14_core_classification.json",
+        "field": "all.K3.hits",
+        "reason": "TYPE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 25,
+    "name": "报告数字",
+    "file": "R14_研究报告.md",
+    "field": "report",
+    "original": 33181,
+    "modified": 33182,
+    "expected": "REPORT",
+    "actual": [
+      {
+        "file": "R14_研究报告.md",
+        "field": "report",
+        "reason": "REPORT"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  }
+]

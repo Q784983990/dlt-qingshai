@@ -1,0 +1,29 @@
+{
+  "all": {
+    "windows": 1490,
+    "valid": 1486,
+    "comparable": 1486,
+    "meanD": 0.0027325877976884187,
+    "pos": 661,
+    "neg": 643,
+    "zero": 182
+  },
+  "early": {
+    "windows": 741,
+    "valid": 740,
+    "comparable": 740,
+    "meanD": 0.007498045279127589,
+    "pos": 345,
+    "neg": 311,
+    "zero": 84
+  },
+  "late": {
+    "windows": 749,
+    "valid": 746,
+    "comparable": 746,
+    "meanD": -0.0019945416074925236,
+    "pos": 316,
+    "neg": 332,
+    "zero": 98
+  }
+}

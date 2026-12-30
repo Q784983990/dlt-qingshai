@@ -1,0 +1,3557 @@
+[
+  {
+    "issue": "17012",
+    "actualDraw": [
+      4,
+      5,
+      24,
+      26,
+      35
+    ],
+    "structure": 30110,
+    "actualStructure": "30110",
+    "path": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "actualPath": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "S": 5,
+    "L": 5,
+    "m0Pool": [
+      1,
+      4,
+      5,
+      12,
+      15,
+      22,
+      24,
+      26,
+      29
+    ],
+    "m2Pool": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      12,
+      13,
+      24,
+      26
+    ],
+    "m0Hit": 4,
+    "m2Hit": 3,
+    "m0HitNums": [
+      4,
+      5,
+      24,
+      26
+    ],
+    "m0MissNums": [
+      35
+    ],
+    "m2HitNums": [
+      5,
+      24,
+      26
+    ],
+    "m2MissNums": [
+      4,
+      35
+    ],
+    "actualNumbers": [
+      {
+        "num": 4,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 5,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 1,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 24,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 5,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 26,
+        "oldBand": 4,
+        "newBand": 4,
+        "action": 1,
+        "pos": 6,
+        "role": 24,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 35,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 6,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "17039",
+    "actualDraw": [
+      5,
+      6,
+      14,
+      17,
+      26
+    ],
+    "structure": 20111,
+    "actualStructure": "20111",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "S": 5,
+    "L": 5,
+    "m0Pool": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      15,
+      17,
+      24,
+      26
+    ],
+    "m2Pool": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      15,
+      17,
+      24,
+      26
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      5,
+      6,
+      17,
+      26
+    ],
+    "m0MissNums": [
+      14
+    ],
+    "m2HitNums": [
+      5,
+      6,
+      17,
+      26
+    ],
+    "m2MissNums": [
+      14
+    ],
+    "actualNumbers": [
+      {
+        "num": 5,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 6,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 14,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 3,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 17,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 1,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 26,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 4,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "17129",
+    "actualDraw": [
+      5,
+      17,
+      20,
+      32,
+      33
+    ],
+    "structure": 20201,
+    "actualStructure": "20111",
+    "path": [
+      0,
+      5,
+      7,
+      12,
+      16
+    ],
+    "actualPath": [
+      0,
+      5,
+      11,
+      12,
+      16
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      1,
+      3,
+      5,
+      14,
+      17,
+      19,
+      24,
+      32,
+      33
+    ],
+    "m2Pool": [
+      1,
+      3,
+      5,
+      14,
+      17,
+      19,
+      21,
+      24,
+      32
+    ],
+    "m0Hit": 4,
+    "m2Hit": 3,
+    "m0HitNums": [
+      5,
+      17,
+      32,
+      33
+    ],
+    "m0MissNums": [
+      20
+    ],
+    "m2HitNums": [
+      5,
+      17,
+      32
+    ],
+    "m2MissNums": [
+      20,
+      33
+    ],
+    "actualNumbers": [
+      {
+        "num": 5,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 6,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 17,
+        "oldBand": 2,
+        "newBand": 2,
+        "action": 1,
+        "pos": 6,
+        "role": 12,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 20,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 7,
+        "role": 11,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 32,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 3,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 33,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 4,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "18044",
+    "actualDraw": [
+      2,
+      4,
+      6,
+      18,
+      21
+    ],
+    "structure": 20201,
+    "actualStructure": "30200",
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "actualPath": [
+      0,
+      0,
+      5,
+      12,
+      17
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      1,
+      2,
+      3,
+      6,
+      9,
+      18,
+      21,
+      24,
+      33
+    ],
+    "m2Pool": [
+      1,
+      2,
+      3,
+      6,
+      9,
+      11,
+      13,
+      18,
+      24
+    ],
+    "m0Hit": 4,
+    "m2Hit": 3,
+    "m0HitNums": [
+      2,
+      6,
+      18,
+      21
+    ],
+    "m0MissNums": [
+      4
+    ],
+    "m2HitNums": [
+      2,
+      6,
+      18
+    ],
+    "m2MissNums": [
+      4,
+      21
+    ],
+    "actualNumbers": [
+      {
+        "num": 2,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 4,
+        "oldBand": 2,
+        "newBand": 2,
+        "action": 1,
+        "pos": 5,
+        "role": 12,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 6,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 5,
+        "role": 17,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 18,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 21,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "19031",
+    "actualDraw": [
+      3,
+      8,
+      21,
+      26,
+      33
+    ],
+    "structure": 20111,
+    "actualStructure": "10121",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      5,
+      11,
+      16,
+      23
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      1,
+      3,
+      7,
+      8,
+      9,
+      14,
+      16,
+      26,
+      33
+    ],
+    "m2Pool": [
+      1,
+      3,
+      7,
+      8,
+      9,
+      14,
+      16,
+      26,
+      33
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      8,
+      26,
+      33
+    ],
+    "m0MissNums": [
+      21
+    ],
+    "m2HitNums": [
+      3,
+      8,
+      26,
+      33
+    ],
+    "m2MissNums": [
+      21
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 2,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 8,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 3,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 21,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 2,
+        "role": 23,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 26,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 3,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 33,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 4,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "19067",
+    "actualDraw": [
+      3,
+      8,
+      11,
+      15,
+      16
+    ],
+    "structure": 30020,
+    "actualStructure": "40010",
+    "path": [
+      0,
+      0,
+      11,
+      12,
+      23
+    ],
+    "actualPath": [
+      0,
+      0,
+      0,
+      0,
+      11
+    ],
+    "S": 4,
+    "L": 3,
+    "m0Pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      15,
+      16,
+      31
+    ],
+    "m2Pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      15,
+      16,
+      31
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      11,
+      15,
+      16
+    ],
+    "m0MissNums": [
+      8
+    ],
+    "m2HitNums": [
+      3,
+      11,
+      15,
+      16
+    ],
+    "m2MissNums": [
+      8
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 8,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 7,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 11,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 4,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 15,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 16,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 2,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "19121",
+    "actualDraw": [
+      1,
+      2,
+      3,
+      7,
+      17
+    ],
+    "structure": 20111,
+    "actualStructure": "40001",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      0,
+      0,
+      0,
+      16
+    ],
+    "S": 3,
+    "L": 3,
+    "m0Pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      20,
+      21,
+      35
+    ],
+    "m2Pool": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      23,
+      28,
+      35
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "m0MissNums": [
+      17
+    ],
+    "m2HitNums": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "m2MissNums": [
+      17
+    ],
+    "actualNumbers": [
+      {
+        "num": 1,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 2,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 6,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 7,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 5,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 17,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 7,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "19133",
+    "actualDraw": [
+      3,
+      12,
+      24,
+      27,
+      34
+    ],
+    "structure": 30110,
+    "actualStructure": "40010",
+    "path": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "actualPath": [
+      0,
+      0,
+      6,
+      23,
+      24
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      1,
+      3,
+      4,
+      12,
+      18,
+      19,
+      23,
+      24,
+      27
+    ],
+    "m2Pool": [
+      1,
+      3,
+      4,
+      12,
+      18,
+      19,
+      23,
+      24,
+      27
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      12,
+      24,
+      27
+    ],
+    "m0MissNums": [
+      34
+    ],
+    "m2HitNums": [
+      3,
+      12,
+      24,
+      27
+    ],
+    "m2MissNums": [
+      34
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 2,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 12,
+        "oldBand": 4,
+        "newBand": 4,
+        "action": 1,
+        "pos": 4,
+        "role": 24,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 24,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 5,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 27,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 34,
+        "oldBand": 1,
+        "newBand": 1,
+        "action": 1,
+        "pos": 5,
+        "role": 6,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      }
+    ]
+  },
+  {
+    "issue": "19148",
+    "actualDraw": [
+      3,
+      4,
+      7,
+      11,
+      30
+    ],
+    "structure": 20201,
+    "actualStructure": "21101",
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "actualPath": [
+      0,
+      0,
+      10,
+      16,
+      17
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      3,
+      5,
+      6,
+      7,
+      11,
+      12,
+      23,
+      25,
+      30
+    ],
+    "m2Pool": [
+      3,
+      5,
+      6,
+      7,
+      11,
+      12,
+      23,
+      25,
+      30
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      7,
+      11,
+      30
+    ],
+    "m0MissNums": [
+      4
+    ],
+    "m2HitNums": [
+      3,
+      7,
+      11,
+      30
+    ],
+    "m2MissNums": [
+      4
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 2,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 4,
+        "oldBand": 2,
+        "newBand": 0,
+        "action": 2,
+        "pos": 3,
+        "role": 10,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 7,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 11,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 6,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 30,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 4,
+        "role": 17,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "20067",
+    "actualDraw": [
+      1,
+      8,
+      14,
+      16,
+      28
+    ],
+    "structure": 20201,
+    "actualStructure": "30101",
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "actualPath": [
+      0,
+      5,
+      6,
+      16,
+      24
+    ],
+    "S": 4,
+    "L": 3,
+    "m0Pool": [
+      1,
+      3,
+      7,
+      14,
+      16,
+      22,
+      28,
+      30,
+      34
+    ],
+    "m2Pool": [
+      1,
+      3,
+      7,
+      14,
+      16,
+      22,
+      28,
+      30,
+      34
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      1,
+      14,
+      16,
+      28
+    ],
+    "m0MissNums": [
+      8
+    ],
+    "m2HitNums": [
+      1,
+      14,
+      16,
+      28
+    ],
+    "m2MissNums": [
+      8
+    ],
+    "actualNumbers": [
+      {
+        "num": 1,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 8,
+        "oldBand": 4,
+        "newBand": 4,
+        "action": 1,
+        "pos": 7,
+        "role": 24,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 14,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 16,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 4,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 28,
+        "oldBand": 1,
+        "newBand": 1,
+        "action": 1,
+        "pos": 4,
+        "role": 6,
+        "inActive": true,
+        "roleInPath": false,
+        "canAssumeRole": false
+      }
+    ]
+  },
+  {
+    "issue": "20099",
+    "actualDraw": [
+      2,
+      3,
+      11,
+      15,
+      27
+    ],
+    "structure": 20201,
+    "actualStructure": "10310",
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "actualPath": [
+      0,
+      5,
+      5,
+      11,
+      17
+    ],
+    "S": 3,
+    "L": 3,
+    "m0Pool": [
+      1,
+      2,
+      3,
+      4,
+      15,
+      18,
+      26,
+      27,
+      35
+    ],
+    "m2Pool": [
+      1,
+      2,
+      3,
+      4,
+      15,
+      18,
+      26,
+      27,
+      35
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      2,
+      3,
+      15,
+      27
+    ],
+    "m0MissNums": [
+      11
+    ],
+    "m2HitNums": [
+      2,
+      3,
+      15,
+      27
+    ],
+    "m2MissNums": [
+      11
+    ],
+    "actualNumbers": [
+      {
+        "num": 2,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 3,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 7,
+        "role": 17,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": false
+      },
+      {
+        "num": 11,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 3,
+        "role": 11,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 15,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 27,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 4,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "20106",
+    "actualDraw": [
+      2,
+      3,
+      11,
+      14,
+      27
+    ],
+    "structure": 30110,
+    "actualStructure": "30110",
+    "path": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "actualPath": [
+      0,
+      0,
+      5,
+      6,
+      23
+    ],
+    "S": 5,
+    "L": 4,
+    "m0Pool": [
+      2,
+      3,
+      4,
+      8,
+      11,
+      14,
+      19,
+      31,
+      35
+    ],
+    "m2Pool": [
+      2,
+      3,
+      4,
+      8,
+      11,
+      14,
+      19,
+      31,
+      35
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      2,
+      3,
+      11,
+      14
+    ],
+    "m0MissNums": [
+      27
+    ],
+    "m2HitNums": [
+      2,
+      3,
+      11,
+      14
+    ],
+    "m2MissNums": [
+      27
+    ],
+    "actualNumbers": [
+      {
+        "num": 2,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 11,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 2,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 14,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 5,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 27,
+        "oldBand": 1,
+        "newBand": 1,
+        "action": 1,
+        "pos": 3,
+        "role": 6,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      }
+    ]
+  },
+  {
+    "issue": "22060",
+    "actualDraw": [
+      2,
+      6,
+      10,
+      11,
+      20
+    ],
+    "structure": 20201,
+    "actualStructure": "30200",
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "actualPath": [
+      0,
+      0,
+      0,
+      5,
+      7
+    ],
+    "S": 4,
+    "L": 3,
+    "m0Pool": [
+      2,
+      4,
+      5,
+      7,
+      10,
+      11,
+      12,
+      20,
+      29
+    ],
+    "m2Pool": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "m0Hit": 4,
+    "m2Hit": 2,
+    "m0HitNums": [
+      2,
+      10,
+      11,
+      20
+    ],
+    "m0MissNums": [
+      6
+    ],
+    "m2HitNums": [
+      2,
+      10
+    ],
+    "m2MissNums": [
+      6,
+      11,
+      20
+    ],
+    "actualNumbers": [
+      {
+        "num": 2,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 6,
+        "oldBand": 1,
+        "newBand": 2,
+        "action": 3,
+        "pos": 6,
+        "role": 7,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 10,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 11,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 20,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 4,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "22094",
+    "actualDraw": [
+      3,
+      4,
+      7,
+      12,
+      19
+    ],
+    "structure": 20111,
+    "actualStructure": "10211",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      5,
+      11,
+      16,
+      17
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      2,
+      3,
+      4,
+      7,
+      11,
+      19,
+      20,
+      33,
+      35
+    ],
+    "m2Pool": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      20,
+      31,
+      33,
+      35
+    ],
+    "m0Hit": 4,
+    "m2Hit": 2,
+    "m0HitNums": [
+      3,
+      4,
+      7,
+      19
+    ],
+    "m0MissNums": [
+      12
+    ],
+    "m2HitNums": [
+      3,
+      4
+    ],
+    "m2MissNums": [
+      7,
+      12,
+      19
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 1,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 4,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 7,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 6,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 12,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 1,
+        "role": 17,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 19,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "23004",
+    "actualDraw": [
+      4,
+      13,
+      15,
+      20,
+      22
+    ],
+    "structure": 30020,
+    "actualStructure": "40010",
+    "path": [
+      0,
+      0,
+      11,
+      12,
+      23
+    ],
+    "actualPath": [
+      0,
+      0,
+      11,
+      12,
+      18
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      4,
+      5,
+      8,
+      9,
+      15,
+      18,
+      20,
+      22,
+      27
+    ],
+    "m2Pool": [
+      4,
+      5,
+      8,
+      9,
+      15,
+      18,
+      20,
+      22,
+      27
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      4,
+      15,
+      20,
+      22
+    ],
+    "m0MissNums": [
+      13
+    ],
+    "m2HitNums": [
+      4,
+      15,
+      20,
+      22
+    ],
+    "m2MissNums": [
+      13
+    ],
+    "actualNumbers": [
+      {
+        "num": 4,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 6,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 13,
+        "oldBand": 3,
+        "newBand": 3,
+        "action": 1,
+        "pos": 6,
+        "role": 18,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 15,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 20,
+        "oldBand": 2,
+        "newBand": 2,
+        "action": 1,
+        "pos": 3,
+        "role": 12,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 22,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 4,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "24039",
+    "actualDraw": [
+      3,
+      10,
+      11,
+      20,
+      22
+    ],
+    "structure": 20111,
+    "actualStructure": "10220",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      5,
+      11,
+      11,
+      17,
+      18
+    ],
+    "S": 3,
+    "L": 2,
+    "m0Pool": [
+      3,
+      4,
+      5,
+      8,
+      10,
+      11,
+      15,
+      22,
+      25
+    ],
+    "m2Pool": [
+      3,
+      4,
+      5,
+      8,
+      10,
+      11,
+      15,
+      22,
+      25
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      10,
+      11,
+      22
+    ],
+    "m0MissNums": [
+      20
+    ],
+    "m2HitNums": [
+      3,
+      10,
+      11,
+      22
+    ],
+    "m2MissNums": [
+      20
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 5,
+        "role": 17,
+        "inActive": true,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 10,
+        "oldBand": 3,
+        "newBand": 3,
+        "action": 1,
+        "pos": 6,
+        "role": 18,
+        "inActive": true,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 11,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 20,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 3,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 22,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 4,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "24123",
+    "actualDraw": [
+      3,
+      9,
+      16,
+      30,
+      31
+    ],
+    "structure": 20111,
+    "actualStructure": "20120",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      0,
+      5,
+      11,
+      23
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      1,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      16,
+      31
+    ],
+    "m2Pool": [
+      1,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      16,
+      31
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      9,
+      16,
+      31
+    ],
+    "m0MissNums": [
+      30
+    ],
+    "m2HitNums": [
+      3,
+      9,
+      16,
+      31
+    ],
+    "m2MissNums": [
+      30
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 9,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 4,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 16,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 30,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 2,
+        "role": 23,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 31,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 3,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "25004",
+    "actualDraw": [
+      2,
+      5,
+      9,
+      13,
+      33
+    ],
+    "structure": 30110,
+    "actualStructure": "40010",
+    "path": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "actualPath": [
+      0,
+      0,
+      18,
+      23,
+      24
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      2,
+      5,
+      6,
+      13,
+      16,
+      20,
+      21,
+      27,
+      33
+    ],
+    "m2Pool": [
+      2,
+      5,
+      6,
+      13,
+      16,
+      20,
+      21,
+      27,
+      33
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      2,
+      5,
+      13,
+      33
+    ],
+    "m0MissNums": [
+      9
+    ],
+    "m2HitNums": [
+      2,
+      5,
+      13,
+      33
+    ],
+    "m2MissNums": [
+      9
+    ],
+    "actualNumbers": [
+      {
+        "num": 2,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 6,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 5,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 7,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 9,
+        "oldBand": 3,
+        "newBand": 3,
+        "action": 1,
+        "pos": 2,
+        "role": 18,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 13,
+        "oldBand": 4,
+        "newBand": 4,
+        "action": 1,
+        "pos": 6,
+        "role": 24,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 33,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 4,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "25016",
+    "actualDraw": [
+      5,
+      7,
+      12,
+      20,
+      29
+    ],
+    "structure": 30110,
+    "actualStructure": "20210",
+    "path": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "actualPath": [
+      0,
+      0,
+      5,
+      17,
+      23
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      5,
+      6,
+      7,
+      8,
+      14,
+      16,
+      20,
+      27,
+      29
+    ],
+    "m2Pool": [
+      5,
+      6,
+      7,
+      8,
+      10,
+      16,
+      20,
+      29,
+      33
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      5,
+      7,
+      20,
+      29
+    ],
+    "m0MissNums": [
+      12
+    ],
+    "m2HitNums": [
+      5,
+      7,
+      20,
+      29
+    ],
+    "m2MissNums": [
+      12
+    ],
+    "actualNumbers": [
+      {
+        "num": 5,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 1,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 7,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 3,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 12,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 3,
+        "role": 17,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 20,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 29,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 4,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "25074",
+    "actualDraw": [
+      2,
+      11,
+      15,
+      18,
+      21
+    ],
+    "structure": 20111,
+    "actualStructure": "40010",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      0,
+      0,
+      11,
+      12
+    ],
+    "S": 3,
+    "L": 3,
+    "m0Pool": [
+      4,
+      6,
+      10,
+      11,
+      14,
+      15,
+      16,
+      18,
+      21
+    ],
+    "m2Pool": [
+      4,
+      6,
+      10,
+      11,
+      14,
+      15,
+      16,
+      18,
+      21
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      11,
+      15,
+      18,
+      21
+    ],
+    "m0MissNums": [
+      2
+    ],
+    "m2HitNums": [
+      11,
+      15,
+      18,
+      21
+    ],
+    "m2MissNums": [
+      2
+    ],
+    "actualNumbers": [
+      {
+        "num": 2,
+        "oldBand": 2,
+        "newBand": 2,
+        "action": 1,
+        "pos": 7,
+        "role": 12,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 11,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 15,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 6,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 18,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 4,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 21,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "25082",
+    "actualDraw": [
+      2,
+      3,
+      4,
+      12,
+      26
+    ],
+    "structure": 30020,
+    "actualStructure": "10130",
+    "path": [
+      0,
+      0,
+      11,
+      12,
+      23
+    ],
+    "actualPath": [
+      0,
+      5,
+      11,
+      23,
+      23
+    ],
+    "S": 3,
+    "L": 3,
+    "m0Pool": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      18,
+      26,
+      28,
+      34
+    ],
+    "m2Pool": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      18,
+      26,
+      28,
+      34
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      2,
+      3,
+      4,
+      26
+    ],
+    "m0MissNums": [
+      12
+    ],
+    "m2HitNums": [
+      2,
+      3,
+      4,
+      26
+    ],
+    "m2MissNums": [
+      12
+    ],
+    "actualNumbers": [
+      {
+        "num": 2,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 1,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 3,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 1,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 4,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 12,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 26,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 4,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "25126",
+    "actualDraw": [
+      1,
+      8,
+      18,
+      27,
+      30
+    ],
+    "structure": 30110,
+    "actualStructure": "30020",
+    "path": [
+      0,
+      0,
+      5,
+      23,
+      24
+    ],
+    "actualPath": [
+      0,
+      6,
+      23,
+      23,
+      24
+    ],
+    "S": 4,
+    "L": 3,
+    "m0Pool": [
+      2,
+      5,
+      6,
+      8,
+      13,
+      14,
+      18,
+      27,
+      30
+    ],
+    "m2Pool": [
+      2,
+      5,
+      6,
+      8,
+      13,
+      14,
+      18,
+      27,
+      30
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      8,
+      18,
+      27,
+      30
+    ],
+    "m0MissNums": [
+      1
+    ],
+    "m2HitNums": [
+      8,
+      18,
+      27,
+      30
+    ],
+    "m2MissNums": [
+      1
+    ],
+    "actualNumbers": [
+      {
+        "num": 1,
+        "oldBand": 1,
+        "newBand": 1,
+        "action": 1,
+        "pos": 5,
+        "role": 6,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 8,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 18,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 1,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 27,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 3,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 30,
+        "oldBand": 4,
+        "newBand": 4,
+        "action": 1,
+        "pos": 4,
+        "role": 24,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "26013",
+    "actualDraw": [
+      3,
+      5,
+      6,
+      23,
+      26
+    ],
+    "structure": 20111,
+    "actualStructure": "20111",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      0,
+      5,
+      16,
+      23
+    ],
+    "S": 5,
+    "L": 4,
+    "m0Pool": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      9,
+      14,
+      32,
+      35
+    ],
+    "m2Pool": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      23
+    ],
+    "m0Hit": 2,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      6
+    ],
+    "m0MissNums": [
+      5,
+      23,
+      26
+    ],
+    "m2HitNums": [
+      3,
+      5,
+      6,
+      23
+    ],
+    "m2MissNums": [
+      26
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 5,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 2,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 6,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 5,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 23,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 2,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 26,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 2,
+        "role": 23,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      }
+    ]
+  },
+  {
+    "issue": "26029",
+    "actualDraw": [
+      3,
+      5,
+      17,
+      33,
+      35
+    ],
+    "structure": 20201,
+    "actualStructure": "20201",
+    "path": [
+      0,
+      0,
+      5,
+      16,
+      17
+    ],
+    "actualPath": [
+      0,
+      5,
+      16,
+      17,
+      18
+    ],
+    "S": 5,
+    "L": 4,
+    "m0Pool": [
+      3,
+      5,
+      9,
+      10,
+      13,
+      14,
+      30,
+      33,
+      35
+    ],
+    "m2Pool": [
+      3,
+      5,
+      9,
+      10,
+      13,
+      14,
+      30,
+      33,
+      35
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      3,
+      5,
+      33,
+      35
+    ],
+    "m0MissNums": [
+      17
+    ],
+    "m2HitNums": [
+      3,
+      5,
+      33,
+      35
+    ],
+    "m2MissNums": [
+      17
+    ],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 5,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 3,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 17,
+        "oldBand": 3,
+        "newBand": 3,
+        "action": 1,
+        "pos": 6,
+        "role": 18,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 33,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 4,
+        "role": 17,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 35,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 5,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "26046",
+    "actualDraw": [
+      1,
+      13,
+      18,
+      27,
+      33
+    ],
+    "structure": 20111,
+    "actualStructure": "00221",
+    "path": [
+      0,
+      5,
+      16,
+      18,
+      23
+    ],
+    "actualPath": [
+      5,
+      11,
+      16,
+      17,
+      23
+    ],
+    "S": 3,
+    "L": 3,
+    "m0Pool": [
+      1,
+      6,
+      8,
+      9,
+      13,
+      18,
+      25,
+      29,
+      33
+    ],
+    "m2Pool": [
+      1,
+      6,
+      8,
+      9,
+      13,
+      18,
+      25,
+      29,
+      33
+    ],
+    "m0Hit": 4,
+    "m2Hit": 4,
+    "m0HitNums": [
+      1,
+      13,
+      18,
+      33
+    ],
+    "m0MissNums": [
+      27
+    ],
+    "m2HitNums": [
+      1,
+      13,
+      18,
+      33
+    ],
+    "m2MissNums": [
+      27
+    ],
+    "actualNumbers": [
+      {
+        "num": 1,
+        "oldBand": 3,
+        "newBand": 1,
+        "action": 5,
+        "pos": 6,
+        "role": 16,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 13,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 2,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 18,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 3,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 27,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 5,
+        "role": 11,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 33,
+        "oldBand": 3,
+        "newBand": 2,
+        "action": 3,
+        "pos": 4,
+        "role": 17,
+        "inActive": true,
+        "roleInPath": false,
+        "canAssumeRole": false
+      }
+    ]
+  },
+  {
+    "issue": "26080",
+    "actualDraw": [
+      5,
+      10,
+      15,
+      21,
+      23
+    ],
+    "structure": 20111,
+    "actualStructure": "40100",
+    "path": [
+      0,
+      0,
+      5,
+      11,
+      16
+    ],
+    "actualPath": [
+      0,
+      0,
+      0,
+      5,
+      24
+    ],
+    "S": 3,
+    "L": 3,
+    "m0Pool": [
+      6,
+      10,
+      13,
+      15,
+      20,
+      21,
+      29,
+      30,
+      33
+    ],
+    "m2Pool": [
+      6,
+      10,
+      15,
+      20,
+      21,
+      22,
+      23,
+      33,
+      35
+    ],
+    "m0Hit": 3,
+    "m2Hit": 4,
+    "m0HitNums": [
+      10,
+      15,
+      21
+    ],
+    "m0MissNums": [
+      5,
+      23
+    ],
+    "m2HitNums": [
+      10,
+      15,
+      21,
+      23
+    ],
+    "m2MissNums": [
+      5
+    ],
+    "actualNumbers": [
+      {
+        "num": 5,
+        "oldBand": 4,
+        "newBand": 4,
+        "action": 1,
+        "pos": 5,
+        "role": 24,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 10,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 7,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 15,
+        "oldBand": 1,
+        "newBand": 0,
+        "action": 3,
+        "pos": 1,
+        "role": 5,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 21,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 23,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 5,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "26127",
+    "actualDraw": [
+      5,
+      6,
+      17,
+      18,
+      27
+    ],
+    "structure": 30020,
+    "actualStructure": "30020",
+    "path": [
+      0,
+      0,
+      11,
+      12,
+      23
+    ],
+    "actualPath": [
+      0,
+      6,
+      11,
+      12,
+      23
+    ],
+    "S": 5,
+    "L": 4,
+    "m0Pool": [
+      2,
+      3,
+      5,
+      6,
+      15,
+      18,
+      20,
+      25,
+      34
+    ],
+    "m2Pool": [
+      2,
+      3,
+      5,
+      6,
+      11,
+      15,
+      18,
+      27,
+      34
+    ],
+    "m0Hit": 3,
+    "m2Hit": 4,
+    "m0HitNums": [
+      5,
+      6,
+      18
+    ],
+    "m0MissNums": [
+      17,
+      27
+    ],
+    "m2HitNums": [
+      5,
+      6,
+      18,
+      27
+    ],
+    "m2MissNums": [
+      17
+    ],
+    "actualNumbers": [
+      {
+        "num": 5,
+        "oldBand": 2,
+        "newBand": 2,
+        "action": 1,
+        "pos": 2,
+        "role": 12,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 6,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 17,
+        "oldBand": 1,
+        "newBand": 1,
+        "action": 1,
+        "pos": 2,
+        "role": 6,
+        "inActive": false,
+        "roleInPath": false,
+        "canAssumeRole": false
+      },
+      {
+        "num": 18,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 5,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 27,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 1,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  },
+  {
+    "issue": "26128",
+    "actualDraw": [
+      3,
+      13,
+      20,
+      25,
+      34
+    ],
+    "structure": 30020,
+    "actualStructure": "20030",
+    "path": [
+      0,
+      0,
+      0,
+      11,
+      23
+    ],
+    "actualPath": [
+      0,
+      0,
+      11,
+      23,
+      23
+    ],
+    "S": 4,
+    "L": 4,
+    "m0Pool": [
+      2,
+      3,
+      6,
+      10,
+      13,
+      14,
+      20,
+      21,
+      25
+    ],
+    "m2Pool": [
+      2,
+      3,
+      6,
+      10,
+      11,
+      13,
+      20,
+      25,
+      34
+    ],
+    "m0Hit": 4,
+    "m2Hit": 5,
+    "m0HitNums": [
+      3,
+      13,
+      20,
+      25
+    ],
+    "m0MissNums": [
+      34
+    ],
+    "m2HitNums": [
+      3,
+      13,
+      20,
+      25,
+      34
+    ],
+    "m2MissNums": [],
+    "actualNumbers": [
+      {
+        "num": 3,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 6,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 13,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 1,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 20,
+        "oldBand": 2,
+        "newBand": 1,
+        "action": 4,
+        "pos": 4,
+        "role": 11,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 25,
+        "oldBand": 0,
+        "newBand": 0,
+        "action": 1,
+        "pos": 4,
+        "role": 0,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      },
+      {
+        "num": 34,
+        "oldBand": 4,
+        "newBand": 3,
+        "action": 4,
+        "pos": 3,
+        "role": 23,
+        "inActive": true,
+        "roleInPath": true,
+        "canAssumeRole": true
+      }
+    ]
+  }
+]

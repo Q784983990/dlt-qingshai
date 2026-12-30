@@ -1,0 +1,292 @@
+{
+  "primary": [
+    {
+      "id": "all.ge4.frontIdentity.conditional",
+      "n": 1486,
+      "p": 0.157919210403948,
+      "mcSE": 0.0008154162537910979,
+      "degenerate": false
+    },
+    {
+      "id": "all.ge4.frontIdentity.block",
+      "n": 1486,
+      "p": 0.27077292270772924,
+      "mcSE": 0.004443590294300807,
+      "degenerate": false
+    }
+  ],
+  "family": [
+    {
+      "id": "late.ge3.m0Identity.block",
+      "n": 746,
+      "p": 0.0023997600239976003,
+      "mcSE": 0.0004892853130663972,
+      "degenerate": false,
+      "holm": 0.08159184081591841
+    },
+    {
+      "id": "late.ge3.frontIdentity.block",
+      "n": 746,
+      "p": 0.0035996400359964,
+      "mcSE": 0.0005988891907195898,
+      "degenerate": false,
+      "holm": 0.11878812118788121
+    },
+    {
+      "id": "all.ge3.frontIdentity.block",
+      "n": 1486,
+      "p": 0.004299570042995701,
+      "mcSE": 0.0006542999113893471,
+      "degenerate": false,
+      "holm": 0.13758624137586242
+    },
+    {
+      "id": "all.mean.m0Identity.block",
+      "n": 1486,
+      "p": 0.0046995300469953,
+      "mcSE": 0.0006839184501336902,
+      "degenerate": false,
+      "holm": 0.1456854314568543
+    },
+    {
+      "id": "late.ge3.frontIdentity.conditional",
+      "n": 746,
+      "p": 0.004814975925120374,
+      "mcSE": 0.00015478682004552076,
+      "degenerate": false,
+      "holm": 0.1456854314568543
+    },
+    {
+      "id": "all.ge3.frontIdentity.conditional",
+      "n": 1486,
+      "p": 0.006329968350158249,
+      "mcSE": 0.000177340066691713,
+      "degenerate": false,
+      "holm": 0.18356908215458922
+    },
+    {
+      "id": "late.ge3.m0Identity.conditional",
+      "n": 746,
+      "p": 0.007059964700176499,
+      "mcSE": 0.00018721807603178656,
+      "degenerate": false,
+      "holm": 0.19767901160494197
+    },
+    {
+      "id": "all.mean.m0Identity.conditional",
+      "n": 1486,
+      "p": 0.014219928900355498,
+      "mcSE": 0.00026474254023885484,
+      "degenerate": false,
+      "holm": 0.3839380803095985
+    },
+    {
+      "id": "all.mean.frontIdentity.block",
+      "n": 1486,
+      "p": 0.015398460153984602,
+      "mcSE": 0.001231314240105699,
+      "degenerate": false,
+      "holm": 0.40035996400359963
+    },
+    {
+      "id": "late.mean.frontIdentity.block",
+      "n": 746,
+      "p": 0.021497850214978503,
+      "mcSE": 0.0014503686652404225,
+      "degenerate": false,
+      "holm": 0.5374462553744626
+    },
+    {
+      "id": "all.mean.frontIdentity.conditional",
+      "n": 1486,
+      "p": 0.03648981755091225,
+      "mcSE": 0.00041927503363552057,
+      "degenerate": false,
+      "holm": 0.875755621221894
+    },
+    {
+      "id": "early.ge4.m0Identity.conditional",
+      "n": 740,
+      "p": 0.03749481252593737,
+      "mcSE": 0.0004247878974240096,
+      "degenerate": false,
+      "holm": 0.875755621221894
+    },
+    {
+      "id": "early.mean.m0Identity.block",
+      "n": 740,
+      "p": 0.0400959904009599,
+      "mcSE": 0.0019618435705918563,
+      "degenerate": false,
+      "holm": 0.8821117888211178
+    },
+    {
+      "id": "late.mean.m0Identity.block",
+      "n": 746,
+      "p": 0.0456954304569543,
+      "mcSE": 0.0020882374887044807,
+      "degenerate": false,
+      "holm": 0.9596040395960403
+    },
+    {
+      "id": "late.mean.frontIdentity.conditional",
+      "n": 746,
+      "p": 0.048219758901205494,
+      "mcSE": 0.00047903347353141776,
+      "degenerate": false,
+      "holm": 0.9643951780241099
+    },
+    {
+      "id": "late.mean.m0Identity.conditional",
+      "n": 746,
+      "p": 0.05834970825145874,
+      "mcSE": 0.000524142250722208,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "all.ge4.m0Identity.conditional",
+      "n": 1486,
+      "p": 0.06241468792656037,
+      "mcSE": 0.000540920949204181,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "all.ge3.m0Identity.block",
+      "n": 1486,
+      "p": 0.07069293070692931,
+      "mcSE": 0.002563112175754206,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "all.ge3.m0Identity.conditional",
+      "n": 1486,
+      "p": 0.07468962655186724,
+      "mcSE": 0.0005878396305005722,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.ge4.m0Identity.block",
+      "n": 740,
+      "p": 0.08029197080291971,
+      "mcSE": 0.002717446783793618,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "all.ge4.m0Identity.block",
+      "n": 1486,
+      "p": 0.09809019098090191,
+      "mcSE": 0.002974365569566594,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.mean.m0Identity.conditional",
+      "n": 740,
+      "p": 0.12282438587807061,
+      "mcSE": 0.0007339569337220863,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "late.ge4.frontIdentity.conditional",
+      "n": 746,
+      "p": 0.13549932250338748,
+      "mcSE": 0.0007653079644970071,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "late.ge4.frontIdentity.block",
+      "n": 746,
+      "p": 0.23247675232476753,
+      "mcSE": 0.004224113066115729,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.mean.frontIdentity.block",
+      "n": 740,
+      "p": 0.2582741725827417,
+      "mcSE": 0.004376855313572084,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.ge3.frontIdentity.block",
+      "n": 740,
+      "p": 0.2786721327867213,
+      "mcSE": 0.0044834582098512,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.ge3.frontIdentity.conditional",
+      "n": 740,
+      "p": 0.31428342858285707,
+      "mcSE": 0.0010380495053249176,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.mean.frontIdentity.conditional",
+      "n": 740,
+      "p": 0.3297883510582447,
+      "mcSE": 0.0010512563782553918,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "late.ge4.m0Identity.block",
+      "n": 746,
+      "p": 0.5235476452354765,
+      "mcSE": 0.004994452006014916,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "late.ge4.m0Identity.conditional",
+      "n": 746,
+      "p": 0.6057569712151439,
+      "mcSE": 0.0010927384477527073,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.ge4.frontIdentity.conditional",
+      "n": 740,
+      "p": 0.6888365558172209,
+      "mcSE": 0.0010352312668845778,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.ge4.frontIdentity.block",
+      "n": 740,
+      "p": 0.7338266173382662,
+      "mcSE": 0.004419560080190607,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.ge3.m0Identity.block",
+      "n": 740,
+      "p": 0.7862213778622138,
+      "mcSE": 0.0040997234401195385,
+      "degenerate": false,
+      "holm": 1
+    },
+    {
+      "id": "early.ge3.m0Identity.conditional",
+      "n": 740,
+      "p": 0.8205458972705136,
+      "mcSE": 0.0008580510699924606,
+      "degenerate": false,
+      "holm": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "study":"R16","origin":"post-R15 observation on the same frozen history, not independent out-of-sample evidence",
+ "segments":["all","early","late"],"strata":["all","single","multi"],"metrics":["mean","ge3","ge4","eq5"],
+ "contrasts":{"entry":["A9","B0"],"restriction":["VO","A9"],"multiplicity":["VM","VO"],"equalRestriction":["VE","A9"],"multiplicityEqual":["VM","VE"],"equalOrbit":["VE","VO"],"decision":["VD","VM"],"retained":["VM","B0"],"identity":["M0","VD"],"total":["M0","B0"]},
+ "uniform":["entry","retained"],"fixedH":["restriction","multiplicity","equalRestriction","multiplicityEqual","equalOrbit","decision"],
+ "block":["entry","retained","restriction","multiplicity","equalRestriction","multiplicityEqual","equalOrbit","decision"],
+ "primary":["all.all.ge4.fixedH.restriction","all.all.ge4.fixedH.multiplicity"],
+ "family":"Holm 2 primary alpha=.05; all other 430 tests one exploratory Holm family across 3 segments x 3 strata x 3 nonrare metrics x 16 methods/contrasts minus two primary. Block is a sensitivity check, not independent evidence. eq5 descriptive only.",
+ "direction":"two-sided, absolute deviations, ties tolerance 1e-10, add-one correction. Degenerate reference p=1 and descriptive only; retain family slots. Empty raw windows excluded after sampling; null if no valid samples.",
+ "seed":20261229,"rng":"mulberry32","B":200000,"blocks":10000,"length":33,
+ "order":"timeline; common assignment within each reference and window for all statistics and all pools. Uniform full draw via h weighted by product combinations times inactive choices; conditional h via product combinations at observed H, never fixed observed h. One common uniform variate maps through both reference CDFs. Disjoint segment and stratum totals combined replicate-wise. Reset block RNG per time segment; noncircular truncate raw before filtering.",
+ "bias":"Before outcomes: compare m/M to O/sumO and 1/L by expected log orbit size, expected absolute distance from position 4, expected center score, expected number, count and average number of compatible unique frozen seed fives, and expected contained seed count in a uniform orbit pool. Seed compatible iff its class counts fit r. Exclude exact enumeration from seed comparisons. No fitted thresholds.",
+ "tolerance":1e-9
+}

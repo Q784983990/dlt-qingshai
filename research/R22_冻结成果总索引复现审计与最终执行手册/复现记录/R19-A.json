@@ -1,0 +1,32 @@
+{
+  "study": "R19-A",
+  "entry": [
+    "R19_独立验收程序.js",
+    "R19_异常注入程序.js"
+  ],
+  "before": "c99ea802e4b0c7c68db8a76c818a3199f20c3f2f364a9c6e46a1b0df74868109",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R19_独立验收程序.js",
+      "exit": 0,
+      "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    },
+    {
+      "file": "R19_异常注入程序.js",
+      "exit": 0,
+      "stdout": "a646d54488fadc8148be08d087d09badb26bba17c204db07bd9e8aad0694487b",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 30,
+  "restore": 0,
+  "final": "c99ea802e4b0c7c68db8a76c818a3199f20c3f2f364a9c6e46a1b0df74868109",
+  "changed": [],
+  "finalAudit": "4a5ca70ce54d52133da01c0989f80dbdf4677545c7aa78b106df37736f050440",
+  "state": "PASS"
+}

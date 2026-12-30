@@ -1,0 +1,906 @@
+[
+  {
+    "id": 1,
+    "label": "遗漏活跃号码",
+    "file": "R16_activeRows.jsonl",
+    "field": "/0/active",
+    "extra": null,
+    "original": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      23,
+      24,
+      29,
+      32,
+      33,
+      34
+    ],
+    "modified": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      23,
+      24,
+      29,
+      32,
+      33
+    ],
+    "modifiedSHA256": "26327c522f6e394cfce255de64d28d0054e99f21a676406cbea4fcfe50e016c6",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R16_activeRows.jsonl",
+        "field": "/0/active",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 2,
+    "label": "遗漏零共识活跃号码",
+    "file": "R16_activeRows.jsonl",
+    "field": "/17/groups/0",
+    "extra": null,
+    "original": [
+      1
+    ],
+    "modified": [],
+    "modifiedSHA256": "ab244efe1063e1504ab0db321e7a2c315f9610eea825315cae40d9f19549c7b2",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R16_activeRows.jsonl",
+        "field": "/17/groups/0",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 3,
+    "label": "混淆活跃和不活跃",
+    "file": "R16_activeRows.jsonl",
+    "field": "/0/active/0",
+    "extra": "/0/inactive/0",
+    "original": [
+      1,
+      3
+    ],
+    "modified": [
+      3,
+      1
+    ],
+    "modifiedSHA256": "12d5a692d3d84e786a0972b83f0463d6047c14e2c9838133117c77b4d85d5ced",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_activeRows.jsonl",
+        "field": "/0/active/0",
+        "code": "VALUE"
+      },
+      {
+        "file": "R16_activeRows.jsonl",
+        "field": "/0/inactive/0",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 4,
+    "label": "错误向量重数",
+    "file": "R16_vectors.jsonl",
+    "field": "/0/m",
+    "extra": null,
+    "original": 19,
+    "modified": 20,
+    "modifiedSHA256": "3a288c7bbd48ba68fb4736ab2cff24cbd169e076574947dbf3693881e357fd1c",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_vectors.jsonl",
+        "field": "/0/m",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 5,
+    "label": "错误轨道规模",
+    "file": "R16_vectors.jsonl",
+    "field": "/0/O",
+    "extra": null,
+    "original": 6300,
+    "modified": 6301,
+    "modifiedSHA256": "079c90a8081122e3699979d179c002f09719fca0ed7f3971e3dbbeb75abb09e7",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_vectors.jsonl",
+        "field": "/0/O",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 6,
+    "label": "错误向量等权",
+    "file": "R16_vectors.jsonl",
+    "field": "/0/VE",
+    "extra": null,
+    "original": 1,
+    "modified": 1.1,
+    "modifiedSHA256": "9e44b36d6b3c59c98dcf739d944b878e4a0f38f20c37f0978ba63a8129db4f47",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_vectors.jsonl",
+        "field": "/0/VE",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 7,
+    "label": "错误轨道权重",
+    "file": "R16_vectors.jsonl",
+    "field": "/0/VO",
+    "extra": null,
+    "original": 1,
+    "modified": 1.1,
+    "modifiedSHA256": "f67e503e8988a4670c5fa3742ef2efeb39da78fb06537331ca2fc8c0d3c3732c",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_vectors.jsonl",
+        "field": "/0/VO",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 8,
+    "label": "错误搜索重数权重",
+    "file": "R16_vectors.jsonl",
+    "field": "/0/VM",
+    "extra": null,
+    "original": 1,
+    "modified": 1.1,
+    "modifiedSHA256": "21dabc3d8c1c20e319369c343ef8419cc5d5fa1234a1346182e1f75811f16174",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_vectors.jsonl",
+        "field": "/0/VM",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 9,
+    "label": "错误 A9 分母",
+    "file": "R16_perwindow.jsonl",
+    "field": "/0/A9/denom",
+    "extra": null,
+    "original": 92378,
+    "modified": 92379,
+    "modifiedSHA256": "d0e72b47f58859376fac533c66a969098f58ee5bf5667eb0fdc2815ae282723a",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/0/A9/denom",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 10,
+    "label": "交换 VE 与 VO",
+    "file": "R16_perwindow.jsonl",
+    "field": "/2/scores/VE/mean",
+    "extra": "/2/scores/VO/mean",
+    "original": [
+      1.527777777777778,
+      1.371212121212121
+    ],
+    "modified": [
+      1.371212121212121,
+      1.527777777777778
+    ],
+    "modifiedSHA256": "01f7998b7d958588253b9b22dbfddb3a61c705a41faa149dd8b319708c2bf3b8",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VE/mean",
+        "code": "VALUE"
+      },
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VE/ge3",
+        "code": "VALUE"
+      },
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VE/ge4",
+        "code": "VALUE"
+      },
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VO/mean",
+        "code": "VALUE"
+      },
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VO/ge3",
+        "code": "VALUE"
+      },
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VO/ge4",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 11,
+    "label": "VM 偏离 R15",
+    "file": "R16_perwindow.jsonl",
+    "field": "/2/scores/VM/ge4",
+    "extra": null,
+    "original": 0.022727272727272724,
+    "modified": 0.12272727272727273,
+    "modifiedSHA256": "82d5975ad7a77a9577c483dfee0b08b7117dc0e4f3a7e2e92b6b32e885a67a0d",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VM/ge4",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 12,
+    "label": "VD 偏离 R15",
+    "file": "R16_perwindow.jsonl",
+    "field": "/2/scores/VD/ge4",
+    "extra": null,
+    "original": 0.08333333333333333,
+    "modified": 0.18333333333333335,
+    "modifiedSHA256": "4ec5b29557931fd1fd01435d713b55044b55e899359e73c5416849da786a8353",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/scores/VD/ge4",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 13,
+    "label": "破坏单向量恒等式",
+    "file": "R16_perwindow.jsonl",
+    "field": "/0/pmf/VE/0",
+    "extra": null,
+    "original": 0.2571428571428571,
+    "modified": 0.3571428571428571,
+    "modifiedSHA256": "65a66ac70eb9fc58b59b7c8170527ebed3606f5a0207b4d60e8e0d8dc59f03ae",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/0/pmf/VE/0",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 14,
+    "label": "贡献联动保持总和",
+    "file": "R16_perwindow.jsonl",
+    "field": "/2/delta/ge4/restriction",
+    "extra": "/2/delta/ge4/multiplicity",
+    "original": [
+      -0.005901116427432216,
+      0.0075757575757575725
+    ],
+    "modified": [
+      0.09409888357256779,
+      -0.09242424242424244
+    ],
+    "modifiedSHA256": "1d8f9e6fecc78504946ad56cd888854b05c6bfafa3b282ed072ff3951f5715ff",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/delta/ge4/restriction",
+        "code": "VALUE"
+      },
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/2/delta/ge4/multiplicity",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 15,
+    "label": "重复机会分类",
+    "file": "R16_flow_summary.json",
+    "field": "/all.all/ge4/groups/lostOrbit/issues/0",
+    "extra": null,
+    "original": "17073",
+    "modified": "17012",
+    "modifiedSHA256": "db371d327b51214dfd03c41a354034e37d74600464fbf95a68b6bdd3c904d3e3",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_flow_summary.json",
+        "field": "/all.all/ge4/groups/lostOrbit/issues/0",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 16,
+    "label": "遗漏机会分类",
+    "file": "R16_flow_summary.json",
+    "field": "/all.all/ge4/groups/lostOrbit/issues",
+    "extra": null,
+    "original": [
+      "17073",
+      "17088",
+      "17095",
+      "17132",
+      "17145",
+      "18007",
+      "18018",
+      "18043",
+      "18087",
+      "18095",
+      "18103",
+      "18104",
+      "18127",
+      "18132",
+      "19019",
+      "19042",
+      "19061",
+      "19087",
+      "19089",
+      "19099",
+      "20042",
+      "20076",
+      "20130",
+      "21005",
+      "21020",
+      "21042",
+      "21051",
+      "21052",
+      "21064",
+      "21075",
+      "21116",
+      "21128",
+      "21136",
+      "22048",
+      "22080",
+      "22084",
+      "22118",
+      "22127",
+      "23001",
+      "23046",
+      "23092",
+      "23111",
+      "23123",
+      "24003",
+      "24016",
+      "24018",
+      "24043",
+      "24113",
+      "24129",
+      "24147",
+      "25042",
+      "25123",
+      "26113",
+      "26122",
+      "26124"
+    ],
+    "modified": [
+      "17073",
+      "17088",
+      "17095",
+      "17132",
+      "17145",
+      "18007",
+      "18018",
+      "18043",
+      "18087",
+      "18095",
+      "18103",
+      "18104",
+      "18127",
+      "18132",
+      "19019",
+      "19042",
+      "19061",
+      "19087",
+      "19089",
+      "19099",
+      "20042",
+      "20076",
+      "20130",
+      "21005",
+      "21020",
+      "21042",
+      "21051",
+      "21052",
+      "21064",
+      "21075",
+      "21116",
+      "21128",
+      "21136",
+      "22048",
+      "22080",
+      "22084",
+      "22118",
+      "22127",
+      "23001",
+      "23046",
+      "23092",
+      "23111",
+      "23123",
+      "24003",
+      "24016",
+      "24018",
+      "24043",
+      "24113",
+      "24129",
+      "24147",
+      "25042",
+      "25123",
+      "26113",
+      "26122"
+    ],
+    "modifiedSHA256": "09e8d7dd87784fff29a9e6230c5280ce8b56bb9ce692c5874afefc560246d4e8",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R16_flow_summary.json",
+        "field": "/all.all/ge4/groups/lostOrbit/issues",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 17,
+    "label": "错误条件权重",
+    "file": "R16_conditional_support.jsonl",
+    "field": "/0/conditionalSupport/0/1",
+    "extra": null,
+    "original": 3,
+    "modified": 4,
+    "modifiedSHA256": "6b31123deef42aaca1ca978cd3840a1d20232ec40023f26c684076a703acd73d",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_conditional_support.jsonl",
+        "field": "/0/conditionalSupport/0/1",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 18,
+    "label": "固定 h 而非 H",
+    "file": "R16_conditional_support.jsonl",
+    "field": "/0/conditionalSupport",
+    "extra": null,
+    "original": [
+      [
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        3
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        12
+      ],
+      [
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        6
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        15
+      ],
+      [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        20
+      ],
+      [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        10
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        21
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        28
+      ],
+      [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        35
+      ],
+      [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        21
+      ]
+    ],
+    "modified": [
+      [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        171
+      ]
+    ],
+    "modifiedSHA256": "73894b90356d26c07f0aa47c1f3afe391ec86b780510ecd5571d84f8611e1615",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R16_conditional_support.jsonl",
+        "field": "/0/conditionalSupport",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 19,
+    "label": "错误分段分母",
+    "file": "R16_decomposition.json",
+    "field": "/early.multi/n",
+    "extra": null,
+    "original": 456,
+    "modified": 457,
+    "modifiedSHA256": "5f23d6ca2065a05d41be142da2fa8db40184c21f19fb099c3ee0e29ff0fe23f2",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_decomposition.json",
+        "field": "/early.multi/n",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 20,
+    "label": "错误模拟 p",
+    "file": "R16_random_reference.json",
+    "field": "/all.all/tests/fixedH.ge4.restriction/p",
+    "extra": null,
+    "original": 0.013289933550332249,
+    "modified": 0.9,
+    "modifiedSHA256": "5d50bbecca7ed6ffdb937a8e0bc9de5e273af3f37c071e53c2017dcf37ecd687",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_random_reference.json",
+        "field": "/all.all/tests/fixedH.ge4.restriction/p",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 21,
+    "label": "错误区间",
+    "file": "R16_block_bootstrap.json",
+    "field": "/all.all/metrics/ge4/multiplicity/mean/ci95/0",
+    "extra": null,
+    "original": -0.00003057631535416546,
+    "modified": 0.9999694236846458,
+    "modifiedSHA256": "e49b62abacf2bfb2ac637bb146c3e793df65b735580174438fce4d071a85b58b",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_block_bootstrap.json",
+        "field": "/all.all/metrics/ge4/multiplicity/mean/ci95/0",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 22,
+    "label": "重复 ID",
+    "file": "R16_exploratory_tests.json",
+    "field": "/family/1/id",
+    "extra": null,
+    "original": "late.all.ge4.block.retained",
+    "modified": "late.all.ge4.block.equalRestriction",
+    "modifiedSHA256": "e9efe11f1f04ea801febd39ef8649bc771931fe02ac3bcdde67b2cf5bf2d2967",
+    "expected": "DUPLICATE",
+    "actual": [
+      {
+        "file": "R16_exploratory_tests.json",
+        "field": "/family/1/id",
+        "code": "DUPLICATE"
+      },
+      {
+        "file": "R16_exploratory_tests.json",
+        "field": "/family/1/id",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 23,
+    "label": "遗漏 ID",
+    "file": "R16_exploratory_tests.json",
+    "field": "/family/0/id",
+    "extra": null,
+    "original": "late.all.ge4.block.equalRestriction",
+    "modified": {
+      "deleted": true
+    },
+    "modifiedSHA256": "e0a48347b3dd5e66b43611d26dd223b03399c326da197fbb27c04cc9d6406974",
+    "expected": "MISSING",
+    "actual": [
+      {
+        "file": "R16_exploratory_tests.json",
+        "field": "/family/0/id",
+        "code": "MISSING"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 24,
+    "label": "错误 Holm",
+    "file": "R16_exploratory_tests.json",
+    "field": "/primary/0/holm",
+    "extra": null,
+    "original": 0.026579867100664498,
+    "modified": 0.99,
+    "modifiedSHA256": "1fcd6a59231e9fb99839b19342012034de156e3e5b023885936e148fc59d949f",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_exploratory_tests.json",
+        "field": "/primary/0/holm",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 25,
+    "label": "动态开奖混入",
+    "file": "R16_perwindow.jsonl",
+    "field": "/1489/issue",
+    "extra": null,
+    "original": "26147",
+    "modified": "26149",
+    "modifiedSHA256": "013b9625ee29523fef762a39bd072af72ecbb94afc1a28e3769e350b5e30d28c",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/1489/issue",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 26,
+    "label": "错误数据类型",
+    "file": "R16_perwindow.jsonl",
+    "field": "/0/M",
+    "extra": null,
+    "original": 19,
+    "modified": "19",
+    "modifiedSHA256": "75bf175471cbdaacac5fe8cc55efd55ad2dc36d66838a4e3a280e47204bef2d3",
+    "expected": "TYPE",
+    "actual": [
+      {
+        "file": "R16_perwindow.jsonl",
+        "field": "/0/M",
+        "code": "TYPE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 27,
+    "label": "遗漏向量边际概率",
+    "file": "R16_vectors.jsonl",
+    "field": "/0/p",
+    "extra": null,
+    "original": [
+      0.2571428571428571,
+      0.5142857142857142,
+      0.22857142857142856,
+      0,
+      0,
+      0
+    ],
+    "modified": [
+      0.2571428571428571,
+      0.5142857142857142,
+      0.22857142857142856,
+      0,
+      0
+    ],
+    "modifiedSHA256": "aae6130dfca9debaf2a3ef16dc8d3abda0467a9ef9054510043c3361521d860e",
+    "expected": "LENGTH",
+    "actual": [
+      {
+        "file": "R16_vectors.jsonl",
+        "field": "/0/p",
+        "code": "LENGTH"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 28,
+    "label": "错误集中度",
+    "file": "R16_diagnostics.jsonl",
+    "field": "/0/stats/VM/hhi",
+    "extra": null,
+    "original": 1,
+    "modified": 1.1,
+    "modifiedSHA256": "a442ea8363b49565a78a420cada3346f68ef143683590dd9b093aed1fcc342ad",
+    "expected": "VALUE",
+    "actual": [
+      {
+        "file": "R16_diagnostics.jsonl",
+        "field": "/0/stats/VM/hhi",
+        "code": "VALUE"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  },
+  {
+    "id": 29,
+    "label": "篡改报告数字",
+    "file": "R16_研究报告.md",
+    "field": "/report",
+    "original": 33181,
+    "modified": 33182,
+    "expected": "REPORT",
+    "actual": [
+      {
+        "file": "R16_研究报告.md",
+        "field": "/report",
+        "code": "REPORT"
+      }
+    ],
+    "exit": 2,
+    "intercepted": true
+  }
+]

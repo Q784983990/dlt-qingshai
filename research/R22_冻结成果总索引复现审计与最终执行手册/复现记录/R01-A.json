@@ -1,0 +1,26 @@
+{
+  "study": "R01-A",
+  "entry": [
+    "R01A_统计校验脚本.js"
+  ],
+  "before": "8d68781ab0cbc50d5b7eabd98e6854a686d0a710ce75387ec62e9e81390ebf16",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R01A_统计校验脚本.js",
+      "exit": 0,
+      "stdout": "e0826097a6ccde6f690523553d719355e4bf595c4486ed6fc116ced74e493b14",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": null,
+  "restore": null,
+  "final": "d6a8f89ec48036248f198c3287981440f317dd47ed515780b15e3dc180495ba7",
+  "changed": [
+    "R01A_补正汇总.json"
+  ],
+  "finalAudit": null,
+  "state": "PASS"
+}

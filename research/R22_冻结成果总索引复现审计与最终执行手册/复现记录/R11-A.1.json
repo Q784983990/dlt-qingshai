@@ -1,0 +1,24 @@
+{
+  "study": "R11-A.1",
+  "entry": [
+    "R11A1_verify.js"
+  ],
+  "before": "4a359669e3e656da2e77b2263bbc48a21a60a7f63d5d67fd6a59cd9feb553d40",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R11A1_verify.js",
+      "exit": 1,
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "923af1e67f66ef180ea6b71bf30a56a5e6fed597ae91ef4fc2eeca3402278f80",
+      "error": "<copy>\\R11A1_verify.js:32\r\n['T11','同步改三层贡献','segment','R_total',d=>{d.segment.all.mean.R_total.sum+=1;d.segment.all.mean.R_frontier.sum+=1;},'E_CONTRIB',d=>({v:d.segment.all.mean.R_total.sum})],\r\n                                                                                                                                                        ^\r\n\r\nTypeError: Cannot read properties of undefined (reading 'R_total')\r\n    at d.block.all.ge4.R_total.ci95 (<copy>\\R11A1_verify.js"
+    }
+  ],
+  "exit": 1,
+  "tests": null,
+  "restore": null,
+  "final": "4a359669e3e656da2e77b2263bbc48a21a60a7f63d5d67fd6a59cd9feb553d40",
+  "changed": [],
+  "finalAudit": null,
+  "state": "FAIL"
+}

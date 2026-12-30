@@ -1,0 +1,5708 @@
+{
+  "all.all": {
+    "n": 1486,
+    "originalN": 1490,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 1486,
+            "sum": 1910.571428571401,
+            "mean": 1.2857142857142672,
+            "positive": 1486,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 1486,
+            "sum": 1908.891415663121,
+            "mean": 1.284583725210714,
+            "positive": 1461,
+            "negative": 0,
+            "zero": 25
+          },
+          "VE": {
+            "n": 1486,
+            "sum": 1929.9505509503779,
+            "mean": 1.2987554178670107,
+            "positive": 1456,
+            "negative": 0,
+            "zero": 30
+          },
+          "VO": {
+            "n": 1486,
+            "sum": 1927.895057234294,
+            "mean": 1.2973721784887577,
+            "positive": 1456,
+            "negative": 0,
+            "zero": 30
+          },
+          "VM": {
+            "n": 1486,
+            "sum": 1929.7031050426335,
+            "mean": 1.2985888997595112,
+            "positive": 1456,
+            "negative": 0,
+            "zero": 30
+          },
+          "VD": {
+            "n": 1486,
+            "sum": 1932.435714285716,
+            "mean": 1.3004278023457039,
+            "positive": 1446,
+            "negative": 0,
+            "zero": 40
+          },
+          "M0": {
+            "n": 1486,
+            "sum": 1995,
+            "mean": 1.3425302826379542,
+            "positive": 1202,
+            "negative": 0,
+            "zero": 284
+          },
+          "B1": {
+            "n": 1486,
+            "sum": 1967.268156818035,
+            "mean": 1.3238682078183277,
+            "positive": 1456,
+            "negative": 0,
+            "zero": 30
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 1486,
+            "sum": -1.6800129083010227,
+            "mean": -0.00113056050356731,
+            "positive": 732,
+            "negative": 711,
+            "zero": 43
+          },
+          "restriction": {
+            "n": 1486,
+            "sum": 19.003641571162,
+            "mean": 0.012788453278036339,
+            "positive": 711,
+            "negative": 732,
+            "zero": 43
+          },
+          "multiplicity": {
+            "n": 1486,
+            "sum": 1.8080478083368645,
+            "mean": 0.001216721270751591,
+            "positive": 380,
+            "negative": 347,
+            "zero": 759
+          },
+          "equalRestriction": {
+            "n": 1486,
+            "sum": 21.059135287245144,
+            "mean": 0.014171692656288792,
+            "positive": 698,
+            "negative": 740,
+            "zero": 48
+          },
+          "multiplicityEqual": {
+            "n": 1486,
+            "sum": -0.24744590774628672,
+            "mean": -0.0001665181075008659,
+            "positive": 383,
+            "negative": 343,
+            "zero": 760
+          },
+          "equalOrbit": {
+            "n": 1486,
+            "sum": 2.0554937160831503,
+            "mean": 0.0013832393782524566,
+            "positive": 356,
+            "negative": 341,
+            "zero": 789
+          },
+          "decision": {
+            "n": 1486,
+            "sum": 2.7326092430881994,
+            "mean": 0.001838902586196635,
+            "positive": 400,
+            "negative": 338,
+            "zero": 748
+          },
+          "retained": {
+            "n": 1486,
+            "sum": 19.131676471197697,
+            "mean": 0.012874614045220523,
+            "positive": 721,
+            "negative": 759,
+            "zero": 6
+          },
+          "identity": {
+            "n": 1486,
+            "sum": 62.564285714285646,
+            "mean": 0.04210248029225144,
+            "positive": 701,
+            "negative": 650,
+            "zero": 135
+          },
+          "total": {
+            "n": 1486,
+            "sum": 84.42857142857181,
+            "mean": 0.05681599692366879,
+            "positive": 605,
+            "negative": 881,
+            "zero": 0
+          }
+        },
+        "equal": 746,
+        "different": 740,
+        "VDvsVM": {
+          "higher": 400,
+          "lower": 338,
+          "equal": 748
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 1486,
+            "sum": 140.5381231671544,
+            "mean": 0.09457478005865033,
+            "positive": 1486,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 1486,
+            "sum": 141.6268182963444,
+            "mean": 0.09530741473509044,
+            "positive": 787,
+            "negative": 0,
+            "zero": 699
+          },
+          "VE": {
+            "n": 1486,
+            "sum": 148.0814553276783,
+            "mean": 0.09965104665388849,
+            "positive": 711,
+            "negative": 0,
+            "zero": 775
+          },
+          "VO": {
+            "n": 1486,
+            "sum": 147.24716365555858,
+            "mean": 0.0990896121504432,
+            "positive": 711,
+            "negative": 0,
+            "zero": 775
+          },
+          "VM": {
+            "n": 1486,
+            "sum": 147.0710490676027,
+            "mean": 0.09897109627698701,
+            "positive": 711,
+            "negative": 0,
+            "zero": 775
+          },
+          "VD": {
+            "n": 1486,
+            "sum": 145.9201620235398,
+            "mean": 0.0981966097062852,
+            "positive": 645,
+            "negative": 0,
+            "zero": 841
+          },
+          "M0": {
+            "n": 1486,
+            "sum": 163,
+            "mean": 0.10969044414535666,
+            "positive": 163,
+            "negative": 0,
+            "zero": 1323
+          },
+          "B1": {
+            "n": 1486,
+            "sum": 162.652212046561,
+            "mean": 0.10945640110804913,
+            "positive": 481,
+            "negative": 0,
+            "zero": 1005
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 1486,
+            "sum": 1.088695129189075,
+            "mean": 0.0007326346764394852,
+            "positive": 562,
+            "negative": 924,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 1486,
+            "sum": 5.620345359213861,
+            "mean": 0.0037821974153525307,
+            "positive": 358,
+            "negative": 429,
+            "zero": 699
+          },
+          "multiplicity": {
+            "n": 1486,
+            "sum": -0.17611458795573737,
+            "mean": -0.00011851587345608167,
+            "positive": 198,
+            "negative": 192,
+            "zero": 1096
+          },
+          "equalRestriction": {
+            "n": 1486,
+            "sum": 6.454637031333631,
+            "mean": 0.004343631918797867,
+            "positive": 346,
+            "negative": 441,
+            "zero": 699
+          },
+          "multiplicityEqual": {
+            "n": 1486,
+            "sum": -1.0104062600755086,
+            "mean": -0.000679950376901419,
+            "positive": 214,
+            "negative": 175,
+            "zero": 1097
+          },
+          "equalOrbit": {
+            "n": 1486,
+            "sum": 0.8342916721197722,
+            "mean": 0.0005614345034453379,
+            "positive": 180,
+            "negative": 187,
+            "zero": 1119
+          },
+          "decision": {
+            "n": 1486,
+            "sum": -1.150887044063033,
+            "mean": -0.0007744865707019064,
+            "positive": 202,
+            "negative": 190,
+            "zero": 1094
+          },
+          "retained": {
+            "n": 1486,
+            "sum": 6.53292590044715,
+            "mean": 0.004396316218335902,
+            "positive": 498,
+            "negative": 988,
+            "zero": 0
+          },
+          "identity": {
+            "n": 1486,
+            "sum": 17.079837976460432,
+            "mean": 0.011493834439071622,
+            "positive": 158,
+            "negative": 482,
+            "zero": 846
+          },
+          "total": {
+            "n": 1486,
+            "sum": 22.461876832844677,
+            "mean": 0.015115664086705704,
+            "positive": 163,
+            "negative": 1323,
+            "zero": 0
+          }
+        },
+        "equal": 1094,
+        "different": 392,
+        "VDvsVM": {
+          "higher": 202,
+          "lower": 190,
+          "equal": 1094
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 1486,
+            "sum": 15.572623770915577,
+            "mean": 0.010479558392271587,
+            "positive": 1486,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 1486,
+            "sum": 16.230429649320474,
+            "mean": 0.010922227220269498,
+            "positive": 289,
+            "negative": 0,
+            "zero": 1197
+          },
+          "VE": {
+            "n": 1486,
+            "sum": 19.317903116284057,
+            "mean": 0.012999934802344588,
+            "positive": 234,
+            "negative": 0,
+            "zero": 1252
+          },
+          "VO": {
+            "n": 1486,
+            "sum": 18.686574979816854,
+            "mean": 0.012575084104856563,
+            "positive": 234,
+            "negative": 0,
+            "zero": 1252
+          },
+          "VM": {
+            "n": 1486,
+            "sum": 19.356897520474707,
+            "mean": 0.013026175989552293,
+            "positive": 234,
+            "negative": 0,
+            "zero": 1252
+          },
+          "VD": {
+            "n": 1486,
+            "sum": 17.96025925925925,
+            "mean": 0.01208631174916504,
+            "positive": 197,
+            "negative": 0,
+            "zero": 1289
+          },
+          "M0": {
+            "n": 1486,
+            "sum": 25,
+            "mean": 0.016823687752355317,
+            "positive": 25,
+            "negative": 0,
+            "zero": 1461
+          },
+          "B1": {
+            "n": 1486,
+            "sum": 22.42426575644334,
+            "mean": 0.015090353806489461,
+            "positive": 101,
+            "negative": 0,
+            "zero": 1385
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 1486,
+            "sum": 0.657805878404486,
+            "mean": 0.00044266882799763526,
+            "positive": 288,
+            "negative": 1198,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 1486,
+            "sum": 2.4561453304963865,
+            "mean": 0.0016528568845870703,
+            "positive": 128,
+            "negative": 161,
+            "zero": 1197
+          },
+          "multiplicity": {
+            "n": 1486,
+            "sum": 0.6703225406578471,
+            "mean": 0.00045109188469572486,
+            "positive": 61,
+            "negative": 71,
+            "zero": 1354
+          },
+          "equalRestriction": {
+            "n": 1486,
+            "sum": 3.0874734669635866,
+            "mean": 0.002077707582075092,
+            "positive": 125,
+            "negative": 164,
+            "zero": 1197
+          },
+          "multiplicityEqual": {
+            "n": 1486,
+            "sum": 0.03899440419064707,
+            "mean": 0.000026241187207703276,
+            "positive": 69,
+            "negative": 63,
+            "zero": 1354
+          },
+          "equalOrbit": {
+            "n": 1486,
+            "sum": 0.6313281364671999,
+            "mean": 0.00042485069748802144,
+            "positive": 62,
+            "negative": 64,
+            "zero": 1360
+          },
+          "decision": {
+            "n": 1486,
+            "sum": -1.396638261215457,
+            "mean": -0.0009398642403872524,
+            "positive": 54,
+            "negative": 78,
+            "zero": 1354
+          },
+          "retained": {
+            "n": 1486,
+            "sum": 3.7842737495587584,
+            "mean": 0.0025466175972804566,
+            "positive": 211,
+            "negative": 1275,
+            "zero": 0
+          },
+          "identity": {
+            "n": 1486,
+            "sum": 7.039740740740756,
+            "mean": 0.00473737600319028,
+            "positive": 25,
+            "negative": 172,
+            "zero": 1289
+          },
+          "total": {
+            "n": 1486,
+            "sum": 9.42737622908394,
+            "mean": 0.006344129360083405,
+            "positive": 25,
+            "negative": 1461,
+            "zero": 0
+          }
+        },
+        "equal": 1353,
+        "different": 133,
+        "VDvsVM": {
+          "higher": 54,
+          "lower": 78,
+          "equal": 1354
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 1486,
+            "sum": 0.5767638433672438,
+            "mean": 0.00038813179230635524,
+            "positive": 1486,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 1486,
+            "sum": 0.6693859837385213,
+            "mean": 0.00045046163104880304,
+            "positive": 54,
+            "negative": 0,
+            "zero": 1432
+          },
+          "VE": {
+            "n": 1486,
+            "sum": 0.9772916182142372,
+            "mean": 0.0006576659611132148,
+            "positive": 34,
+            "negative": 0,
+            "zero": 1452
+          },
+          "VO": {
+            "n": 1486,
+            "sum": 0.9245320760694598,
+            "mean": 0.0006221615585931761,
+            "positive": 34,
+            "negative": 0,
+            "zero": 1452
+          },
+          "VM": {
+            "n": 1486,
+            "sum": 0.9553594898146984,
+            "mean": 0.0006429067899156786,
+            "positive": 34,
+            "negative": 0,
+            "zero": 1452
+          },
+          "VD": {
+            "n": 1486,
+            "sum": 0.8989803476946334,
+            "mean": 0.0006049665866047331,
+            "positive": 24,
+            "negative": 0,
+            "zero": 1462
+          },
+          "M0": {
+            "n": 1486,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 1486
+          },
+          "B1": {
+            "n": 1486,
+            "sum": 0.42726198666601145,
+            "mean": 0.0002875248900847991,
+            "positive": 7,
+            "negative": 0,
+            "zero": 1479
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 1486,
+            "sum": 0.09262214037126133,
+            "mean": 0.00006232983874243697,
+            "positive": 54,
+            "negative": 1432,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 1486,
+            "sum": 0.2551460923309388,
+            "mean": 0.00017169992754437338,
+            "positive": 25,
+            "negative": 29,
+            "zero": 1432
+          },
+          "multiplicity": {
+            "n": 1486,
+            "sum": 0.030827413745238633,
+            "mean": 0.000020745231322502445,
+            "positive": 7,
+            "negative": 13,
+            "zero": 1466
+          },
+          "equalRestriction": {
+            "n": 1486,
+            "sum": 0.3079056344757162,
+            "mean": 0.00020720433006441195,
+            "positive": 26,
+            "negative": 28,
+            "zero": 1432
+          },
+          "multiplicityEqual": {
+            "n": 1486,
+            "sum": -0.021932128399538724,
+            "mean": -0.000014759171197536154,
+            "positive": 9,
+            "negative": 11,
+            "zero": 1466
+          },
+          "equalOrbit": {
+            "n": 1486,
+            "sum": 0.05275954214477735,
+            "mean": 0.00003550440252003859,
+            "positive": 10,
+            "negative": 10,
+            "zero": 1466
+          },
+          "decision": {
+            "n": 1486,
+            "sum": -0.05637914212006512,
+            "mean": -0.00003794020331094557,
+            "positive": 7,
+            "negative": 13,
+            "zero": 1466
+          },
+          "retained": {
+            "n": 1486,
+            "sum": 0.37859564644744176,
+            "mean": 0.0002547749976093148,
+            "positive": 34,
+            "negative": 1452,
+            "zero": 0
+          },
+          "identity": {
+            "n": 1486,
+            "sum": -0.8989803476946334,
+            "mean": -0.0006049665866047331,
+            "positive": 0,
+            "negative": 24,
+            "zero": 1462
+          },
+          "total": {
+            "n": 1486,
+            "sum": -0.5767638433672438,
+            "mean": -0.00038813179230635524,
+            "positive": 0,
+            "negative": 1486,
+            "zero": 0
+          }
+        },
+        "equal": 1466,
+        "different": 20,
+        "VDvsVM": {
+          "higher": 7,
+          "lower": 13,
+          "equal": 1466
+        }
+      }
+    }
+  },
+  "all.single": {
+    "n": 595,
+    "originalN": 1490,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 595,
+            "sum": 765.0000000000074,
+            "mean": 1.2857142857142982,
+            "positive": 595,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 595,
+            "sum": 759.083724708459,
+            "mean": 1.27577096589657,
+            "positive": 584,
+            "negative": 0,
+            "zero": 11
+          },
+          "VE": {
+            "n": 595,
+            "sum": 770.1904761904757,
+            "mean": 1.294437775110043,
+            "positive": 580,
+            "negative": 0,
+            "zero": 15
+          },
+          "VO": {
+            "n": 595,
+            "sum": 770.1904761904757,
+            "mean": 1.294437775110043,
+            "positive": 580,
+            "negative": 0,
+            "zero": 15
+          },
+          "VM": {
+            "n": 595,
+            "sum": 770.1904761904757,
+            "mean": 1.294437775110043,
+            "positive": 580,
+            "negative": 0,
+            "zero": 15
+          },
+          "VD": {
+            "n": 595,
+            "sum": 770.1904761904757,
+            "mean": 1.294437775110043,
+            "positive": 580,
+            "negative": 0,
+            "zero": 15
+          },
+          "M0": {
+            "n": 595,
+            "sum": 792,
+            "mean": 1.3310924369747898,
+            "positive": 476,
+            "negative": 0,
+            "zero": 119
+          },
+          "B1": {
+            "n": 595,
+            "sum": 784.6412953148414,
+            "mean": 1.3187248660753637,
+            "positive": 580,
+            "negative": 0,
+            "zero": 15
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 595,
+            "sum": -5.916275291540949,
+            "mean": -0.009943319817715882,
+            "positive": 284,
+            "negative": 295,
+            "zero": 16
+          },
+          "restriction": {
+            "n": 595,
+            "sum": 11.106751482017334,
+            "mean": 0.018666809213474512,
+            "positive": 274,
+            "negative": 298,
+            "zero": 23
+          },
+          "multiplicity": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalRestriction": {
+            "n": 595,
+            "sum": 11.106751482017334,
+            "mean": 0.018666809213474512,
+            "positive": 274,
+            "negative": 298,
+            "zero": 23
+          },
+          "multiplicityEqual": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalOrbit": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "decision": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "retained": {
+            "n": 595,
+            "sum": 5.190476190476272,
+            "mean": 0.00872348939575844,
+            "positive": 286,
+            "negative": 303,
+            "zero": 6
+          },
+          "identity": {
+            "n": 595,
+            "sum": 21.809523809523842,
+            "mean": 0.036654661864745954,
+            "positive": 282,
+            "negative": 260,
+            "zero": 53
+          },
+          "total": {
+            "n": 595,
+            "sum": 27.00000000000021,
+            "mean": 0.045378151260504554,
+            "positive": 230,
+            "negative": 365,
+            "zero": 0
+          }
+        },
+        "equal": 595,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 595
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 595,
+            "sum": 56.271994134896985,
+            "mean": 0.0945747800586504,
+            "positive": 595,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 595,
+            "sum": 56.90863794974706,
+            "mean": 0.09564476966344043,
+            "positive": 293,
+            "negative": 0,
+            "zero": 302
+          },
+          "VE": {
+            "n": 595,
+            "sum": 59.41664615052369,
+            "mean": 0.09985990949667847,
+            "positive": 269,
+            "negative": 0,
+            "zero": 326
+          },
+          "VO": {
+            "n": 595,
+            "sum": 59.41664615052369,
+            "mean": 0.09985990949667847,
+            "positive": 269,
+            "negative": 0,
+            "zero": 326
+          },
+          "VM": {
+            "n": 595,
+            "sum": 59.41664615052369,
+            "mean": 0.09985990949667847,
+            "positive": 269,
+            "negative": 0,
+            "zero": 326
+          },
+          "VD": {
+            "n": 595,
+            "sum": 59.41664615052369,
+            "mean": 0.09985990949667847,
+            "positive": 269,
+            "negative": 0,
+            "zero": 326
+          },
+          "M0": {
+            "n": 595,
+            "sum": 74,
+            "mean": 0.12436974789915967,
+            "positive": 74,
+            "negative": 0,
+            "zero": 521
+          },
+          "B1": {
+            "n": 595,
+            "sum": 67.9548824192974,
+            "mean": 0.11420988641898723,
+            "positive": 183,
+            "negative": 0,
+            "zero": 412
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 595,
+            "sum": 0.6366438148497646,
+            "mean": 0.0010699896047895205,
+            "positive": 229,
+            "negative": 366,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 595,
+            "sum": 2.5080082007765854,
+            "mean": 0.004215139833237958,
+            "positive": 128,
+            "negative": 165,
+            "zero": 302
+          },
+          "multiplicity": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalRestriction": {
+            "n": 595,
+            "sum": 2.5080082007765854,
+            "mean": 0.004215139833237958,
+            "positive": 128,
+            "negative": 165,
+            "zero": 302
+          },
+          "multiplicityEqual": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalOrbit": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "decision": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "retained": {
+            "n": 595,
+            "sum": 3.1446520156263444,
+            "mean": 0.00528512943802747,
+            "positive": 208,
+            "negative": 387,
+            "zero": 0
+          },
+          "identity": {
+            "n": 595,
+            "sum": 14.583353849476303,
+            "mean": 0.024509838402481183,
+            "positive": 73,
+            "negative": 195,
+            "zero": 327
+          },
+          "total": {
+            "n": 595,
+            "sum": 17.728005865102684,
+            "mean": 0.029794967840508713,
+            "positive": 74,
+            "negative": 521,
+            "zero": 0
+          }
+        },
+        "equal": 595,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 595
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 595,
+            "sum": 6.235337243401774,
+            "mean": 0.010479558392271889,
+            "positive": 595,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 595,
+            "sum": 6.68446882233394,
+            "mean": 0.01123440138207385,
+            "positive": 107,
+            "negative": 0,
+            "zero": 488
+          },
+          "VE": {
+            "n": 595,
+            "sum": 7.819516250944815,
+            "mean": 0.013142044119234983,
+            "positive": 89,
+            "negative": 0,
+            "zero": 506
+          },
+          "VO": {
+            "n": 595,
+            "sum": 7.819516250944815,
+            "mean": 0.013142044119234983,
+            "positive": 89,
+            "negative": 0,
+            "zero": 506
+          },
+          "VM": {
+            "n": 595,
+            "sum": 7.819516250944815,
+            "mean": 0.013142044119234983,
+            "positive": 89,
+            "negative": 0,
+            "zero": 506
+          },
+          "VD": {
+            "n": 595,
+            "sum": 7.819516250944815,
+            "mean": 0.013142044119234983,
+            "positive": 89,
+            "negative": 0,
+            "zero": 506
+          },
+          "M0": {
+            "n": 595,
+            "sum": 12,
+            "mean": 0.020168067226890758,
+            "positive": 12,
+            "negative": 0,
+            "zero": 583
+          },
+          "B1": {
+            "n": 595,
+            "sum": 9.824535216312718,
+            "mean": 0.01651182389296255,
+            "positive": 48,
+            "negative": 0,
+            "zero": 547
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 595,
+            "sum": 0.4491315789321857,
+            "mean": 0.0007548429898019928,
+            "positive": 107,
+            "negative": 488,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 595,
+            "sum": 1.135047428610876,
+            "mean": 0.0019076427371611361,
+            "positive": 52,
+            "negative": 55,
+            "zero": 488
+          },
+          "multiplicity": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalRestriction": {
+            "n": 595,
+            "sum": 1.135047428610876,
+            "mean": 0.0019076427371611361,
+            "positive": 52,
+            "negative": 55,
+            "zero": 488
+          },
+          "multiplicityEqual": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalOrbit": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "decision": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "retained": {
+            "n": 595,
+            "sum": 1.5841790075430588,
+            "mean": 0.0026624857269631243,
+            "positive": 87,
+            "negative": 508,
+            "zero": 0
+          },
+          "identity": {
+            "n": 595,
+            "sum": 4.18048374905518,
+            "mean": 0.0070260231076557655,
+            "positive": 12,
+            "negative": 77,
+            "zero": 506
+          },
+          "total": {
+            "n": 595,
+            "sum": 5.764662756598282,
+            "mean": 0.009688508834618961,
+            "positive": 12,
+            "negative": 583,
+            "zero": 0
+          }
+        },
+        "equal": 595,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 595
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 595,
+            "sum": 0.23093841642228866,
+            "mean": 0.0003881317923063675,
+            "positive": 595,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 595,
+            "sum": 0.2879094589620905,
+            "mean": 0.0004838814436337656,
+            "positive": 18,
+            "negative": 0,
+            "zero": 577
+          },
+          "VE": {
+            "n": 595,
+            "sum": 0.3747845804988662,
+            "mean": 0.0006298900512585986,
+            "positive": 10,
+            "negative": 0,
+            "zero": 585
+          },
+          "VO": {
+            "n": 595,
+            "sum": 0.3747845804988662,
+            "mean": 0.0006298900512585986,
+            "positive": 10,
+            "negative": 0,
+            "zero": 585
+          },
+          "VM": {
+            "n": 595,
+            "sum": 0.3747845804988662,
+            "mean": 0.0006298900512585986,
+            "positive": 10,
+            "negative": 0,
+            "zero": 585
+          },
+          "VD": {
+            "n": 595,
+            "sum": 0.3747845804988662,
+            "mean": 0.0006298900512585986,
+            "positive": 10,
+            "negative": 0,
+            "zero": 585
+          },
+          "M0": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "B1": {
+            "n": 595,
+            "sum": 0.17687908496732024,
+            "mean": 0.0002972757730543197,
+            "positive": 3,
+            "negative": 0,
+            "zero": 592
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 595,
+            "sum": 0.05697104253980272,
+            "mean": 0.00009574965132739953,
+            "positive": 18,
+            "negative": 577,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 595,
+            "sum": 0.08687512153677567,
+            "mean": 0.00014600860762483306,
+            "positive": 8,
+            "negative": 10,
+            "zero": 577
+          },
+          "multiplicity": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalRestriction": {
+            "n": 595,
+            "sum": 0.08687512153677567,
+            "mean": 0.00014600860762483306,
+            "positive": 8,
+            "negative": 10,
+            "zero": 577
+          },
+          "multiplicityEqual": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "equalOrbit": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "decision": {
+            "n": 595,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 595
+          },
+          "retained": {
+            "n": 595,
+            "sum": 0.1438461640765791,
+            "mean": 0.00024175825895223377,
+            "positive": 10,
+            "negative": 585,
+            "zero": 0
+          },
+          "identity": {
+            "n": 595,
+            "sum": -0.3747845804988662,
+            "mean": -0.0006298900512585986,
+            "positive": 0,
+            "negative": 10,
+            "zero": 585
+          },
+          "total": {
+            "n": 595,
+            "sum": -0.23093841642228866,
+            "mean": -0.0003881317923063675,
+            "positive": 0,
+            "negative": 595,
+            "zero": 0
+          }
+        },
+        "equal": 595,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 595
+        }
+      }
+    }
+  },
+  "all.multi": {
+    "n": 891,
+    "originalN": 1490,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 891,
+            "sum": 1145.5714285714396,
+            "mean": 1.285714285714298,
+            "positive": 891,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 891,
+            "sum": 1149.8076909546696,
+            "mean": 1.2904687889502464,
+            "positive": 877,
+            "negative": 0,
+            "zero": 14
+          },
+          "VE": {
+            "n": 891,
+            "sum": 1159.7600747598972,
+            "mean": 1.3016386922108836,
+            "positive": 876,
+            "negative": 0,
+            "zero": 15
+          },
+          "VO": {
+            "n": 891,
+            "sum": 1157.704581043814,
+            "mean": 1.2993317407899148,
+            "positive": 876,
+            "negative": 0,
+            "zero": 15
+          },
+          "VM": {
+            "n": 891,
+            "sum": 1159.5126288521512,
+            "mean": 1.3013609751427062,
+            "positive": 876,
+            "negative": 0,
+            "zero": 15
+          },
+          "VD": {
+            "n": 891,
+            "sum": 1162.2452380952398,
+            "mean": 1.3044278766501007,
+            "positive": 866,
+            "negative": 0,
+            "zero": 25
+          },
+          "M0": {
+            "n": 891,
+            "sum": 1203,
+            "mean": 1.3501683501683501,
+            "positive": 726,
+            "negative": 0,
+            "zero": 165
+          },
+          "B1": {
+            "n": 891,
+            "sum": 1182.626861503194,
+            "mean": 1.327302874863293,
+            "positive": 876,
+            "negative": 0,
+            "zero": 15
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 891,
+            "sum": 4.236262383239888,
+            "mean": 0.00475450323595947,
+            "positive": 448,
+            "negative": 416,
+            "zero": 27
+          },
+          "restriction": {
+            "n": 891,
+            "sum": 7.89689008914469,
+            "mean": 0.008862951839668563,
+            "positive": 437,
+            "negative": 434,
+            "zero": 20
+          },
+          "multiplicity": {
+            "n": 891,
+            "sum": 1.8080478083368645,
+            "mean": 0.0020292343527910936,
+            "positive": 380,
+            "negative": 347,
+            "zero": 164
+          },
+          "equalRestriction": {
+            "n": 891,
+            "sum": 9.952383805227822,
+            "mean": 0.011169903260637286,
+            "positive": 424,
+            "negative": 442,
+            "zero": 25
+          },
+          "multiplicityEqual": {
+            "n": 891,
+            "sum": -0.24744590774628672,
+            "mean": -0.0002777170681776506,
+            "positive": 383,
+            "negative": 343,
+            "zero": 165
+          },
+          "equalOrbit": {
+            "n": 891,
+            "sum": 2.0554937160831503,
+            "mean": 0.002306951420968743,
+            "positive": 356,
+            "negative": 341,
+            "zero": 194
+          },
+          "decision": {
+            "n": 891,
+            "sum": 2.7326092430881994,
+            "mean": 0.003066901507394163,
+            "positive": 400,
+            "negative": 338,
+            "zero": 153
+          },
+          "retained": {
+            "n": 891,
+            "sum": 13.941200280721446,
+            "mean": 0.015646689428419132,
+            "positive": 435,
+            "negative": 456,
+            "zero": 0
+          },
+          "identity": {
+            "n": 891,
+            "sum": 40.754761904761914,
+            "mean": 0.04574047351825131,
+            "positive": 419,
+            "negative": 390,
+            "zero": 82
+          },
+          "total": {
+            "n": 891,
+            "sum": 57.42857142857215,
+            "mean": 0.06445406445406526,
+            "positive": 375,
+            "negative": 516,
+            "zero": 0
+          }
+        },
+        "equal": 151,
+        "different": 740,
+        "VDvsVM": {
+          "higher": 400,
+          "lower": 338,
+          "equal": 153
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 891,
+            "sum": 84.26612903225747,
+            "mean": 0.09457478005865036,
+            "positive": 891,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 891,
+            "sum": 84.71818034659728,
+            "mean": 0.09508213282446384,
+            "positive": 494,
+            "negative": 0,
+            "zero": 397
+          },
+          "VE": {
+            "n": 891,
+            "sum": 88.6648091771545,
+            "mean": 0.09951157034473007,
+            "positive": 442,
+            "negative": 0,
+            "zero": 449
+          },
+          "VO": {
+            "n": 891,
+            "sum": 87.83051750503465,
+            "mean": 0.09857521605503328,
+            "positive": 442,
+            "negative": 0,
+            "zero": 449
+          },
+          "VM": {
+            "n": 891,
+            "sum": 87.65440291707885,
+            "mean": 0.09837755658482475,
+            "positive": 442,
+            "negative": 0,
+            "zero": 449
+          },
+          "VD": {
+            "n": 891,
+            "sum": 86.50351587301594,
+            "mean": 0.09708587640069129,
+            "positive": 376,
+            "negative": 0,
+            "zero": 515
+          },
+          "M0": {
+            "n": 891,
+            "sum": 89,
+            "mean": 0.09988776655443322,
+            "positive": 89,
+            "negative": 0,
+            "zero": 802
+          },
+          "B1": {
+            "n": 891,
+            "sum": 94.69732962726339,
+            "mean": 0.10628207590040784,
+            "positive": 298,
+            "negative": 0,
+            "zero": 593
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 891,
+            "sum": 0.4520513143393151,
+            "mean": 0.0005073527658129238,
+            "positive": 333,
+            "negative": 558,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 891,
+            "sum": 3.1123371584372794,
+            "mean": 0.003493083230569337,
+            "positive": 230,
+            "negative": 264,
+            "zero": 397
+          },
+          "multiplicity": {
+            "n": 891,
+            "sum": -0.17611458795573737,
+            "mean": -0.00019765947020845945,
+            "positive": 198,
+            "negative": 192,
+            "zero": 501
+          },
+          "equalRestriction": {
+            "n": 891,
+            "sum": 3.9466288305570525,
+            "mean": 0.004429437520266052,
+            "positive": 218,
+            "negative": 276,
+            "zero": 397
+          },
+          "multiplicityEqual": {
+            "n": 891,
+            "sum": -1.0104062600755086,
+            "mean": -0.0011340137599051723,
+            "positive": 214,
+            "negative": 175,
+            "zero": 502
+          },
+          "equalOrbit": {
+            "n": 891,
+            "sum": 0.8342916721197722,
+            "mean": 0.000936354289696714,
+            "positive": 180,
+            "negative": 187,
+            "zero": 524
+          },
+          "decision": {
+            "n": 891,
+            "sum": -1.150887044063033,
+            "mean": -0.0012916801841335948,
+            "positive": 202,
+            "negative": 190,
+            "zero": 499
+          },
+          "retained": {
+            "n": 891,
+            "sum": 3.3882738848208387,
+            "mean": 0.0038027765261737807,
+            "positive": 290,
+            "negative": 601,
+            "zero": 0
+          },
+          "identity": {
+            "n": 891,
+            "sum": 2.496484126984129,
+            "mean": 0.002801890153742008,
+            "positive": 85,
+            "negative": 287,
+            "zero": 519
+          },
+          "total": {
+            "n": 891,
+            "sum": 4.733870967741917,
+            "mean": 0.0053129864957821744,
+            "positive": 89,
+            "negative": 802,
+            "zero": 0
+          }
+        },
+        "equal": 499,
+        "different": 392,
+        "VDvsVM": {
+          "higher": 202,
+          "lower": 190,
+          "equal": 499
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 891,
+            "sum": 9.337286527514204,
+            "mean": 0.010479558392271833,
+            "positive": 891,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 891,
+            "sum": 9.54596082698653,
+            "mean": 0.010713760748581965,
+            "positive": 182,
+            "negative": 0,
+            "zero": 709
+          },
+          "VE": {
+            "n": 891,
+            "sum": 11.498386865339244,
+            "mean": 0.012905035763568174,
+            "positive": 145,
+            "negative": 0,
+            "zero": 746
+          },
+          "VO": {
+            "n": 891,
+            "sum": 10.867058728872044,
+            "mean": 0.0121964744431785,
+            "positive": 145,
+            "negative": 0,
+            "zero": 746
+          },
+          "VM": {
+            "n": 891,
+            "sum": 11.53738126952989,
+            "mean": 0.012948800526969574,
+            "positive": 145,
+            "negative": 0,
+            "zero": 746
+          },
+          "VD": {
+            "n": 891,
+            "sum": 10.140743008314436,
+            "mean": 0.01138130528430352,
+            "positive": 108,
+            "negative": 0,
+            "zero": 783
+          },
+          "M0": {
+            "n": 891,
+            "sum": 13,
+            "mean": 0.014590347923681257,
+            "positive": 13,
+            "negative": 0,
+            "zero": 878
+          },
+          "B1": {
+            "n": 891,
+            "sum": 12.599730540130624,
+            "mean": 0.01414111171731832,
+            "positive": 53,
+            "negative": 0,
+            "zero": 838
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 891,
+            "sum": 0.20867429947230506,
+            "mean": 0.0002342023563101067,
+            "positive": 181,
+            "negative": 710,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 891,
+            "sum": 1.3210979018855094,
+            "mean": 0.0014827136945965312,
+            "positive": 76,
+            "negative": 106,
+            "zero": 709
+          },
+          "multiplicity": {
+            "n": 891,
+            "sum": 0.6703225406578471,
+            "mean": 0.0007523260837910742,
+            "positive": 61,
+            "negative": 71,
+            "zero": 759
+          },
+          "equalRestriction": {
+            "n": 891,
+            "sum": 1.9524260383527088,
+            "mean": 0.0021912750149862053,
+            "positive": 73,
+            "negative": 109,
+            "zero": 709
+          },
+          "multiplicityEqual": {
+            "n": 891,
+            "sum": 0.03899440419064707,
+            "mean": 0.000043764763401399634,
+            "positive": 69,
+            "negative": 63,
+            "zero": 759
+          },
+          "equalOrbit": {
+            "n": 891,
+            "sum": 0.6313281364671999,
+            "mean": 0.0007085613203896743,
+            "positive": 62,
+            "negative": 64,
+            "zero": 765
+          },
+          "decision": {
+            "n": 891,
+            "sum": -1.396638261215457,
+            "mean": -0.0015674952426660573,
+            "positive": 54,
+            "negative": 78,
+            "zero": 759
+          },
+          "retained": {
+            "n": 891,
+            "sum": 2.200094742015655,
+            "mean": 0.0024692421346977048,
+            "positive": 124,
+            "negative": 767,
+            "zero": 0
+          },
+          "identity": {
+            "n": 891,
+            "sum": 2.8592569916855624,
+            "mean": 0.0032090426393777357,
+            "positive": 13,
+            "negative": 95,
+            "zero": 783
+          },
+          "total": {
+            "n": 891,
+            "sum": 3.6627134724858115,
+            "mean": 0.004110789531409441,
+            "positive": 13,
+            "negative": 878,
+            "zero": 0
+          }
+        },
+        "equal": 758,
+        "different": 133,
+        "VDvsVM": {
+          "higher": 54,
+          "lower": 78,
+          "equal": 759
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 891,
+            "sum": 0.34582542694496826,
+            "mean": 0.0003881317923063617,
+            "positive": 891,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 891,
+            "sum": 0.3814765247764306,
+            "mean": 0.0004281442477849951,
+            "positive": 36,
+            "negative": 0,
+            "zero": 855
+          },
+          "VE": {
+            "n": 891,
+            "sum": 0.6025070377153711,
+            "mean": 0.000676214408210293,
+            "positive": 24,
+            "negative": 0,
+            "zero": 867
+          },
+          "VO": {
+            "n": 891,
+            "sum": 0.5497474955705937,
+            "mean": 0.0006170005561959525,
+            "positive": 24,
+            "negative": 0,
+            "zero": 867
+          },
+          "VM": {
+            "n": 891,
+            "sum": 0.5805749093158323,
+            "mean": 0.0006515992248213606,
+            "positive": 24,
+            "negative": 0,
+            "zero": 867
+          },
+          "VD": {
+            "n": 891,
+            "sum": 0.5241957671957672,
+            "mean": 0.0005883229710390204,
+            "positive": 14,
+            "negative": 0,
+            "zero": 877
+          },
+          "M0": {
+            "n": 891,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 891
+          },
+          "B1": {
+            "n": 891,
+            "sum": 0.25038290169869115,
+            "mean": 0.00028101335768652204,
+            "positive": 4,
+            "negative": 0,
+            "zero": 887
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 891,
+            "sum": 0.03565109783145856,
+            "mean": 0.00004001245547862914,
+            "positive": 36,
+            "negative": 855,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 891,
+            "sum": 0.16827097079416312,
+            "mean": 0.0001888563084109575,
+            "positive": 17,
+            "negative": 19,
+            "zero": 855
+          },
+          "multiplicity": {
+            "n": 891,
+            "sum": 0.030827413745238633,
+            "mean": 0.000034598668625408115,
+            "positive": 7,
+            "negative": 13,
+            "zero": 871
+          },
+          "equalRestriction": {
+            "n": 891,
+            "sum": 0.22103051293894047,
+            "mean": 0.00024807016042529797,
+            "positive": 18,
+            "negative": 18,
+            "zero": 855
+          },
+          "multiplicityEqual": {
+            "n": 891,
+            "sum": -0.021932128399538724,
+            "mean": -0.00002461518338893235,
+            "positive": 9,
+            "negative": 11,
+            "zero": 871
+          },
+          "equalOrbit": {
+            "n": 891,
+            "sum": 0.05275954214477735,
+            "mean": 0.00005921385201434046,
+            "positive": 10,
+            "negative": 10,
+            "zero": 871
+          },
+          "decision": {
+            "n": 891,
+            "sum": -0.05637914212006512,
+            "mean": -0.0000632762537823402,
+            "positive": 7,
+            "negative": 13,
+            "zero": 871
+          },
+          "retained": {
+            "n": 891,
+            "sum": 0.2347494823708608,
+            "mean": 0.00026346743251499526,
+            "positive": 24,
+            "negative": 867,
+            "zero": 0
+          },
+          "identity": {
+            "n": 891,
+            "sum": -0.5241957671957672,
+            "mean": -0.0005883229710390204,
+            "positive": 0,
+            "negative": 14,
+            "zero": 877
+          },
+          "total": {
+            "n": 891,
+            "sum": -0.34582542694496826,
+            "mean": -0.0003881317923063617,
+            "positive": 0,
+            "negative": 891,
+            "zero": 0
+          }
+        },
+        "equal": 871,
+        "different": 20,
+        "VDvsVM": {
+          "higher": 7,
+          "lower": 13,
+          "equal": 871
+        }
+      }
+    }
+  },
+  "early.all": {
+    "n": 740,
+    "originalN": 741,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 740,
+            "sum": 951.4285714285859,
+            "mean": 1.2857142857143053,
+            "positive": 740,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 740,
+            "sum": 932.6313273292883,
+            "mean": 1.2603126044990383,
+            "positive": 727,
+            "negative": 0,
+            "zero": 13
+          },
+          "VE": {
+            "n": 740,
+            "sum": 934.6693234278944,
+            "mean": 1.2630666532809383,
+            "positive": 725,
+            "negative": 0,
+            "zero": 15
+          },
+          "VO": {
+            "n": 740,
+            "sum": 936.681308232769,
+            "mean": 1.265785551665904,
+            "positive": 725,
+            "negative": 0,
+            "zero": 15
+          },
+          "VM": {
+            "n": 740,
+            "sum": 937.2268732030592,
+            "mean": 1.2665228016257557,
+            "positive": 725,
+            "negative": 0,
+            "zero": 15
+          },
+          "VD": {
+            "n": 740,
+            "sum": 942.3928571428555,
+            "mean": 1.2735038610038587,
+            "positive": 718,
+            "negative": 0,
+            "zero": 22
+          },
+          "M0": {
+            "n": 740,
+            "sum": 970,
+            "mean": 1.3108108108108107,
+            "positive": 587,
+            "negative": 0,
+            "zero": 153
+          },
+          "B1": {
+            "n": 740,
+            "sum": 949.4914569364586,
+            "mean": 1.2830965634276468,
+            "positive": 725,
+            "negative": 0,
+            "zero": 15
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 740,
+            "sum": -18.797244099284615,
+            "mean": -0.02540168121524948,
+            "positive": 351,
+            "negative": 370,
+            "zero": 19
+          },
+          "restriction": {
+            "n": 740,
+            "sum": 4.049980903483326,
+            "mean": 0.005472947166869359,
+            "positive": 337,
+            "negative": 379,
+            "zero": 24
+          },
+          "multiplicity": {
+            "n": 740,
+            "sum": 0.5455649702894818,
+            "mean": 0.000737249959850651,
+            "positive": 190,
+            "negative": 186,
+            "zero": 364
+          },
+          "equalRestriction": {
+            "n": 740,
+            "sum": 2.037996098608175,
+            "mean": 0.0027540487819029394,
+            "positive": 330,
+            "negative": 385,
+            "zero": 25
+          },
+          "multiplicityEqual": {
+            "n": 740,
+            "sum": 2.5575497751646457,
+            "mean": 0.0034561483448170885,
+            "positive": 202,
+            "negative": 173,
+            "zero": 365
+          },
+          "equalOrbit": {
+            "n": 740,
+            "sum": -2.011984804875164,
+            "mean": -0.0027188983849664376,
+            "positive": 167,
+            "negative": 193,
+            "zero": 380
+          },
+          "decision": {
+            "n": 740,
+            "sum": 5.1659839397976395,
+            "mean": 0.006981059378104918,
+            "positive": 215,
+            "negative": 166,
+            "zero": 359
+          },
+          "retained": {
+            "n": 740,
+            "sum": -14.20169822551184,
+            "mean": -0.019191484088529515,
+            "positive": 349,
+            "negative": 390,
+            "zero": 1
+          },
+          "identity": {
+            "n": 740,
+            "sum": 27.607142857142847,
+            "mean": 0.03730694980694979,
+            "positive": 347,
+            "negative": 325,
+            "zero": 68
+          },
+          "total": {
+            "n": 740,
+            "sum": 18.571428571429024,
+            "mean": 0.02509652509652571,
+            "positive": 306,
+            "negative": 434,
+            "zero": 0
+          }
+        },
+        "equal": 357,
+        "different": 383,
+        "VDvsVM": {
+          "higher": 215,
+          "lower": 166,
+          "equal": 359
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 740,
+            "sum": 69.98533724340128,
+            "mean": 0.09457478005865037,
+            "positive": 740,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 740,
+            "sum": 66.33469219567614,
+            "mean": 0.0896414759401029,
+            "positive": 376,
+            "negative": 0,
+            "zero": 364
+          },
+          "VE": {
+            "n": 740,
+            "sum": 66.80243262821844,
+            "mean": 0.09027355760570059,
+            "positive": 343,
+            "negative": 0,
+            "zero": 397
+          },
+          "VO": {
+            "n": 740,
+            "sum": 67.24699319539988,
+            "mean": 0.09087431512891876,
+            "positive": 343,
+            "negative": 0,
+            "zero": 397
+          },
+          "VM": {
+            "n": 740,
+            "sum": 66.83027968815847,
+            "mean": 0.09031118876778171,
+            "positive": 343,
+            "negative": 0,
+            "zero": 397
+          },
+          "VD": {
+            "n": 740,
+            "sum": 66.76089909297055,
+            "mean": 0.09021743120671695,
+            "positive": 308,
+            "negative": 0,
+            "zero": 432
+          },
+          "M0": {
+            "n": 740,
+            "sum": 65,
+            "mean": 0.08783783783783784,
+            "positive": 65,
+            "negative": 0,
+            "zero": 675
+          },
+          "B1": {
+            "n": 740,
+            "sum": 70.8026916919828,
+            "mean": 0.09567931309727405,
+            "positive": 228,
+            "negative": 0,
+            "zero": 512
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 740,
+            "sum": -3.650645047725571,
+            "mean": -0.004933304118548069,
+            "positive": 267,
+            "negative": 473,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 740,
+            "sum": 0.9123009997236551,
+            "mean": 0.00123283918881575,
+            "positive": 165,
+            "negative": 211,
+            "zero": 364
+          },
+          "multiplicity": {
+            "n": 740,
+            "sum": -0.4167135072413945,
+            "mean": -0.0005631263611370195,
+            "positive": 93,
+            "negative": 107,
+            "zero": 540
+          },
+          "equalRestriction": {
+            "n": 740,
+            "sum": 0.46774043254216335,
+            "mean": 0.000632081665597518,
+            "positive": 155,
+            "negative": 221,
+            "zero": 364
+          },
+          "multiplicityEqual": {
+            "n": 740,
+            "sum": 0.027847059940098305,
+            "mean": 0.00003763116208121393,
+            "positive": 110,
+            "negative": 88,
+            "zero": 542
+          },
+          "equalOrbit": {
+            "n": 740,
+            "sum": -0.4445605671814927,
+            "mean": -0.0006007575232182334,
+            "positive": 81,
+            "negative": 107,
+            "zero": 552
+          },
+          "decision": {
+            "n": 740,
+            "sum": -0.06938059518791824,
+            "mean": -0.00009375756106475438,
+            "positive": 106,
+            "negative": 94,
+            "zero": 540
+          },
+          "retained": {
+            "n": 740,
+            "sum": -3.1550575552433284,
+            "mean": -0.004263591290869363,
+            "positive": 231,
+            "negative": 509,
+            "zero": 0
+          },
+          "identity": {
+            "n": 740,
+            "sum": -1.760899092970519,
+            "mean": -0.00237959336887908,
+            "positive": 62,
+            "negative": 243,
+            "zero": 435
+          },
+          "total": {
+            "n": 740,
+            "sum": -4.985337243401788,
+            "mean": -0.006736942220813227,
+            "positive": 65,
+            "negative": 675,
+            "zero": 0
+          }
+        },
+        "equal": 540,
+        "different": 200,
+        "VDvsVM": {
+          "higher": 106,
+          "lower": 94,
+          "equal": 540
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 740,
+            "sum": 7.754873210281229,
+            "mean": 0.01047955839227193,
+            "positive": 740,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 740,
+            "sum": 7.339968371916137,
+            "mean": 0.00991887617826505,
+            "positive": 141,
+            "negative": 0,
+            "zero": 599
+          },
+          "VE": {
+            "n": 740,
+            "sum": 7.355497870515723,
+            "mean": 0.00993986198718341,
+            "positive": 108,
+            "negative": 0,
+            "zero": 632
+          },
+          "VO": {
+            "n": 740,
+            "sum": 7.361434094021837,
+            "mean": 0.00994788391084032,
+            "positive": 108,
+            "negative": 0,
+            "zero": 632
+          },
+          "VM": {
+            "n": 740,
+            "sum": 7.361928504354897,
+            "mean": 0.009948552032912023,
+            "positive": 108,
+            "negative": 0,
+            "zero": 632
+          },
+          "VD": {
+            "n": 740,
+            "sum": 6.9190321239606885,
+            "mean": 0.009350043410757687,
+            "positive": 91,
+            "negative": 0,
+            "zero": 649
+          },
+          "M0": {
+            "n": 740,
+            "sum": 12,
+            "mean": 0.016216216216216217,
+            "positive": 12,
+            "negative": 0,
+            "zero": 728
+          },
+          "B1": {
+            "n": 740,
+            "sum": 7.910160436725556,
+            "mean": 0.010689405995575075,
+            "positive": 36,
+            "negative": 0,
+            "zero": 704
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 740,
+            "sum": -0.41490483836503633,
+            "mean": -0.0005606822140068058,
+            "positive": 140,
+            "negative": 600,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 740,
+            "sum": 0.021465722105695677,
+            "mean": 0.00002900773257526443,
+            "positive": 56,
+            "negative": 85,
+            "zero": 599
+          },
+          "multiplicity": {
+            "n": 740,
+            "sum": 0.0004944103330603161,
+            "mean": 6.681220717031299e-7,
+            "positive": 21,
+            "negative": 40,
+            "zero": 679
+          },
+          "equalRestriction": {
+            "n": 740,
+            "sum": 0.01552949859958359,
+            "mean": 0.000020985808918356205,
+            "positive": 54,
+            "negative": 87,
+            "zero": 599
+          },
+          "multiplicityEqual": {
+            "n": 740,
+            "sum": 0.0064306338391724865,
+            "mean": 0.000008690045728611468,
+            "positive": 29,
+            "negative": 32,
+            "zero": 679
+          },
+          "equalOrbit": {
+            "n": 740,
+            "sum": -0.005936223506112233,
+            "mean": -0.000008021923656908423,
+            "positive": 19,
+            "negative": 38,
+            "zero": 683
+          },
+          "decision": {
+            "n": 740,
+            "sum": -0.44289638039420476,
+            "mean": -0.0005985086221543307,
+            "positive": 28,
+            "negative": 34,
+            "zero": 678
+          },
+          "retained": {
+            "n": 740,
+            "sum": -0.3929447059262839,
+            "mean": -0.0005310063593598431,
+            "positive": 95,
+            "negative": 645,
+            "zero": 0
+          },
+          "identity": {
+            "n": 740,
+            "sum": 5.0809678760393115,
+            "mean": 0.006866172805458529,
+            "positive": 12,
+            "negative": 79,
+            "zero": 649
+          },
+          "total": {
+            "n": 740,
+            "sum": 4.245126789718772,
+            "mean": 0.005736657823944287,
+            "positive": 12,
+            "negative": 728,
+            "zero": 0
+          }
+        },
+        "equal": 678,
+        "different": 62,
+        "VDvsVM": {
+          "higher": 28,
+          "lower": 34,
+          "equal": 678
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 740,
+            "sum": 0.2872175263067101,
+            "mean": 0.000388131792306365,
+            "positive": 740,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 740,
+            "sum": 0.2623345997117702,
+            "mean": 0.0003545062158267165,
+            "positive": 22,
+            "negative": 0,
+            "zero": 718
+          },
+          "VE": {
+            "n": 740,
+            "sum": 0.21508240304668877,
+            "mean": 0.0002906518960090389,
+            "positive": 13,
+            "negative": 0,
+            "zero": 727
+          },
+          "VO": {
+            "n": 740,
+            "sum": 0.23136660459571168,
+            "mean": 0.00031265757377798876,
+            "positive": 13,
+            "negative": 0,
+            "zero": 727
+          },
+          "VM": {
+            "n": 740,
+            "sum": 0.19554534537298138,
+            "mean": 0.0002642504667202451,
+            "positive": 13,
+            "negative": 0,
+            "zero": 727
+          },
+          "VD": {
+            "n": 740,
+            "sum": 0.1782660619803477,
+            "mean": 0.0002409000837572266,
+            "positive": 9,
+            "negative": 0,
+            "zero": 731
+          },
+          "M0": {
+            "n": 740,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 740
+          },
+          "B1": {
+            "n": 740,
+            "sum": 0.09821428571428571,
+            "mean": 0.0001327220077220077,
+            "positive": 2,
+            "negative": 0,
+            "zero": 738
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 740,
+            "sum": -0.024882926594940548,
+            "mean": -0.00003362557647964939,
+            "positive": 22,
+            "negative": 718,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 740,
+            "sum": -0.030967995116058546,
+            "mean": -0.000041848642048727765,
+            "positive": 9,
+            "negative": 13,
+            "zero": 718
+          },
+          "multiplicity": {
+            "n": 740,
+            "sum": -0.03582125922273034,
+            "mean": -0.000048407107057743705,
+            "positive": 1,
+            "negative": 6,
+            "zero": 733
+          },
+          "equalRestriction": {
+            "n": 740,
+            "sum": -0.047252196665081514,
+            "mean": -0.00006385431981767773,
+            "positive": 9,
+            "negative": 13,
+            "zero": 718
+          },
+          "multiplicityEqual": {
+            "n": 740,
+            "sum": -0.019537057673707368,
+            "mean": -0.00002640142928879374,
+            "positive": 2,
+            "negative": 5,
+            "zero": 733
+          },
+          "equalOrbit": {
+            "n": 740,
+            "sum": -0.01628420154902297,
+            "mean": -0.000022005677768949963,
+            "positive": 1,
+            "negative": 6,
+            "zero": 733
+          },
+          "decision": {
+            "n": 740,
+            "sum": -0.017279283392633696,
+            "mean": -0.000023350382963018507,
+            "positive": 2,
+            "negative": 5,
+            "zero": 733
+          },
+          "retained": {
+            "n": 740,
+            "sum": -0.09167218093372898,
+            "mean": -0.00012388132558612024,
+            "positive": 13,
+            "negative": 727,
+            "zero": 0
+          },
+          "identity": {
+            "n": 740,
+            "sum": -0.1782660619803477,
+            "mean": -0.0002409000837572266,
+            "positive": 0,
+            "negative": 9,
+            "zero": 731
+          },
+          "total": {
+            "n": 740,
+            "sum": -0.2872175263067101,
+            "mean": -0.000388131792306365,
+            "positive": 0,
+            "negative": 740,
+            "zero": 0
+          }
+        },
+        "equal": 733,
+        "different": 7,
+        "VDvsVM": {
+          "higher": 2,
+          "lower": 5,
+          "equal": 733
+        }
+      }
+    }
+  },
+  "early.single": {
+    "n": 284,
+    "originalN": 741,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 284,
+            "sum": 365.1428571428559,
+            "mean": 1.2857142857142814,
+            "positive": 284,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 284,
+            "sum": 349.68666760114303,
+            "mean": 1.2312910831026163,
+            "positive": 278,
+            "negative": 0,
+            "zero": 6
+          },
+          "VE": {
+            "n": 284,
+            "sum": 356.86428571428564,
+            "mean": 1.2565643863179072,
+            "positive": 277,
+            "negative": 0,
+            "zero": 7
+          },
+          "VO": {
+            "n": 284,
+            "sum": 356.86428571428564,
+            "mean": 1.2565643863179072,
+            "positive": 277,
+            "negative": 0,
+            "zero": 7
+          },
+          "VM": {
+            "n": 284,
+            "sum": 356.86428571428564,
+            "mean": 1.2565643863179072,
+            "positive": 277,
+            "negative": 0,
+            "zero": 7
+          },
+          "VD": {
+            "n": 284,
+            "sum": 356.86428571428564,
+            "mean": 1.2565643863179072,
+            "positive": 277,
+            "negative": 0,
+            "zero": 7
+          },
+          "M0": {
+            "n": 284,
+            "sum": 369,
+            "mean": 1.2992957746478873,
+            "positive": 223,
+            "negative": 0,
+            "zero": 61
+          },
+          "B1": {
+            "n": 284,
+            "sum": 359.08479087804085,
+            "mean": 1.2643830664719748,
+            "positive": 277,
+            "negative": 0,
+            "zero": 7
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 284,
+            "sum": -15.456189541714085,
+            "mean": -0.054423202611669316,
+            "positive": 122,
+            "negative": 153,
+            "zero": 9
+          },
+          "restriction": {
+            "n": 284,
+            "sum": 7.17761811314274,
+            "mean": 0.02527330321529134,
+            "positive": 131,
+            "negative": 141,
+            "zero": 12
+          },
+          "multiplicity": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalRestriction": {
+            "n": 284,
+            "sum": 7.17761811314274,
+            "mean": 0.02527330321529134,
+            "positive": 131,
+            "negative": 141,
+            "zero": 12
+          },
+          "multiplicityEqual": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalOrbit": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "decision": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "retained": {
+            "n": 284,
+            "sum": -8.278571428571393,
+            "mean": -0.029149899396378146,
+            "positive": 131,
+            "negative": 152,
+            "zero": 1
+          },
+          "identity": {
+            "n": 284,
+            "sum": 12.135714285714311,
+            "mean": 0.04273138832997997,
+            "positive": 137,
+            "negative": 123,
+            "zero": 24
+          },
+          "total": {
+            "n": 284,
+            "sum": 3.857142857142909,
+            "mean": 0.013581488933601792,
+            "positive": 114,
+            "negative": 170,
+            "zero": 0
+          }
+        },
+        "equal": 284,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 284
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 284,
+            "sum": 26.85923753665675,
+            "mean": 0.09457478005865053,
+            "positive": 284,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 284,
+            "sum": 24.534238718610784,
+            "mean": 0.08638816450215064,
+            "positive": 125,
+            "negative": 0,
+            "zero": 159
+          },
+          "VE": {
+            "n": 284,
+            "sum": 25.74862811791382,
+            "mean": 0.09066418351378105,
+            "positive": 115,
+            "negative": 0,
+            "zero": 169
+          },
+          "VO": {
+            "n": 284,
+            "sum": 25.74862811791382,
+            "mean": 0.09066418351378105,
+            "positive": 115,
+            "negative": 0,
+            "zero": 169
+          },
+          "VM": {
+            "n": 284,
+            "sum": 25.74862811791382,
+            "mean": 0.09066418351378105,
+            "positive": 115,
+            "negative": 0,
+            "zero": 169
+          },
+          "VD": {
+            "n": 284,
+            "sum": 25.74862811791382,
+            "mean": 0.09066418351378105,
+            "positive": 115,
+            "negative": 0,
+            "zero": 169
+          },
+          "M0": {
+            "n": 284,
+            "sum": 26,
+            "mean": 0.09154929577464789,
+            "positive": 26,
+            "negative": 0,
+            "zero": 258
+          },
+          "B1": {
+            "n": 284,
+            "sum": 26.494369076628125,
+            "mean": 0.09329003195995819,
+            "positive": 84,
+            "negative": 0,
+            "zero": 200
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 284,
+            "sum": -2.324998818046115,
+            "mean": -0.008186615556500406,
+            "positive": 101,
+            "negative": 183,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 284,
+            "sum": 1.2143893993030577,
+            "mean": 0.004276019011630485,
+            "positive": 58,
+            "negative": 67,
+            "zero": 159
+          },
+          "multiplicity": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalRestriction": {
+            "n": 284,
+            "sum": 1.2143893993030577,
+            "mean": 0.004276019011630485,
+            "positive": 58,
+            "negative": 67,
+            "zero": 159
+          },
+          "multiplicityEqual": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalOrbit": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "decision": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "retained": {
+            "n": 284,
+            "sum": -1.1106094187430589,
+            "mean": -0.003910596544869926,
+            "positive": 86,
+            "negative": 198,
+            "zero": 0
+          },
+          "identity": {
+            "n": 284,
+            "sum": 0.25137188208616823,
+            "mean": 0.0008851122608667895,
+            "positive": 25,
+            "negative": 89,
+            "zero": 170
+          },
+          "total": {
+            "n": 284,
+            "sum": -0.8592375366568984,
+            "mean": -0.003025484284003163,
+            "positive": 26,
+            "negative": 258,
+            "zero": 0
+          }
+        },
+        "equal": 284,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 284
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 284,
+            "sum": 2.976194583405193,
+            "mean": 0.010479558392271807,
+            "positive": 284,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 284,
+            "sum": 2.916811267881399,
+            "mean": 0.010270462210849996,
+            "positive": 45,
+            "negative": 0,
+            "zero": 239
+          },
+          "VE": {
+            "n": 284,
+            "sum": 3.2949055177626594,
+            "mean": 0.01160177999212204,
+            "positive": 38,
+            "negative": 0,
+            "zero": 246
+          },
+          "VO": {
+            "n": 284,
+            "sum": 3.2949055177626594,
+            "mean": 0.01160177999212204,
+            "positive": 38,
+            "negative": 0,
+            "zero": 246
+          },
+          "VM": {
+            "n": 284,
+            "sum": 3.2949055177626594,
+            "mean": 0.01160177999212204,
+            "positive": 38,
+            "negative": 0,
+            "zero": 246
+          },
+          "VD": {
+            "n": 284,
+            "sum": 3.2949055177626594,
+            "mean": 0.01160177999212204,
+            "positive": 38,
+            "negative": 0,
+            "zero": 246
+          },
+          "M0": {
+            "n": 284,
+            "sum": 6,
+            "mean": 0.02112676056338028,
+            "positive": 6,
+            "negative": 0,
+            "zero": 278
+          },
+          "B1": {
+            "n": 284,
+            "sum": 2.8353521547625733,
+            "mean": 0.00998363434775554,
+            "positive": 16,
+            "negative": 0,
+            "zero": 268
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 284,
+            "sum": -0.0593833155238109,
+            "mean": -0.00020909618142186937,
+            "positive": 45,
+            "negative": 239,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 284,
+            "sum": 0.378094249881262,
+            "mean": 0.0013313177812720493,
+            "positive": 24,
+            "negative": 21,
+            "zero": 239
+          },
+          "multiplicity": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalRestriction": {
+            "n": 284,
+            "sum": 0.378094249881262,
+            "mean": 0.0013313177812720493,
+            "positive": 24,
+            "negative": 21,
+            "zero": 239
+          },
+          "multiplicityEqual": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalOrbit": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "decision": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "retained": {
+            "n": 284,
+            "sum": 0.3187109343574507,
+            "mean": 0.0011222215998501785,
+            "positive": 36,
+            "negative": 248,
+            "zero": 0
+          },
+          "identity": {
+            "n": 284,
+            "sum": 2.7050944822373406,
+            "mean": 0.009524980571258241,
+            "positive": 6,
+            "negative": 32,
+            "zero": 246
+          },
+          "total": {
+            "n": 284,
+            "sum": 3.0238054165948136,
+            "mean": 0.010647202171108499,
+            "positive": 6,
+            "negative": 278,
+            "zero": 0
+          }
+        },
+        "equal": 284,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 284
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 284,
+            "sum": 0.11022942901500714,
+            "mean": 0.00038813179230636315,
+            "positive": 284,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 284,
+            "sum": 0.14379776570179048,
+            "mean": 0.0005063301609217975,
+            "positive": 8,
+            "negative": 0,
+            "zero": 276
+          },
+          "VE": {
+            "n": 284,
+            "sum": 0.12081632653061225,
+            "mean": 0.0004254096004599023,
+            "positive": 4,
+            "negative": 0,
+            "zero": 280
+          },
+          "VO": {
+            "n": 284,
+            "sum": 0.12081632653061225,
+            "mean": 0.0004254096004599023,
+            "positive": 4,
+            "negative": 0,
+            "zero": 280
+          },
+          "VM": {
+            "n": 284,
+            "sum": 0.12081632653061225,
+            "mean": 0.0004254096004599023,
+            "positive": 4,
+            "negative": 0,
+            "zero": 280
+          },
+          "VD": {
+            "n": 284,
+            "sum": 0.12081632653061225,
+            "mean": 0.0004254096004599023,
+            "positive": 4,
+            "negative": 0,
+            "zero": 280
+          },
+          "M0": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "B1": {
+            "n": 284,
+            "sum": 0.0625,
+            "mean": 0.00022007042253521127,
+            "positive": 1,
+            "negative": 0,
+            "zero": 283
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 284,
+            "sum": 0.033568336686782496,
+            "mean": 0.00011819836861543132,
+            "positive": 8,
+            "negative": 276,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 284,
+            "sum": -0.022981439171178234,
+            "mean": -0.00008092056046189519,
+            "positive": 3,
+            "negative": 5,
+            "zero": 276
+          },
+          "multiplicity": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalRestriction": {
+            "n": 284,
+            "sum": -0.022981439171178234,
+            "mean": -0.00008092056046189519,
+            "positive": 3,
+            "negative": 5,
+            "zero": 276
+          },
+          "multiplicityEqual": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "equalOrbit": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "decision": {
+            "n": 284,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 284
+          },
+          "retained": {
+            "n": 284,
+            "sum": 0.010586897515604238,
+            "mean": 0.00003727780815353605,
+            "positive": 4,
+            "negative": 280,
+            "zero": 0
+          },
+          "identity": {
+            "n": 284,
+            "sum": -0.12081632653061225,
+            "mean": -0.0004254096004599023,
+            "positive": 0,
+            "negative": 4,
+            "zero": 280
+          },
+          "total": {
+            "n": 284,
+            "sum": -0.11022942901500714,
+            "mean": -0.00038813179230636315,
+            "positive": 0,
+            "negative": 284,
+            "zero": 0
+          }
+        },
+        "equal": 284,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 284
+        }
+      }
+    }
+  },
+  "early.multi": {
+    "n": 456,
+    "originalN": 741,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 456,
+            "sum": 586.2857142857149,
+            "mean": 1.2857142857142871,
+            "positive": 456,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 456,
+            "sum": 582.9446597281446,
+            "mean": 1.2783874116845277,
+            "positive": 449,
+            "negative": 0,
+            "zero": 7
+          },
+          "VE": {
+            "n": 456,
+            "sum": 577.8050377136088,
+            "mean": 1.267116310775458,
+            "positive": 448,
+            "negative": 0,
+            "zero": 8
+          },
+          "VO": {
+            "n": 456,
+            "sum": 579.8170225184841,
+            "mean": 1.2715285581545706,
+            "positive": 448,
+            "negative": 0,
+            "zero": 8
+          },
+          "VM": {
+            "n": 456,
+            "sum": 580.3625874887737,
+            "mean": 1.2727249725631002,
+            "positive": 448,
+            "negative": 0,
+            "zero": 8
+          },
+          "VD": {
+            "n": 456,
+            "sum": 585.5285714285715,
+            "mean": 1.2840538847117795,
+            "positive": 441,
+            "negative": 0,
+            "zero": 15
+          },
+          "M0": {
+            "n": 456,
+            "sum": 601,
+            "mean": 1.3179824561403508,
+            "positive": 364,
+            "negative": 0,
+            "zero": 92
+          },
+          "B1": {
+            "n": 456,
+            "sum": 590.4066660584166,
+            "mean": 1.2947514606544224,
+            "positive": 448,
+            "negative": 0,
+            "zero": 8
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 456,
+            "sum": -3.3410545575705166,
+            "mean": -0.007326874029759905,
+            "positive": 229,
+            "negative": 217,
+            "zero": 10
+          },
+          "restriction": {
+            "n": 456,
+            "sum": -3.127637209659409,
+            "mean": -0.006858853529954845,
+            "positive": 206,
+            "negative": 238,
+            "zero": 12
+          },
+          "multiplicity": {
+            "n": 456,
+            "sum": 0.5455649702894818,
+            "mean": 0.0011964144085295655,
+            "positive": 190,
+            "negative": 186,
+            "zero": 80
+          },
+          "equalRestriction": {
+            "n": 456,
+            "sum": -5.139622014534578,
+            "mean": -0.011271100909067057,
+            "positive": 199,
+            "negative": 244,
+            "zero": 13
+          },
+          "multiplicityEqual": {
+            "n": 456,
+            "sum": 2.5575497751646457,
+            "mean": 0.005608661787641767,
+            "positive": 202,
+            "negative": 173,
+            "zero": 81
+          },
+          "equalOrbit": {
+            "n": 456,
+            "sum": -2.011984804875164,
+            "mean": -0.004412247379112201,
+            "positive": 167,
+            "negative": 193,
+            "zero": 96
+          },
+          "decision": {
+            "n": 456,
+            "sum": 5.1659839397976395,
+            "mean": 0.011328912148679034,
+            "positive": 215,
+            "negative": 166,
+            "zero": 75
+          },
+          "retained": {
+            "n": 456,
+            "sum": -5.923126796940446,
+            "mean": -0.012989313151185188,
+            "positive": 218,
+            "negative": 238,
+            "zero": 0
+          },
+          "identity": {
+            "n": 456,
+            "sum": 15.471428571428577,
+            "mean": 0.03392857142857144,
+            "positive": 210,
+            "negative": 202,
+            "zero": 44
+          },
+          "total": {
+            "n": 456,
+            "sum": 14.714285714285992,
+            "mean": 0.03226817042606577,
+            "positive": 192,
+            "negative": 264,
+            "zero": 0
+          }
+        },
+        "equal": 73,
+        "different": 383,
+        "VDvsVM": {
+          "higher": 215,
+          "lower": 166,
+          "equal": 75
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 456,
+            "sum": 43.1260997067446,
+            "mean": 0.09457478005865043,
+            "positive": 456,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 456,
+            "sum": 41.80045347706539,
+            "mean": 0.09166766113391532,
+            "positive": 251,
+            "negative": 0,
+            "zero": 205
+          },
+          "VE": {
+            "n": 456,
+            "sum": 41.053804510304545,
+            "mean": 0.09003027304891348,
+            "positive": 228,
+            "negative": 0,
+            "zero": 228
+          },
+          "VO": {
+            "n": 456,
+            "sum": 41.49836507748601,
+            "mean": 0.09100518657343422,
+            "positive": 228,
+            "negative": 0,
+            "zero": 228
+          },
+          "VM": {
+            "n": 456,
+            "sum": 41.0816515702446,
+            "mean": 0.09009134116281711,
+            "positive": 228,
+            "negative": 0,
+            "zero": 228
+          },
+          "VD": {
+            "n": 456,
+            "sum": 41.01227097505668,
+            "mean": 0.08993919073477342,
+            "positive": 193,
+            "negative": 0,
+            "zero": 263
+          },
+          "M0": {
+            "n": 456,
+            "sum": 39,
+            "mean": 0.08552631578947369,
+            "positive": 39,
+            "negative": 0,
+            "zero": 417
+          },
+          "B1": {
+            "n": 456,
+            "sum": 44.30832261535459,
+            "mean": 0.09716737415647937,
+            "positive": 144,
+            "negative": 0,
+            "zero": 312
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 456,
+            "sum": -1.325646229679454,
+            "mean": -0.0029071189247356446,
+            "positive": 166,
+            "negative": 290,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 456,
+            "sum": -0.3020883995794015,
+            "mean": -0.0006624745604811436,
+            "positive": 107,
+            "negative": 144,
+            "zero": 205
+          },
+          "multiplicity": {
+            "n": 456,
+            "sum": -0.4167135072413945,
+            "mean": -0.0009138454106170932,
+            "positive": 93,
+            "negative": 107,
+            "zero": 256
+          },
+          "equalRestriction": {
+            "n": 456,
+            "sum": -0.7466489667608942,
+            "mean": -0.001637388085001961,
+            "positive": 97,
+            "negative": 154,
+            "zero": 205
+          },
+          "multiplicityEqual": {
+            "n": 456,
+            "sum": 0.027847059940098305,
+            "mean": 0.00006106811390372435,
+            "positive": 110,
+            "negative": 88,
+            "zero": 258
+          },
+          "equalOrbit": {
+            "n": 456,
+            "sum": -0.4445605671814927,
+            "mean": -0.0009749135245208174,
+            "positive": 81,
+            "negative": 107,
+            "zero": 268
+          },
+          "decision": {
+            "n": 456,
+            "sum": -0.06938059518791824,
+            "mean": -0.00015215042804368035,
+            "positive": 106,
+            "negative": 94,
+            "zero": 256
+          },
+          "retained": {
+            "n": 456,
+            "sum": -2.044448136500251,
+            "mean": -0.004483438895833884,
+            "positive": 145,
+            "negative": 311,
+            "zero": 0
+          },
+          "identity": {
+            "n": 456,
+            "sum": -2.0122709750566887,
+            "mean": -0.004412874945299756,
+            "positive": 37,
+            "negative": 154,
+            "zero": 265
+          },
+          "total": {
+            "n": 456,
+            "sum": -4.126099706744869,
+            "mean": -0.009048464269177344,
+            "positive": 39,
+            "negative": 417,
+            "zero": 0
+          }
+        },
+        "equal": 256,
+        "different": 200,
+        "VDvsVM": {
+          "higher": 106,
+          "lower": 94,
+          "equal": 256
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 456,
+            "sum": 4.778678626875951,
+            "mean": 0.010479558392271823,
+            "positive": 456,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 456,
+            "sum": 4.423157104034744,
+            "mean": 0.009699905929900755,
+            "positive": 96,
+            "negative": 0,
+            "zero": 360
+          },
+          "VE": {
+            "n": 456,
+            "sum": 4.060592352753066,
+            "mean": 0.008904807791125144,
+            "positive": 70,
+            "negative": 0,
+            "zero": 386
+          },
+          "VO": {
+            "n": 456,
+            "sum": 4.066528576259178,
+            "mean": 0.008917825825129776,
+            "positive": 70,
+            "negative": 0,
+            "zero": 386
+          },
+          "VM": {
+            "n": 456,
+            "sum": 4.067022986592239,
+            "mean": 0.008918910058316312,
+            "positive": 70,
+            "negative": 0,
+            "zero": 386
+          },
+          "VD": {
+            "n": 456,
+            "sum": 3.6241266061980357,
+            "mean": 0.007947646066223762,
+            "positive": 53,
+            "negative": 0,
+            "zero": 403
+          },
+          "M0": {
+            "n": 456,
+            "sum": 6,
+            "mean": 0.013157894736842105,
+            "positive": 6,
+            "negative": 0,
+            "zero": 450
+          },
+          "B1": {
+            "n": 456,
+            "sum": 5.074808281962985,
+            "mean": 0.011128965530620582,
+            "positive": 20,
+            "negative": 0,
+            "zero": 436
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 456,
+            "sum": -0.3555215228412255,
+            "mean": -0.0007796524623711086,
+            "positive": 95,
+            "negative": 361,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 456,
+            "sum": -0.35662852777556653,
+            "mean": -0.0007820801047709792,
+            "positive": 32,
+            "negative": 64,
+            "zero": 360
+          },
+          "multiplicity": {
+            "n": 456,
+            "sum": 0.0004944103330603161,
+            "mean": 0.000001084233186535781,
+            "positive": 21,
+            "negative": 40,
+            "zero": 395
+          },
+          "equalRestriction": {
+            "n": 456,
+            "sum": -0.36256475128167853,
+            "mean": -0.0007950981387756108,
+            "positive": 30,
+            "negative": 66,
+            "zero": 360
+          },
+          "multiplicityEqual": {
+            "n": 456,
+            "sum": 0.0064306338391724865,
+            "mean": 0.000014102267191167733,
+            "positive": 29,
+            "negative": 32,
+            "zero": 395
+          },
+          "equalOrbit": {
+            "n": 456,
+            "sum": -0.005936223506112233,
+            "mean": -0.000013018034004632089,
+            "positive": 19,
+            "negative": 38,
+            "zero": 399
+          },
+          "decision": {
+            "n": 456,
+            "sum": -0.44289638039420476,
+            "mean": -0.0009712639920925543,
+            "positive": 28,
+            "negative": 34,
+            "zero": 394
+          },
+          "retained": {
+            "n": 456,
+            "sum": -0.7116556402837353,
+            "mean": -0.0015606483339555598,
+            "positive": 59,
+            "negative": 397,
+            "zero": 0
+          },
+          "identity": {
+            "n": 456,
+            "sum": 2.3758733938019647,
+            "mean": 0.005210248670618344,
+            "positive": 6,
+            "negative": 47,
+            "zero": 403
+          },
+          "total": {
+            "n": 456,
+            "sum": 1.2213213731240284,
+            "mean": 0.0026783363445702377,
+            "positive": 6,
+            "negative": 450,
+            "zero": 0
+          }
+        },
+        "equal": 394,
+        "different": 62,
+        "VDvsVM": {
+          "higher": 28,
+          "lower": 34,
+          "equal": 394
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 456,
+            "sum": 0.17698809729170278,
+            "mean": 0.00038813179230636575,
+            "positive": 456,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 456,
+            "sum": 0.11853683400997979,
+            "mean": 0.00025994919739030656,
+            "positive": 14,
+            "negative": 0,
+            "zero": 442
+          },
+          "VE": {
+            "n": 456,
+            "sum": 0.0942660765160765,
+            "mean": 0.0002067238520089397,
+            "positive": 9,
+            "negative": 0,
+            "zero": 447
+          },
+          "VO": {
+            "n": 456,
+            "sum": 0.11055027806509948,
+            "mean": 0.00024243482031820063,
+            "positive": 9,
+            "negative": 0,
+            "zero": 447
+          },
+          "VM": {
+            "n": 456,
+            "sum": 0.07472901884236914,
+            "mean": 0.00016387942728589725,
+            "positive": 9,
+            "negative": 0,
+            "zero": 447
+          },
+          "VD": {
+            "n": 456,
+            "sum": 0.05744973544973545,
+            "mean": 0.00012598626195117424,
+            "positive": 5,
+            "negative": 0,
+            "zero": 451
+          },
+          "M0": {
+            "n": 456,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 456
+          },
+          "B1": {
+            "n": 456,
+            "sum": 0.03571428571428571,
+            "mean": 0.00007832080200501253,
+            "positive": 1,
+            "negative": 0,
+            "zero": 455
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 456,
+            "sum": -0.058451263281722975,
+            "mean": -0.00012818259491605916,
+            "positive": 14,
+            "negative": 442,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 456,
+            "sum": -0.007986555944880305,
+            "mean": -0.000017514377072105933,
+            "positive": 6,
+            "negative": 8,
+            "zero": 442
+          },
+          "multiplicity": {
+            "n": 456,
+            "sum": -0.03582125922273034,
+            "mean": -0.00007855539303230338,
+            "positive": 1,
+            "negative": 6,
+            "zero": 449
+          },
+          "equalRestriction": {
+            "n": 456,
+            "sum": -0.024270757493903273,
+            "mean": -0.00005322534538136682,
+            "positive": 6,
+            "negative": 8,
+            "zero": 442
+          },
+          "multiplicityEqual": {
+            "n": 456,
+            "sum": -0.019537057673707368,
+            "mean": -0.000042844424723042474,
+            "positive": 2,
+            "negative": 5,
+            "zero": 449
+          },
+          "equalOrbit": {
+            "n": 456,
+            "sum": -0.01628420154902297,
+            "mean": -0.0000357109683092609,
+            "positive": 1,
+            "negative": 6,
+            "zero": 449
+          },
+          "decision": {
+            "n": 456,
+            "sum": -0.017279283392633696,
+            "mean": -0.000037893165334723015,
+            "positive": 2,
+            "negative": 5,
+            "zero": 449
+          },
+          "retained": {
+            "n": 456,
+            "sum": -0.10225907844933303,
+            "mean": -0.00022425236502046717,
+            "positive": 9,
+            "negative": 447,
+            "zero": 0
+          },
+          "identity": {
+            "n": 456,
+            "sum": -0.05744973544973545,
+            "mean": -0.00012598626195117424,
+            "positive": 0,
+            "negative": 5,
+            "zero": 451
+          },
+          "total": {
+            "n": 456,
+            "sum": -0.17698809729170278,
+            "mean": -0.00038813179230636575,
+            "positive": 0,
+            "negative": 456,
+            "zero": 0
+          }
+        },
+        "equal": 449,
+        "different": 7,
+        "VDvsVM": {
+          "higher": 2,
+          "lower": 5,
+          "equal": 449
+        }
+      }
+    }
+  },
+  "late.all": {
+    "n": 746,
+    "originalN": 749,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 746,
+            "sum": 959.1428571428719,
+            "mean": 1.2857142857143056,
+            "positive": 746,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 746,
+            "sum": 976.2600883338414,
+            "mean": 1.3086596358362486,
+            "positive": 734,
+            "negative": 0,
+            "zero": 12
+          },
+          "VE": {
+            "n": 746,
+            "sum": 995.2812275224765,
+            "mean": 1.334157141451041,
+            "positive": 731,
+            "negative": 0,
+            "zero": 15
+          },
+          "VO": {
+            "n": 746,
+            "sum": 991.2137490015186,
+            "mean": 1.32870475737469,
+            "positive": 731,
+            "negative": 0,
+            "zero": 15
+          },
+          "VM": {
+            "n": 746,
+            "sum": 992.4762318395653,
+            "mean": 1.3303970936187204,
+            "positive": 731,
+            "negative": 0,
+            "zero": 15
+          },
+          "VD": {
+            "n": 746,
+            "sum": 990.0428571428558,
+            "mean": 1.3271351972424341,
+            "positive": 728,
+            "negative": 0,
+            "zero": 18
+          },
+          "M0": {
+            "n": 746,
+            "sum": 1025,
+            "mean": 1.373994638069705,
+            "positive": 615,
+            "negative": 0,
+            "zero": 131
+          },
+          "B1": {
+            "n": 746,
+            "sum": 1017.776699881578,
+            "mean": 1.3643119301361635,
+            "positive": 731,
+            "negative": 0,
+            "zero": 15
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 746,
+            "sum": 17.117231190983535,
+            "mean": 0.022945350121961843,
+            "positive": 381,
+            "negative": 341,
+            "zero": 24
+          },
+          "restriction": {
+            "n": 746,
+            "sum": 14.953660667678676,
+            "mean": 0.020045121538443265,
+            "positive": 374,
+            "negative": 353,
+            "zero": 19
+          },
+          "multiplicity": {
+            "n": 746,
+            "sum": 1.2624828380473812,
+            "mean": 0.001692336244031342,
+            "positive": 190,
+            "negative": 161,
+            "zero": 395
+          },
+          "equalRestriction": {
+            "n": 746,
+            "sum": 19.021139188636983,
+            "mean": 0.025497505614794885,
+            "positive": 368,
+            "negative": 355,
+            "zero": 23
+          },
+          "multiplicityEqual": {
+            "n": 746,
+            "sum": -2.8049956829109313,
+            "mean": -0.0037600478323202833,
+            "positive": 181,
+            "negative": 170,
+            "zero": 395
+          },
+          "equalOrbit": {
+            "n": 746,
+            "sum": 4.067478520958314,
+            "mean": 0.0054523840763516275,
+            "positive": 189,
+            "negative": 148,
+            "zero": 409
+          },
+          "decision": {
+            "n": 746,
+            "sum": -2.433374696709441,
+            "mean": -0.003261896376286114,
+            "positive": 185,
+            "negative": 172,
+            "zero": 389
+          },
+          "retained": {
+            "n": 746,
+            "sum": 33.33337469670955,
+            "mean": 0.04468280790443639,
+            "positive": 372,
+            "negative": 369,
+            "zero": 5
+          },
+          "identity": {
+            "n": 746,
+            "sum": 34.957142857142856,
+            "mean": 0.04685944082726924,
+            "positive": 354,
+            "negative": 325,
+            "zero": 67
+          },
+          "total": {
+            "n": 746,
+            "sum": 65.85714285714342,
+            "mean": 0.08828035235542013,
+            "positive": 299,
+            "negative": 447,
+            "zero": 0
+          }
+        },
+        "equal": 389,
+        "different": 357,
+        "VDvsVM": {
+          "higher": 185,
+          "lower": 172,
+          "equal": 389
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 746,
+            "sum": 70.55278592375318,
+            "mean": 0.09457478005865037,
+            "positive": 746,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 746,
+            "sum": 75.2921261006682,
+            "mean": 0.10092778297676702,
+            "positive": 411,
+            "negative": 0,
+            "zero": 335
+          },
+          "VE": {
+            "n": 746,
+            "sum": 81.27902269945983,
+            "mean": 0.1089531135381499,
+            "positive": 368,
+            "negative": 0,
+            "zero": 378
+          },
+          "VO": {
+            "n": 746,
+            "sum": 80.00017046015854,
+            "mean": 0.10723883439699537,
+            "positive": 368,
+            "negative": 0,
+            "zero": 378
+          },
+          "VM": {
+            "n": 746,
+            "sum": 80.24076937944417,
+            "mean": 0.1075613530555552,
+            "positive": 368,
+            "negative": 0,
+            "zero": 378
+          },
+          "VD": {
+            "n": 746,
+            "sum": 79.15926293056907,
+            "mean": 0.10611161250746524,
+            "positive": 337,
+            "negative": 0,
+            "zero": 409
+          },
+          "M0": {
+            "n": 746,
+            "sum": 98,
+            "mean": 0.13136729222520108,
+            "positive": 98,
+            "negative": 0,
+            "zero": 648
+          },
+          "B1": {
+            "n": 746,
+            "sum": 91.84952035457808,
+            "mean": 0.12312268144045319,
+            "positive": 253,
+            "negative": 0,
+            "zero": 493
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 746,
+            "sum": 4.739340176914622,
+            "mean": 0.006353002918116115,
+            "positive": 295,
+            "negative": 451,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 746,
+            "sum": 4.708044359490209,
+            "mean": 0.006311051420228163,
+            "positive": 193,
+            "negative": 218,
+            "zero": 335
+          },
+          "multiplicity": {
+            "n": 746,
+            "sum": 0.24059891928565746,
+            "mean": 0.00032251865855986256,
+            "positive": 105,
+            "negative": 85,
+            "zero": 556
+          },
+          "equalRestriction": {
+            "n": 746,
+            "sum": 5.986896598791466,
+            "mean": 0.008025330561382662,
+            "positive": 191,
+            "negative": 220,
+            "zero": 335
+          },
+          "multiplicityEqual": {
+            "n": 746,
+            "sum": -1.0382533200156068,
+            "mean": -0.001391760482594647,
+            "positive": 104,
+            "negative": 87,
+            "zero": 555
+          },
+          "equalOrbit": {
+            "n": 746,
+            "sum": 1.2788522393012633,
+            "mean": 0.0017142791411545084,
+            "positive": 99,
+            "negative": 80,
+            "zero": 567
+          },
+          "decision": {
+            "n": 746,
+            "sum": -1.0815064488751147,
+            "mean": -0.0014497405480899661,
+            "positive": 96,
+            "negative": 96,
+            "zero": 554
+          },
+          "retained": {
+            "n": 746,
+            "sum": 9.687983455690482,
+            "mean": 0.01298657299690413,
+            "positive": 267,
+            "negative": 479,
+            "zero": 0
+          },
+          "identity": {
+            "n": 746,
+            "sum": 18.840737069430958,
+            "mean": 0.025255679717735867,
+            "positive": 96,
+            "negative": 239,
+            "zero": 411
+          },
+          "total": {
+            "n": 746,
+            "sum": 27.447214076246734,
+            "mean": 0.036792512166550585,
+            "positive": 98,
+            "negative": 648,
+            "zero": 0
+          }
+        },
+        "equal": 554,
+        "different": 192,
+        "VDvsVM": {
+          "higher": 96,
+          "lower": 96,
+          "equal": 554
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 746,
+            "sum": 7.817750560634861,
+            "mean": 0.010479558392271932,
+            "positive": 746,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 746,
+            "sum": 8.890461277404329,
+            "mean": 0.01191750841475111,
+            "positive": 148,
+            "negative": 0,
+            "zero": 598
+          },
+          "VE": {
+            "n": 746,
+            "sum": 11.962405245768338,
+            "mean": 0.016035395771807424,
+            "positive": 126,
+            "negative": 0,
+            "zero": 620
+          },
+          "VO": {
+            "n": 746,
+            "sum": 11.325140885795024,
+            "mean": 0.015181154002406199,
+            "positive": 126,
+            "negative": 0,
+            "zero": 620
+          },
+          "VM": {
+            "n": 746,
+            "sum": 11.994969016119812,
+            "mean": 0.016079046938498407,
+            "positive": 126,
+            "negative": 0,
+            "zero": 620
+          },
+          "VD": {
+            "n": 746,
+            "sum": 11.041227135298557,
+            "mean": 0.01480057256742434,
+            "positive": 106,
+            "negative": 0,
+            "zero": 640
+          },
+          "M0": {
+            "n": 746,
+            "sum": 13,
+            "mean": 0.01742627345844504,
+            "positive": 13,
+            "negative": 0,
+            "zero": 733
+          },
+          "B1": {
+            "n": 746,
+            "sum": 14.514105319717787,
+            "mean": 0.01945590525431339,
+            "positive": 65,
+            "negative": 0,
+            "zero": 681
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 746,
+            "sum": 1.0727107167695176,
+            "mean": 0.001437950022479246,
+            "positive": 148,
+            "negative": 598,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 746,
+            "sum": 2.4346796083906903,
+            "mean": 0.0032636455876550808,
+            "positive": 72,
+            "negative": 76,
+            "zero": 598
+          },
+          "multiplicity": {
+            "n": 746,
+            "sum": 0.6698281303247869,
+            "mean": 0.0008978929360922077,
+            "positive": 40,
+            "negative": 31,
+            "zero": 675
+          },
+          "equalRestriction": {
+            "n": 746,
+            "sum": 3.071943968364003,
+            "mean": 0.004117887357056304,
+            "positive": 71,
+            "negative": 77,
+            "zero": 598
+          },
+          "multiplicityEqual": {
+            "n": 746,
+            "sum": 0.0325637703514746,
+            "mean": 0.00004365116669098472,
+            "positive": 40,
+            "negative": 31,
+            "zero": 675
+          },
+          "equalOrbit": {
+            "n": 746,
+            "sum": 0.6372643599733121,
+            "mean": 0.0008542417694012227,
+            "positive": 43,
+            "negative": 26,
+            "zero": 677
+          },
+          "decision": {
+            "n": 746,
+            "sum": -0.9537418808212516,
+            "mean": -0.0012784743710740638,
+            "positive": 26,
+            "negative": 44,
+            "zero": 676
+          },
+          "retained": {
+            "n": 746,
+            "sum": 4.177218455485081,
+            "mean": 0.0055994885462266495,
+            "positive": 116,
+            "negative": 630,
+            "zero": 0
+          },
+          "identity": {
+            "n": 746,
+            "sum": 1.9587728647014369,
+            "mean": 0.002625700891020693,
+            "positive": 13,
+            "negative": 93,
+            "zero": 640
+          },
+          "total": {
+            "n": 746,
+            "sum": 5.182249439365179,
+            "mean": 0.006946715066173162,
+            "positive": 13,
+            "negative": 733,
+            "zero": 0
+          }
+        },
+        "equal": 675,
+        "different": 71,
+        "VDvsVM": {
+          "higher": 26,
+          "lower": 44,
+          "equal": 676
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 746,
+            "sum": 0.2895463170605482,
+            "mean": 0.00038813179230636483,
+            "positive": 746,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 746,
+            "sum": 0.40705138402675084,
+            "mean": 0.0005456452868991298,
+            "positive": 32,
+            "negative": 0,
+            "zero": 714
+          },
+          "VE": {
+            "n": 746,
+            "sum": 0.7622092151675486,
+            "mean": 0.001021728170465883,
+            "positive": 21,
+            "negative": 0,
+            "zero": 725
+          },
+          "VO": {
+            "n": 746,
+            "sum": 0.6931654714737482,
+            "mean": 0.0009291762352195016,
+            "positive": 21,
+            "negative": 0,
+            "zero": 725
+          },
+          "VM": {
+            "n": 746,
+            "sum": 0.759814144441717,
+            "mean": 0.001018517619895063,
+            "positive": 21,
+            "negative": 0,
+            "zero": 725
+          },
+          "VD": {
+            "n": 746,
+            "sum": 0.7207142857142858,
+            "mean": 0.0009661049406357718,
+            "positive": 15,
+            "negative": 0,
+            "zero": 731
+          },
+          "M0": {
+            "n": 746,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 746
+          },
+          "B1": {
+            "n": 746,
+            "sum": 0.32904770095172575,
+            "mean": 0.00044108270905057073,
+            "positive": 5,
+            "negative": 0,
+            "zero": 741
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 746,
+            "sum": 0.11750506696620375,
+            "mean": 0.00015751349459276642,
+            "positive": 32,
+            "negative": 714,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 746,
+            "sum": 0.2861140874469974,
+            "mean": 0.00038353094832037186,
+            "positive": 16,
+            "negative": 16,
+            "zero": 714
+          },
+          "multiplicity": {
+            "n": 746,
+            "sum": 0.06664867296796897,
+            "mean": 0.00008934138467556162,
+            "positive": 6,
+            "negative": 7,
+            "zero": 733
+          },
+          "equalRestriction": {
+            "n": 746,
+            "sum": 0.3551578311407977,
+            "mean": 0.0004760828835667529,
+            "positive": 17,
+            "negative": 15,
+            "zero": 714
+          },
+          "multiplicityEqual": {
+            "n": 746,
+            "sum": -0.0023950707258313508,
+            "mean": -0.000003210550570819505,
+            "positive": 7,
+            "negative": 6,
+            "zero": 733
+          },
+          "equalOrbit": {
+            "n": 746,
+            "sum": 0.06904374369380031,
+            "mean": 0.00009255193524638111,
+            "positive": 9,
+            "negative": 4,
+            "zero": 733
+          },
+          "decision": {
+            "n": 746,
+            "sum": -0.03909985872743142,
+            "mean": -0.00005241267925929145,
+            "positive": 5,
+            "negative": 8,
+            "zero": 733
+          },
+          "retained": {
+            "n": 746,
+            "sum": 0.47026782738116846,
+            "mean": 0.0006303858275886977,
+            "positive": 21,
+            "negative": 725,
+            "zero": 0
+          },
+          "identity": {
+            "n": 746,
+            "sum": -0.7207142857142858,
+            "mean": -0.0009661049406357718,
+            "positive": 0,
+            "negative": 15,
+            "zero": 731
+          },
+          "total": {
+            "n": 746,
+            "sum": -0.2895463170605482,
+            "mean": -0.00038813179230636483,
+            "positive": 0,
+            "negative": 746,
+            "zero": 0
+          }
+        },
+        "equal": 733,
+        "different": 13,
+        "VDvsVM": {
+          "higher": 5,
+          "lower": 8,
+          "equal": 733
+        }
+      }
+    }
+  },
+  "late.single": {
+    "n": 311,
+    "originalN": 749,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 311,
+            "sum": 399.8571428571414,
+            "mean": 1.2857142857142811,
+            "positive": 311,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 311,
+            "sum": 409.39705710731613,
+            "mean": 1.3163892511489264,
+            "positive": 306,
+            "negative": 0,
+            "zero": 5
+          },
+          "VE": {
+            "n": 311,
+            "sum": 413.32619047619056,
+            "mean": 1.3290231205022205,
+            "positive": 303,
+            "negative": 0,
+            "zero": 8
+          },
+          "VO": {
+            "n": 311,
+            "sum": 413.32619047619056,
+            "mean": 1.3290231205022205,
+            "positive": 303,
+            "negative": 0,
+            "zero": 8
+          },
+          "VM": {
+            "n": 311,
+            "sum": 413.32619047619056,
+            "mean": 1.3290231205022205,
+            "positive": 303,
+            "negative": 0,
+            "zero": 8
+          },
+          "VD": {
+            "n": 311,
+            "sum": 413.32619047619056,
+            "mean": 1.3290231205022205,
+            "positive": 303,
+            "negative": 0,
+            "zero": 8
+          },
+          "M0": {
+            "n": 311,
+            "sum": 423,
+            "mean": 1.360128617363344,
+            "positive": 253,
+            "negative": 0,
+            "zero": 58
+          },
+          "B1": {
+            "n": 311,
+            "sum": 425.5565044368011,
+            "mean": 1.3683488888643123,
+            "positive": 303,
+            "negative": 0,
+            "zero": 8
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 311,
+            "sum": 9.53991425017307,
+            "mean": 0.030674965434640093,
+            "positive": 162,
+            "negative": 142,
+            "zero": 7
+          },
+          "restriction": {
+            "n": 311,
+            "sum": 3.929133368874578,
+            "mean": 0.012633869353294464,
+            "positive": 143,
+            "negative": 157,
+            "zero": 11
+          },
+          "multiplicity": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalRestriction": {
+            "n": 311,
+            "sum": 3.929133368874578,
+            "mean": 0.012633869353294464,
+            "positive": 143,
+            "negative": 157,
+            "zero": 11
+          },
+          "multiplicityEqual": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalOrbit": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "decision": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "retained": {
+            "n": 311,
+            "sum": 13.469047619047652,
+            "mean": 0.04330883478793457,
+            "positive": 155,
+            "negative": 151,
+            "zero": 5
+          },
+          "identity": {
+            "n": 311,
+            "sum": 9.673809523809528,
+            "mean": 0.031105496861123884,
+            "positive": 145,
+            "negative": 137,
+            "zero": 29
+          },
+          "total": {
+            "n": 311,
+            "sum": 23.142857142857235,
+            "mean": 0.07441433164905863,
+            "positive": 116,
+            "negative": 195,
+            "zero": 0
+          }
+        },
+        "equal": 311,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 311
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 311,
+            "sum": 29.412756598240307,
+            "mean": 0.0945747800586505,
+            "positive": 311,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 311,
+            "sum": 32.374399231136344,
+            "mean": 0.10409774672391107,
+            "positive": 168,
+            "negative": 0,
+            "zero": 143
+          },
+          "VE": {
+            "n": 311,
+            "sum": 33.66801803260985,
+            "mean": 0.10825729270935644,
+            "positive": 154,
+            "negative": 0,
+            "zero": 157
+          },
+          "VO": {
+            "n": 311,
+            "sum": 33.66801803260985,
+            "mean": 0.10825729270935644,
+            "positive": 154,
+            "negative": 0,
+            "zero": 157
+          },
+          "VM": {
+            "n": 311,
+            "sum": 33.66801803260985,
+            "mean": 0.10825729270935644,
+            "positive": 154,
+            "negative": 0,
+            "zero": 157
+          },
+          "VD": {
+            "n": 311,
+            "sum": 33.66801803260985,
+            "mean": 0.10825729270935644,
+            "positive": 154,
+            "negative": 0,
+            "zero": 157
+          },
+          "M0": {
+            "n": 311,
+            "sum": 48,
+            "mean": 0.15434083601286175,
+            "positive": 48,
+            "negative": 0,
+            "zero": 263
+          },
+          "B1": {
+            "n": 311,
+            "sum": 41.46051334266928,
+            "mean": 0.1333135477256247,
+            "positive": 99,
+            "negative": 0,
+            "zero": 212
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 311,
+            "sum": 2.9616426328958796,
+            "mean": 0.009522966665260063,
+            "positive": 128,
+            "negative": 183,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 311,
+            "sum": 1.2936188014735261,
+            "mean": 0.004159545985445422,
+            "positive": 70,
+            "negative": 98,
+            "zero": 143
+          },
+          "multiplicity": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalRestriction": {
+            "n": 311,
+            "sum": 1.2936188014735261,
+            "mean": 0.004159545985445422,
+            "positive": 70,
+            "negative": 98,
+            "zero": 143
+          },
+          "multiplicityEqual": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalOrbit": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "decision": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "retained": {
+            "n": 311,
+            "sum": 4.2552614343693955,
+            "mean": 0.013682512650705452,
+            "positive": 122,
+            "negative": 189,
+            "zero": 0
+          },
+          "identity": {
+            "n": 311,
+            "sum": 14.331981967390135,
+            "mean": 0.04608354330350526,
+            "positive": 48,
+            "negative": 106,
+            "zero": 157
+          },
+          "total": {
+            "n": 311,
+            "sum": 18.587243401759597,
+            "mean": 0.059766055954210924,
+            "positive": 48,
+            "negative": 263,
+            "zero": 0
+          }
+        },
+        "equal": 311,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 311
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 311,
+            "sum": 3.259142659996528,
+            "mean": 0.010479558392271793,
+            "positive": 311,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 311,
+            "sum": 3.767657554452547,
+            "mean": 0.012114654515924589,
+            "positive": 62,
+            "negative": 0,
+            "zero": 249
+          },
+          "VE": {
+            "n": 311,
+            "sum": 4.5246107331821594,
+            "mean": 0.014548587566502121,
+            "positive": 51,
+            "negative": 0,
+            "zero": 260
+          },
+          "VO": {
+            "n": 311,
+            "sum": 4.5246107331821594,
+            "mean": 0.014548587566502121,
+            "positive": 51,
+            "negative": 0,
+            "zero": 260
+          },
+          "VM": {
+            "n": 311,
+            "sum": 4.5246107331821594,
+            "mean": 0.014548587566502121,
+            "positive": 51,
+            "negative": 0,
+            "zero": 260
+          },
+          "VD": {
+            "n": 311,
+            "sum": 4.5246107331821594,
+            "mean": 0.014548587566502121,
+            "positive": 51,
+            "negative": 0,
+            "zero": 260
+          },
+          "M0": {
+            "n": 311,
+            "sum": 6,
+            "mean": 0.01929260450160772,
+            "positive": 6,
+            "negative": 0,
+            "zero": 305
+          },
+          "B1": {
+            "n": 311,
+            "sum": 6.989183061550146,
+            "mean": 0.022473257432637124,
+            "positive": 32,
+            "negative": 0,
+            "zero": 279
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 311,
+            "sum": 0.5085148944559968,
+            "mean": 0.001635096123652723,
+            "positive": 62,
+            "negative": 249,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 311,
+            "sum": 0.7569531787296145,
+            "mean": 0.002433933050577539,
+            "positive": 28,
+            "negative": 34,
+            "zero": 249
+          },
+          "multiplicity": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalRestriction": {
+            "n": 311,
+            "sum": 0.7569531787296145,
+            "mean": 0.002433933050577539,
+            "positive": 28,
+            "negative": 34,
+            "zero": 249
+          },
+          "multiplicityEqual": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalOrbit": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "decision": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "retained": {
+            "n": 311,
+            "sum": 1.2654680731856076,
+            "mean": 0.004069029174230249,
+            "positive": 51,
+            "negative": 260,
+            "zero": 0
+          },
+          "identity": {
+            "n": 311,
+            "sum": 1.4753892668178377,
+            "mean": 0.004744016935105587,
+            "positive": 6,
+            "negative": 45,
+            "zero": 260
+          },
+          "total": {
+            "n": 311,
+            "sum": 2.7408573400034566,
+            "mean": 0.008813046109335873,
+            "positive": 6,
+            "negative": 305,
+            "zero": 0
+          }
+        },
+        "equal": 311,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 311
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 311,
+            "sum": 0.12070898740727884,
+            "mean": 0.0003881317923063628,
+            "positive": 311,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 311,
+            "sum": 0.14411169326030007,
+            "mean": 0.0004633816503546626,
+            "positive": 10,
+            "negative": 0,
+            "zero": 301
+          },
+          "VE": {
+            "n": 311,
+            "sum": 0.253968253968254,
+            "mean": 0.0008166181799622315,
+            "positive": 6,
+            "negative": 0,
+            "zero": 305
+          },
+          "VO": {
+            "n": 311,
+            "sum": 0.253968253968254,
+            "mean": 0.0008166181799622315,
+            "positive": 6,
+            "negative": 0,
+            "zero": 305
+          },
+          "VM": {
+            "n": 311,
+            "sum": 0.253968253968254,
+            "mean": 0.0008166181799622315,
+            "positive": 6,
+            "negative": 0,
+            "zero": 305
+          },
+          "VD": {
+            "n": 311,
+            "sum": 0.253968253968254,
+            "mean": 0.0008166181799622315,
+            "positive": 6,
+            "negative": 0,
+            "zero": 305
+          },
+          "M0": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "B1": {
+            "n": 311,
+            "sum": 0.11437908496732026,
+            "mean": 0.00036777840825504904,
+            "positive": 2,
+            "negative": 0,
+            "zero": 309
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 311,
+            "sum": 0.02340270585302028,
+            "mean": 0.00007524985804829672,
+            "positive": 10,
+            "negative": 301,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 311,
+            "sum": 0.1098565607079539,
+            "mean": 0.0003532365296075688,
+            "positive": 5,
+            "negative": 5,
+            "zero": 301
+          },
+          "multiplicity": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalRestriction": {
+            "n": 311,
+            "sum": 0.1098565607079539,
+            "mean": 0.0003532365296075688,
+            "positive": 5,
+            "negative": 5,
+            "zero": 301
+          },
+          "multiplicityEqual": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "equalOrbit": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "decision": {
+            "n": 311,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 311
+          },
+          "retained": {
+            "n": 311,
+            "sum": 0.13325926656097467,
+            "mean": 0.0004284863876558671,
+            "positive": 6,
+            "negative": 305,
+            "zero": 0
+          },
+          "identity": {
+            "n": 311,
+            "sum": -0.253968253968254,
+            "mean": -0.0008166181799622315,
+            "positive": 0,
+            "negative": 6,
+            "zero": 305
+          },
+          "total": {
+            "n": 311,
+            "sum": -0.12070898740727884,
+            "mean": -0.0003881317923063628,
+            "positive": 0,
+            "negative": 311,
+            "zero": 0
+          }
+        },
+        "equal": 311,
+        "different": 0,
+        "VDvsVM": {
+          "higher": 0,
+          "lower": 0,
+          "equal": 311
+        }
+      }
+    }
+  },
+  "late.multi": {
+    "n": 435,
+    "originalN": 749,
+    "metrics": {
+      "mean": {
+        "ref": {
+          "B0": {
+            "n": 435,
+            "sum": 559.2857142857139,
+            "mean": 1.2857142857142847,
+            "positive": 435,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 435,
+            "sum": 566.863031226525,
+            "mean": 1.3031334051184482,
+            "positive": 428,
+            "negative": 0,
+            "zero": 7
+          },
+          "VE": {
+            "n": 435,
+            "sum": 581.9550370462866,
+            "mean": 1.337827671370774,
+            "positive": 428,
+            "negative": 0,
+            "zero": 7
+          },
+          "VO": {
+            "n": 435,
+            "sum": 577.8875585253285,
+            "mean": 1.3284771460352378,
+            "positive": 428,
+            "negative": 0,
+            "zero": 7
+          },
+          "VM": {
+            "n": 435,
+            "sum": 579.150041363376,
+            "mean": 1.3313794054330481,
+            "positive": 428,
+            "negative": 0,
+            "zero": 7
+          },
+          "VD": {
+            "n": 435,
+            "sum": 576.7166666666661,
+            "mean": 1.3257854406130256,
+            "positive": 425,
+            "negative": 0,
+            "zero": 10
+          },
+          "M0": {
+            "n": 435,
+            "sum": 602,
+            "mean": 1.3839080459770114,
+            "positive": 362,
+            "negative": 0,
+            "zero": 73
+          },
+          "B1": {
+            "n": 435,
+            "sum": 592.2201954447772,
+            "mean": 1.3614257366546603,
+            "positive": 428,
+            "negative": 0,
+            "zero": 7
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 435,
+            "sum": 7.5773169408104355,
+            "mean": 0.01741911940416192,
+            "positive": 219,
+            "negative": 199,
+            "zero": 17
+          },
+          "restriction": {
+            "n": 435,
+            "sum": 11.024527298804097,
+            "mean": 0.02534374091679103,
+            "positive": 231,
+            "negative": 196,
+            "zero": 8
+          },
+          "multiplicity": {
+            "n": 435,
+            "sum": 1.2624828380473812,
+            "mean": 0.0029022593978100717,
+            "positive": 190,
+            "negative": 161,
+            "zero": 84
+          },
+          "equalRestriction": {
+            "n": 435,
+            "sum": 15.092005819762402,
+            "mean": 0.03469426625232736,
+            "positive": 225,
+            "negative": 198,
+            "zero": 12
+          },
+          "multiplicityEqual": {
+            "n": 435,
+            "sum": -2.8049956829109313,
+            "mean": -0.0064482659377262785,
+            "positive": 181,
+            "negative": 170,
+            "zero": 84
+          },
+          "equalOrbit": {
+            "n": 435,
+            "sum": 4.067478520958314,
+            "mean": 0.009350525335536354,
+            "positive": 189,
+            "negative": 148,
+            "zero": 98
+          },
+          "decision": {
+            "n": 435,
+            "sum": -2.433374696709441,
+            "mean": -0.005593964820021703,
+            "positive": 185,
+            "negative": 172,
+            "zero": 78
+          },
+          "retained": {
+            "n": 435,
+            "sum": 19.864327077661894,
+            "mean": 0.04566511971876298,
+            "positive": 217,
+            "negative": 218,
+            "zero": 0
+          },
+          "identity": {
+            "n": 435,
+            "sum": 25.283333333333335,
+            "mean": 0.058122605363984677,
+            "positive": 209,
+            "negative": 188,
+            "zero": 38
+          },
+          "total": {
+            "n": 435,
+            "sum": 42.714285714286135,
+            "mean": 0.09819376026272675,
+            "positive": 183,
+            "negative": 252,
+            "zero": 0
+          }
+        },
+        "equal": 78,
+        "different": 357,
+        "VDvsVM": {
+          "higher": 185,
+          "lower": 172,
+          "equal": 78
+        }
+      },
+      "ge3": {
+        "ref": {
+          "B0": {
+            "n": 435,
+            "sum": 41.14002932551294,
+            "mean": 0.09457478005865044,
+            "positive": 435,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 435,
+            "sum": 42.91772686953195,
+            "mean": 0.09866144107938378,
+            "positive": 243,
+            "negative": 0,
+            "zero": 192
+          },
+          "VE": {
+            "n": 435,
+            "sum": 47.6110046668499,
+            "mean": 0.10945058544103425,
+            "positive": 214,
+            "negative": 0,
+            "zero": 221
+          },
+          "VO": {
+            "n": 435,
+            "sum": 46.332152427548635,
+            "mean": 0.106510695235744,
+            "positive": 214,
+            "negative": 0,
+            "zero": 221
+          },
+          "VM": {
+            "n": 435,
+            "sum": 46.572751346834295,
+            "mean": 0.10706379619961907,
+            "positive": 214,
+            "negative": 0,
+            "zero": 221
+          },
+          "VD": {
+            "n": 435,
+            "sum": 45.4912448979592,
+            "mean": 0.10457757447806712,
+            "positive": 183,
+            "negative": 0,
+            "zero": 252
+          },
+          "M0": {
+            "n": 435,
+            "sum": 50,
+            "mean": 0.11494252873563218,
+            "positive": 50,
+            "negative": 0,
+            "zero": 385
+          },
+          "B1": {
+            "n": 435,
+            "sum": 50.389007011908866,
+            "mean": 0.11583679772852613,
+            "positive": 154,
+            "negative": 0,
+            "zero": 281
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 435,
+            "sum": 1.7776975440187643,
+            "mean": 0.0040866610207327915,
+            "positive": 167,
+            "negative": 268,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 435,
+            "sum": 3.4144255580166805,
+            "mean": 0.007849254156360185,
+            "positive": 123,
+            "negative": 120,
+            "zero": 192
+          },
+          "multiplicity": {
+            "n": 435,
+            "sum": 0.24059891928565746,
+            "mean": 0.0005531009638750746,
+            "positive": 105,
+            "negative": 85,
+            "zero": 245
+          },
+          "equalRestriction": {
+            "n": 435,
+            "sum": 4.693277797317943,
+            "mean": 0.010789144361650444,
+            "positive": 121,
+            "negative": 122,
+            "zero": 192
+          },
+          "multiplicityEqual": {
+            "n": 435,
+            "sum": -1.0382533200156068,
+            "mean": -0.002386789241415188,
+            "positive": 104,
+            "negative": 87,
+            "zero": 244
+          },
+          "equalOrbit": {
+            "n": 435,
+            "sum": 1.2788522393012633,
+            "mean": 0.0029398902052902606,
+            "positive": 99,
+            "negative": 80,
+            "zero": 256
+          },
+          "decision": {
+            "n": 435,
+            "sum": -1.0815064488751147,
+            "mean": -0.0024862217215519877,
+            "positive": 96,
+            "negative": 96,
+            "zero": 243
+          },
+          "retained": {
+            "n": 435,
+            "sum": 5.432722021321077,
+            "mean": 0.012489016140967995,
+            "positive": 145,
+            "negative": 290,
+            "zero": 0
+          },
+          "identity": {
+            "n": 435,
+            "sum": 4.508755102040819,
+            "mean": 0.010364954257565102,
+            "positive": 48,
+            "negative": 133,
+            "zero": 254
+          },
+          "total": {
+            "n": 435,
+            "sum": 8.859970674486775,
+            "mean": 0.02036774867698109,
+            "positive": 50,
+            "negative": 385,
+            "zero": 0
+          }
+        },
+        "equal": 243,
+        "different": 192,
+        "VDvsVM": {
+          "higher": 96,
+          "lower": 96,
+          "equal": 243
+        }
+      },
+      "ge4": {
+        "ref": {
+          "B0": {
+            "n": 435,
+            "sum": 4.558607900638237,
+            "mean": 0.01047955839227181,
+            "positive": 435,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 435,
+            "sum": 5.122803722951793,
+            "mean": 0.0117765602826478,
+            "positive": 86,
+            "negative": 0,
+            "zero": 349
+          },
+          "VE": {
+            "n": 435,
+            "sum": 7.437794512586178,
+            "mean": 0.017098378189853283,
+            "positive": 75,
+            "negative": 0,
+            "zero": 360
+          },
+          "VO": {
+            "n": 435,
+            "sum": 6.800530152612866,
+            "mean": 0.015633402649684748,
+            "positive": 75,
+            "negative": 0,
+            "zero": 360
+          },
+          "VM": {
+            "n": 435,
+            "sum": 7.470358282937655,
+            "mean": 0.017173237432040585,
+            "positive": 75,
+            "negative": 0,
+            "zero": 360
+          },
+          "VD": {
+            "n": 435,
+            "sum": 6.516616402116399,
+            "mean": 0.014980727361187123,
+            "positive": 55,
+            "negative": 0,
+            "zero": 380
+          },
+          "M0": {
+            "n": 435,
+            "sum": 7,
+            "mean": 0.016091954022988506,
+            "positive": 7,
+            "negative": 0,
+            "zero": 428
+          },
+          "B1": {
+            "n": 435,
+            "sum": 7.524922258167642,
+            "mean": 0.01729867185785665,
+            "positive": 33,
+            "negative": 0,
+            "zero": 402
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 435,
+            "sum": 0.5641958223135255,
+            "mean": 0.0012970018903759207,
+            "positive": 86,
+            "negative": 349,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 435,
+            "sum": 1.6777264296610754,
+            "mean": 0.003856842367036955,
+            "positive": 44,
+            "negative": 42,
+            "zero": 349
+          },
+          "multiplicity": {
+            "n": 435,
+            "sum": 0.6698281303247869,
+            "mean": 0.0015398347823558322,
+            "positive": 40,
+            "negative": 31,
+            "zero": 364
+          },
+          "equalRestriction": {
+            "n": 435,
+            "sum": 2.3149907896343875,
+            "mean": 0.005321817907205488,
+            "positive": 43,
+            "negative": 43,
+            "zero": 349
+          },
+          "multiplicityEqual": {
+            "n": 435,
+            "sum": 0.0325637703514746,
+            "mean": 0.00007485924218729792,
+            "positive": 40,
+            "negative": 31,
+            "zero": 364
+          },
+          "equalOrbit": {
+            "n": 435,
+            "sum": 0.6372643599733121,
+            "mean": 0.0014649755401685335,
+            "positive": 43,
+            "negative": 26,
+            "zero": 366
+          },
+          "decision": {
+            "n": 435,
+            "sum": -0.9537418808212516,
+            "mean": -0.002192510070853452,
+            "positive": 26,
+            "negative": 44,
+            "zero": 365
+          },
+          "retained": {
+            "n": 435,
+            "sum": 2.9117503822994046,
+            "mean": 0.006693679039768747,
+            "positive": 65,
+            "negative": 370,
+            "zero": 0
+          },
+          "identity": {
+            "n": 435,
+            "sum": 0.48338359788359797,
+            "mean": 0.0011112266618013746,
+            "positive": 7,
+            "negative": 48,
+            "zero": 380
+          },
+          "total": {
+            "n": 435,
+            "sum": 2.441392099361745,
+            "mean": 0.005612395630716655,
+            "positive": 7,
+            "negative": 428,
+            "zero": 0
+          }
+        },
+        "equal": 364,
+        "different": 71,
+        "VDvsVM": {
+          "higher": 26,
+          "lower": 44,
+          "equal": 365
+        }
+      },
+      "eq5": {
+        "ref": {
+          "B0": {
+            "n": 435,
+            "sum": 0.16883732965326895,
+            "mean": 0.0003881317923063654,
+            "positive": 435,
+            "negative": 0,
+            "zero": 0
+          },
+          "A9": {
+            "n": 435,
+            "sum": 0.2629396907664508,
+            "mean": 0.0006044590592332202,
+            "positive": 22,
+            "negative": 0,
+            "zero": 413
+          },
+          "VE": {
+            "n": 435,
+            "sum": 0.5082409611992944,
+            "mean": 0.0011683700257455044,
+            "positive": 15,
+            "negative": 0,
+            "zero": 420
+          },
+          "VO": {
+            "n": 435,
+            "sum": 0.4391972175054942,
+            "mean": 0.0010096487758746993,
+            "positive": 15,
+            "negative": 0,
+            "zero": 420
+          },
+          "VM": {
+            "n": 435,
+            "sum": 0.5058458904734632,
+            "mean": 0.0011628641160309498,
+            "positive": 15,
+            "negative": 0,
+            "zero": 420
+          },
+          "VD": {
+            "n": 435,
+            "sum": 0.46674603174603174,
+            "mean": 0.0010729793833242109,
+            "positive": 9,
+            "negative": 0,
+            "zero": 426
+          },
+          "M0": {
+            "n": 435,
+            "sum": 0,
+            "mean": 0,
+            "positive": 0,
+            "negative": 0,
+            "zero": 435
+          },
+          "B1": {
+            "n": 435,
+            "sum": 0.21466861598440545,
+            "mean": 0.0004934910712285183,
+            "positive": 3,
+            "negative": 0,
+            "zero": 432
+          }
+        },
+        "contrast": {
+          "entry": {
+            "n": 435,
+            "sum": 0.09410236111318239,
+            "mean": 0.00021632726692685607,
+            "positive": 22,
+            "negative": 413,
+            "zero": 0
+          },
+          "restriction": {
+            "n": 435,
+            "sum": 0.1762575267390434,
+            "mean": 0.0004051897166414791,
+            "positive": 11,
+            "negative": 11,
+            "zero": 413
+          },
+          "multiplicity": {
+            "n": 435,
+            "sum": 0.06664867296796897,
+            "mean": 0.00015321534015625053,
+            "positive": 6,
+            "negative": 7,
+            "zero": 422
+          },
+          "equalRestriction": {
+            "n": 435,
+            "sum": 0.24530127043284375,
+            "mean": 0.0005639109665122845,
+            "positive": 12,
+            "negative": 10,
+            "zero": 413
+          },
+          "multiplicityEqual": {
+            "n": 435,
+            "sum": -0.0023950707258313508,
+            "mean": -0.000005505909714554829,
+            "positive": 7,
+            "negative": 6,
+            "zero": 422
+          },
+          "equalOrbit": {
+            "n": 435,
+            "sum": 0.06904374369380031,
+            "mean": 0.00015872124987080532,
+            "positive": 9,
+            "negative": 4,
+            "zero": 422
+          },
+          "decision": {
+            "n": 435,
+            "sum": -0.03909985872743142,
+            "mean": -0.0000898847327067389,
+            "positive": 5,
+            "negative": 8,
+            "zero": 422
+          },
+          "retained": {
+            "n": 435,
+            "sum": 0.33700856082019676,
+            "mean": 0.0007747323237245902,
+            "positive": 15,
+            "negative": 420,
+            "zero": 0
+          },
+          "identity": {
+            "n": 435,
+            "sum": -0.46674603174603174,
+            "mean": -0.0010729793833242109,
+            "positive": 0,
+            "negative": 9,
+            "zero": 426
+          },
+          "total": {
+            "n": 435,
+            "sum": -0.16883732965326895,
+            "mean": -0.0003881317923063654,
+            "positive": 0,
+            "negative": 435,
+            "zero": 0
+          }
+        },
+        "equal": 422,
+        "different": 13,
+        "VDvsVM": {
+          "higher": 5,
+          "lower": 8,
+          "equal": 422
+        }
+      }
+    }
+  }
+}

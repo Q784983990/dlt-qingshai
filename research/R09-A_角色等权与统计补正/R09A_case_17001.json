@@ -1,0 +1,39 @@
+{
+  "issue": "17001",
+  "roleDetails": [
+    {
+      "role": 0,
+      "roleName": "00 热→热",
+      "action": 1,
+      "validPairCount": 18,
+      "scoreSum": -1,
+      "roleMeanD": -0.05555555555555555
+    },
+    {
+      "role": 23,
+      "roleName": "23 冷→偏下",
+      "action": 4,
+      "validPairCount": 9,
+      "scoreSum": -2,
+      "roleMeanD": -0.2222222222222222
+    },
+    {
+      "role": 12,
+      "roleName": "12 均→均",
+      "action": 1,
+      "validPairCount": 5,
+      "scoreSum": 0,
+      "roleMeanD": 0
+    },
+    {
+      "role": 11,
+      "roleName": "11 均→偏上",
+      "action": 4,
+      "validPairCount": 3,
+      "scoreSum": 0,
+      "roleMeanD": 0
+    }
+  ],
+  "oldPairWeightedD": -0.08571428571428572,
+  "correctedRoleEqualD": -0.06944444444444445
+}

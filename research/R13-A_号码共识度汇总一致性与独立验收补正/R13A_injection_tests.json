@@ -1,0 +1,1966 @@
+[
+  {
+    "id": "I01",
+    "label": "统筹复现 1",
+    "mutations": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "original": 1.3238682078183277,
+        "modified": 2.323868207818328,
+        "modifiedSHA256": "aa12d07fea67e53f118939df329c73cb10a2a161305b1f8b14d1025f42adcfc1"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I02",
+    "label": "统筹复现 2",
+    "mutations": [
+      {
+        "file": "R13_entry_internal_decomposition.json",
+        "field": "all.BReference.twoSided",
+        "original": 0.0033699831500842497,
+        "modified": 0.88,
+        "modifiedSHA256": "0bcbc734a064e264cd0d114cb948cc8e92eb8a3d038eba13fc1aca97fea0154e"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_entry_internal_decomposition.json",
+        "field": "all.BReference.twoSided",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_entry_internal_decomposition.json",
+        "field": "all.BReference.twoSided",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I03",
+    "label": "统筹复现 3",
+    "mutations": [
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "original": 585,
+        "modified": 708,
+        "modifiedSHA256": "53f8413899998c78e4cd5bcc3e09a2034103790c71b57723633a278bcf710035"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I04",
+    "label": "统筹复现 4",
+    "mutations": [
+      {
+        "file": "R13_density_relation.json",
+        "field": "missed.expected",
+        "original": -0.5755938427009946,
+        "modified": -0.07559384270099456,
+        "modifiedSHA256": "fd667f065a9b9227094ca37dbaf92cbc4999793aac1bac73a434b82093d6b4a3"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_density_relation.json",
+        "field": "missed.expected",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_density_relation.json",
+        "field": "missed.expected",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I05",
+    "label": "统筹复现 5",
+    "mutations": [
+      {
+        "file": "R13_linear_projection.json",
+        "field": "coef.4.beta",
+        "original": 0.03421309872922776,
+        "modified": 0.13421309872922776,
+        "modifiedSHA256": "60f7c9efd8bc5537ae3235acb346c3a68e31c0e131683d0f208c733443337dac"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_linear_projection.json",
+        "field": "coef.4.beta",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_linear_projection.json",
+        "field": "coef.4.beta",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I06",
+    "label": "统筹复现 6",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "114",
+        "original": {
+          "id": "early.block.condLin4",
+          "p": 0.9691030896910309,
+          "holm": 1
+        },
+        "modified": {
+          "id": "early.block.R_frontier4",
+          "p": 0.9397060293970603,
+          "holm": 1
+        },
+        "modifiedSHA256": "f37bf8b90e812ad92e04772bb1ac73726bd76d1e12751b88029d5ae330fc7f9e"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "114.id",
+        "code": "DUPLICATE"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "114.id",
+        "code": "DUPLICATE"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "early.block.condLin4",
+        "code": "ABSENT"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I07",
+    "label": "六处联合",
+    "mutations": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "original": 1.3238682078183277,
+        "modified": 2.323868207818328,
+        "modifiedSHA256": "aa12d07fea67e53f118939df329c73cb10a2a161305b1f8b14d1025f42adcfc1"
+      },
+      {
+        "file": "R13_entry_internal_decomposition.json",
+        "field": "all.BReference.twoSided",
+        "original": 0.0033699831500842497,
+        "modified": 0.88,
+        "modifiedSHA256": "0bcbc734a064e264cd0d114cb948cc8e92eb8a3d038eba13fc1aca97fea0154e"
+      },
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "original": 585,
+        "modified": 708,
+        "modifiedSHA256": "53f8413899998c78e4cd5bcc3e09a2034103790c71b57723633a278bcf710035"
+      },
+      {
+        "file": "R13_density_relation.json",
+        "field": "missed.expected",
+        "original": -0.5755938427009946,
+        "modified": -0.07559384270099456,
+        "modifiedSHA256": "fd667f065a9b9227094ca37dbaf92cbc4999793aac1bac73a434b82093d6b4a3"
+      },
+      {
+        "file": "R13_linear_projection.json",
+        "field": "coef.4.beta",
+        "original": 0.03421309872922776,
+        "modified": 0.13421309872922776,
+        "modifiedSHA256": "60f7c9efd8bc5537ae3235acb346c3a68e31c0e131683d0f208c733443337dac"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "114",
+        "original": {
+          "id": "early.block.condLin4",
+          "p": 0.9691030896910309,
+          "holm": 1
+        },
+        "modified": {
+          "id": "early.block.R_frontier4",
+          "p": 0.9397060293970603,
+          "holm": 1
+        },
+        "modifiedSHA256": "f37bf8b90e812ad92e04772bb1ac73726bd76d1e12751b88029d5ae330fc7f9e"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_entry_internal_decomposition.json",
+        "field": "all.BReference.twoSided",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_density_relation.json",
+        "field": "missed.expected",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_linear_projection.json",
+        "field": "coef.4.beta",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "114.id",
+        "code": "DUPLICATE"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_entry_internal_decomposition.json",
+        "field": "all.BReference.twoSided",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_linear_projection.json",
+        "field": "coef.4.beta",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_density_relation.json",
+        "field": "missed.expected",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "114.id",
+        "code": "DUPLICATE"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "early.block.condLin4",
+        "code": "ABSENT"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I08",
+    "label": "删除检验",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "114",
+        "original": {
+          "id": "early.block.condLin4",
+          "p": 0.9691030896910309,
+          "holm": 1
+        },
+        "modified": {
+          "deleted": true
+        },
+        "modifiedSHA256": "47148f5f11c9e4198f732a0c2a880a678c078224034c6d276f786ddc6b3c3b80"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "length",
+        "code": "COUNT"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "length",
+        "code": "COUNT"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "early.block.condLin4",
+        "code": "ABSENT"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I09",
+    "label": "重复替代",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1",
+        "original": {
+          "id": "early.block.missGap",
+          "p": 0.00009999000099990002,
+          "holm": 0.011498850114988501
+        },
+        "modified": {
+          "id": "all.block.missGap",
+          "p": 0.00009999000099990002,
+          "holm": 0.011498850114988501
+        },
+        "modifiedSHA256": "f19adeb9fa11cc9fa268f67d3d82beab5b822fb6188e9ad6af7b674df7c1ef99"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.id",
+        "code": "DUPLICATE"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.id",
+        "code": "DUPLICATE"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "early.block.missGap",
+        "code": "ABSENT"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I10",
+    "label": "调换不同 p 值",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0",
+        "original": {
+          "id": "all.block.missGap",
+          "p": 0.00009999000099990002,
+          "holm": 0.011498850114988501
+        },
+        "modified": {
+          "id": "early.block.condS5",
+          "p": 0.00011241007194244605,
+          "holm": 0.012589928057553958
+        },
+        "modifiedSHA256": "049ea4509f5f50407a57c15596a50b9937382a544de1aec0757b511c404a3448"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "3",
+        "original": {
+          "id": "early.block.condS5",
+          "p": 0.00011241007194244605,
+          "holm": 0.012589928057553958
+        },
+        "modified": {
+          "id": "all.block.missGap",
+          "p": 0.00009999000099990002,
+          "holm": 0.011498850114988501
+        },
+        "modifiedSHA256": "7662b95e10bc156cb9be144ea7a14425c8dcb7996b9b2474dbea296764271672"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.p",
+        "code": "ORDER"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.p",
+        "code": "ORDER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.p",
+        "code": "ORDER"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "2.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "3.holm",
+        "code": "HOLM"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I11",
+    "label": "原始 p",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.p",
+        "original": 0.00009999000099990002,
+        "modified": 0.75,
+        "modifiedSHA256": "8f96da7ed8ea3d1670e55a1c1cccea55c87f665fff99ff4c4ab389861baa1517"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.p",
+        "code": "SOURCE"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.p",
+        "code": "SOURCE"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.p",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.p",
+        "code": "ORDER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I12",
+    "label": "校正 p",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.holm",
+        "original": 0.011498850114988501,
+        "modified": 0.9,
+        "modifiedSHA256": "f5bca58ee79f59f6338a81282a40baabf3b1fdc4bdb7eea8e551ef97424d8b2c"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.holm",
+        "code": "HOLM"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.holm",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I13",
+    "label": "外来 ID",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.id",
+        "original": "all.block.missGap",
+        "modified": "other.block.B",
+        "modifiedSHA256": "9f1cdff50d00366f2bebe0ba2ad8144db713baaf1a5a4a18bed1294b4a63d391"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.id",
+        "code": "UNKNOWN"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.id",
+        "code": "UNKNOWN"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "2.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "all.block.missGap",
+        "code": "ABSENT"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I14",
+    "label": "混入主检验",
+    "mutations": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.id",
+        "original": "all.block.missGap",
+        "modified": "all.sim.D",
+        "modifiedSHA256": "f1b1221f966832eff41e7f5c0f1d83b5e5aa0376109ae29c184aa748dbeee182"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.id",
+        "code": "PRIMARY"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.id",
+        "code": "PRIMARY"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "0.id",
+        "code": "UNKNOWN"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "1.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "2.holm",
+        "code": "HOLM"
+      },
+      {
+        "file": "R13_exploratory_tests.json",
+        "field": "all.block.missGap",
+        "code": "ABSENT"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I15",
+    "label": "缺少字段",
+    "mutations": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "original": 1.3238682078183277,
+        "modified": {
+          "deleted": true
+        },
+        "modifiedSHA256": "ffce1a269d176a460272bfe5601b3c77fc8dc494d9ae79240dd31e14f7a11fcf"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "code": "MISSING"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_segment_summary.json",
+        "field": "all.S.mean.point",
+        "code": "MISSING"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I16",
+    "label": "类型错误",
+    "mutations": [
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "original": 585,
+        "modified": "585",
+        "modifiedSHA256": "3cf5a81369ec86fee4279033ffb58a0463e11614309639c4c8b36127523a1430"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "code": "TYPE"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_pair_summary.json",
+        "field": "all.L4.high",
+        "code": "TYPE"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I17",
+    "label": "条件模拟方向",
+    "mutations": [
+      {
+        "file": "R13_conditional_reference.json",
+        "field": "segments.all.G41.observedMean",
+        "original": 0.008980782941007343,
+        "modified": -0.008980782941007343,
+        "modifiedSHA256": "a403eda1c55c080a15fbbc49566186ea06cbc71eb971f548f7885ef2c686e1f2"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_conditional_reference.json",
+        "field": "segments.all.G41.observedMean",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_conditional_reference.json",
+        "field": "segments.all.G41.observedMean",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I18",
+    "label": "参考校准",
+    "mutations": [
+      {
+        "file": "R13_reference_check.json",
+        "field": "early.S5.analyticSD",
+        "original": 0.28171353772599983,
+        "modified": 1.2817135377259998,
+        "modifiedSHA256": "9daced6f2bc4c8cc7ae7398c7d5087a06bcd3a8c39138309f29f7d207ff82c28"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_reference_check.json",
+        "field": "early.S5.analyticSD",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_reference_check.json",
+        "field": "early.S5.analyticSD",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I19",
+    "label": "条件模拟区间",
+    "mutations": [
+      {
+        "file": "R13_conditional_reference.json",
+        "field": "segments.early.S5.reference95.0",
+        "original": -0.5356974654633,
+        "modified": 0.4643025345367,
+        "modifiedSHA256": "293f05d350c3c9baa30bed049115d23761a74a08d44bad3c9a4d99e7d079f785"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_conditional_reference.json",
+        "field": "segments.early.S5.reference95.0",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_conditional_reference.json",
+        "field": "segments.early.S5.reference95.0",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I20",
+    "label": "高命中汇总",
+    "mutations": [
+      {
+        "file": "R13_highhit_windows.jsonl",
+        "field": "0.summary.core",
+        "original": 2,
+        "modified": 3,
+        "modifiedSHA256": "cc9e28a39c09466cf40bd60da184f4ac61bf858575568bb837cc359cb41332ee"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_highhit_windows.jsonl",
+        "field": "0.summary.core",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_highhit_windows.jsonl",
+        "field": "0.summary.core",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I21",
+    "label": "漏选汇总",
+    "mutations": [
+      {
+        "file": "R13_G41_cases.jsonl",
+        "field": "0.summary.missedMean",
+        "original": 0.03125,
+        "modified": 1.03125,
+        "modifiedSHA256": "f3fde69c0eaf1b4e3c1333e02bf4ab33e67c38e8012dbcc5031563d16f91552d"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_G41_cases.jsonl",
+        "field": "0.summary.missedMean",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_G41_cases.jsonl",
+        "field": "0.summary.missedMean",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I22",
+    "label": "全中汇总",
+    "mutations": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.summary.successMean",
+        "original": 0.8217592592592592,
+        "modified": 1.821759259259259,
+        "modifiedSHA256": "994e400ca4d2053fbf8f2036936ea68e6a8091166e477c29f1e16550ab897171"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.summary.successMean",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.summary.successMean",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I23",
+    "label": "有效分母",
+    "mutations": [
+      {
+        "file": "R13_consensus_strata.json",
+        "field": "all.C6.windows",
+        "original": 1483,
+        "modified": 1484,
+        "modifiedSHA256": "0b43bb9cce79721a9a91f4f0a07946e4ab2f662c4667773e3ed145951879c03f"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_consensus_strata.json",
+        "field": "all.C6.windows",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_consensus_strata.json",
+        "field": "all.C6.windows",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I24",
+    "label": "重采样均值",
+    "mutations": [
+      {
+        "file": "R13_block_bootstrap.json",
+        "field": "early.condS5.mean.bootstrapMean",
+        "original": 0.3137414374341322,
+        "modified": 1.3137414374341323,
+        "modifiedSHA256": "8cc311b7c235d051a6deee71ab1a357457f3b6ec1e75df6ead0a7e04e851b9f5"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_block_bootstrap.json",
+        "field": "early.condS5.mean.bootstrapMean",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_block_bootstrap.json",
+        "field": "early.condS5.mean.bootstrapMean",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I25",
+    "label": "错误共识",
+    "mutations": [
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "0.C",
+        "original": 1,
+        "modified": 2,
+        "modifiedSHA256": "fb63339121143205f1d20fa1516634a61415e0ad5e3500a7102a9e5c7bd5b527"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "0.C",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "0.C",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I26",
+    "label": "错误配对",
+    "mutations": [
+      {
+        "file": "R13_pair_details.jsonl",
+        "field": "0.rows.0.1",
+        "original": 1,
+        "modified": 2,
+        "modifiedSHA256": "4b205e6651cd3301344c3cc2e8ea1f67288a37b7d7c6256e79719ac127fcdd4c"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_pair_details.jsonl",
+        "field": "0.rows.0.1",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_pair_details.jsonl",
+        "field": "0.rows.0.1",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I27",
+    "label": "混入动态期",
+    "mutations": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "1489.issue",
+        "original": "26147",
+        "modified": "26149",
+        "modifiedSHA256": "dbf96daa251f9717f663438b3a61f30378639d1b69fc84b6ce4f471d8c1c4844"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "1489.issue",
+        "code": "VALUE"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "1489.issue",
+        "code": "VALUE"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I28",
+    "label": "联动改动保持加和",
+    "mutations": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.A",
+        "original": -0.3383458646616541,
+        "modified": 0.6616541353383458,
+        "modifiedSHA256": "de25ef6255fcc9196d91896129b68bee83c76c6baeb0441d39cc4ae1e7c8f682"
+      },
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.B",
+        "original": -0.1578947368421052,
+        "modified": -1.1578947368421053,
+        "modifiedSHA256": "aae93fc4bb639155751baee361f44b8a35b036390d347d1e44531627eb3cdc5b"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.A",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.B",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.A",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.B",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I29",
+    "label": "篡改号码",
+    "mutations": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess.0.pool.0",
+        "original": 3,
+        "modified": 36,
+        "modifiedSHA256": "d14a4708df57e950ad0e741dbcfcb8aabe48e06da3dc0b89a0532453afbef9b0"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess.0.pool.0",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess.0.pool.0",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I30",
+    "label": "重复成功池",
+    "mutations": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess",
+        "original": [
+          {
+            "pool": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              14,
+              17,
+              24,
+              26
+            ],
+            "hits": 5,
+            "average": 0.8263888888888888,
+            "shared": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              17,
+              24,
+              26
+            ],
+            "onlySuccess": [
+              14
+            ],
+            "onlyM0": [
+              15
+            ]
+          }
+        ],
+        "modified": [
+          {
+            "pool": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              14,
+              17,
+              24,
+              26
+            ],
+            "hits": 5,
+            "average": 0.8263888888888888,
+            "shared": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              17,
+              24,
+              26
+            ],
+            "onlySuccess": [
+              14
+            ],
+            "onlyM0": [
+              15
+            ]
+          },
+          {
+            "pool": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              14,
+              17,
+              24,
+              26
+            ],
+            "hits": 5,
+            "average": 0.8263888888888888,
+            "shared": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              17,
+              24,
+              26
+            ],
+            "onlySuccess": [
+              14
+            ],
+            "onlyM0": [
+              15
+            ]
+          }
+        ],
+        "modifiedSHA256": "9eda7d1365fd1ebd93a2bb92cda3d7462af18b936bcc3c9a99f7628ff3828b48"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess",
+        "code": "LENGTH"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess",
+        "code": "LENGTH"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I31",
+    "label": "删除成功池",
+    "mutations": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess",
+        "original": [
+          {
+            "pool": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              14,
+              17,
+              24,
+              26
+            ],
+            "hits": 5,
+            "average": 0.8263888888888888,
+            "shared": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              17,
+              24,
+              26
+            ],
+            "onlySuccess": [
+              14
+            ],
+            "onlyM0": [
+              15
+            ]
+          }
+        ],
+        "modified": [],
+        "modifiedSHA256": "98fde10515d9ac5d7343fe8818b4c8c9b2fbf25ee0792e33c90977baa537a6fc"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess",
+        "code": "LENGTH"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_fullhit_cases.json",
+        "field": "0.fullSuccess",
+        "code": "LENGTH"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I32",
+    "label": "时间错序",
+    "mutations": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.issue",
+        "original": "17001",
+        "modified": "17002",
+        "modifiedSHA256": "9beb54dc98b493c26640cb2ec92b0afe6050856cb788797ad12ebb4e83e51004"
+      },
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "1.issue",
+        "original": "17002",
+        "modified": "17001",
+        "modifiedSHA256": "c4d64f746b986eb1162a6ce53f67413f7792bfbec4ec89aeac73b776251a1064"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.issue",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "1.issue",
+        "code": "VALUE"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "0.issue",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_perwindow.jsonl",
+        "field": "1.issue",
+        "code": "VALUE"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I33",
+    "label": "删除零共识号码",
+    "mutations": [
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2",
+        "original": {
+          "issue": "17001",
+          "M": 19,
+          "num": 3,
+          "F": 0,
+          "C": 0,
+          "layer": 0,
+          "rank": 20,
+          "ties": 16,
+          "m0": false,
+          "band": 3,
+          "pos": 4,
+          "distance": 0,
+          "roles": [],
+          "roleCounts": [],
+          "participation": 0,
+          "actual": false
+        },
+        "modified": {
+          "deleted": true
+        },
+        "modifiedSHA256": "f7188ef22a3d19e8d1b0b04ce4cedb4945016bd39ca91be3ddddb4c018d25ffe"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "",
+        "code": "LENGTH"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.m0",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.band",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.roles",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.roleCounts",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "2.participation",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.m0",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.band",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.roles",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.roleCounts",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "3.participation",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.m0",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.band",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.roles",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.roleCounts",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "4.participation",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.m0",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "5.actual",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.band",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.roles",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.roleCounts",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.participation",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "6.actual",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "7.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "7.band",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "7.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "7.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "7.actual",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.m0",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.roles",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.roleCounts",
+        "code": "LENGTH"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.participation",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "8.actual",
+        "code": "VALUE"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.band",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.roles.0",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.roleCounts.0",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "9.participation",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.num",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.F",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.C",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.layer",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.rank",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.ties",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.pos",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "10.distance",
+        "code": "NUMBER"
+      },
+      {
+        "file": "R13_consensus_details.jsonl",
+        "field": "11.num",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  },
+  {
+    "id": "I34",
+    "label": "区块区间",
+    "mutations": [
+      {
+        "file": "R13_block_bootstrap.json",
+        "field": "all.D.mean.ci95.0",
+        "original": -0.00789420613123347,
+        "modified": 0.9921057938687665,
+        "modifiedSHA256": "334e91c3c019888e36aa3bf6bc95efd6a781dc04ead1b9d59c24bbbb95f7d1bf"
+      }
+    ],
+    "expected": "REJECT",
+    "expectedAssertions": [
+      {
+        "file": "R13_block_bootstrap.json",
+        "field": "all.D.mean.ci95.0",
+        "code": "NUMBER"
+      }
+    ],
+    "actual": "REJECT",
+    "exitStatus": 2,
+    "reason": [
+      {
+        "file": "R13_block_bootstrap.json",
+        "field": "all.D.mean.ci95.0",
+        "code": "NUMBER"
+      }
+    ],
+    "intercepted": true
+  }
+]

@@ -1,0 +1,1574 @@
+[
+  {
+    "id": "restriction.main.all.0.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "restriction.main.all.0.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "restriction.main.all.0.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "restriction.main.all.0.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "restriction.main.all.0.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "restriction.main.all.0.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "restriction.main.all.0.25.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.0004132142211467676,
+    "first": 50000,
+    "previous": 45000,
+    "estimate": {
+      "rejections": 8472,
+      "p": 0.8472,
+      "mcSE": 0.0035979460807521843,
+      "mc95": [
+        0.8400149246447373,
+        0.8541184268866648
+      ]
+    },
+    "lowerWilsonCross": 50000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 16509
+  },
+  {
+    "id": "restriction.main.all.0.25.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.0004132142211467676,
+    "first": 60000,
+    "previous": 55000,
+    "estimate": {
+      "rejections": 9092,
+      "p": 0.9092,
+      "mcSE": 0.002873244855559651,
+      "mc95": [
+        0.9034103005801324,
+        0.914675435153306
+      ]
+    },
+    "lowerWilsonCross": 60000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 20424
+  },
+  {
+    "id": "restriction.main.all.0.25.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.0004132142211467676,
+    "first": 80000,
+    "previous": 70000,
+    "estimate": {
+      "rejections": 9725,
+      "p": 0.9725,
+      "mcSE": 0.001635351644142628,
+      "mc95": [
+        0.9691088136427413,
+        0.9755283078969694
+      ]
+    },
+    "lowerWilsonCross": 80000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 22691
+  },
+  {
+    "id": "restriction.main.all.0.25.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.0004132142211467676,
+    "first": 60000,
+    "previous": 55000,
+    "estimate": {
+      "rejections": 8396,
+      "p": 0.8396,
+      "mcSE": 0.0036697662050871847,
+      "mc95": [
+        0.8322771833738323,
+        0.8466620049328042
+      ]
+    },
+    "lowerWilsonCross": 60000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 16509
+  },
+  {
+    "id": "restriction.main.all.0.25.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.0004132142211467676,
+    "first": 80000,
+    "previous": 70000,
+    "estimate": {
+      "rejections": 9365,
+      "p": 0.9365,
+      "mcSE": 0.0024386010333795893,
+      "mc95": [
+        0.9315507935541849,
+        0.9411139758682143
+      ]
+    },
+    "lowerWilsonCross": 80000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 20424
+  },
+  {
+    "id": "restriction.main.all.0.25.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.0004132142211467676,
+    "first": 90000,
+    "previous": 80000,
+    "estimate": {
+      "rejections": 9598,
+      "p": 0.9598,
+      "mcSE": 0.0019642800207709697,
+      "mc95": [
+        0.9557702113589042,
+        0.9634766637394216
+      ]
+    },
+    "lowerWilsonCross": 90000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 22691
+  },
+  {
+    "id": "restriction.main.all.0.5.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.0008264284422935352,
+    "first": 12000,
+    "previous": 10000,
+    "estimate": {
+      "rejections": 8021,
+      "p": 0.8021,
+      "mcSE": 0.0039841635257604575,
+      "mc95": [
+        0.7941758147078151,
+        0.8097921734766222
+      ]
+    },
+    "lowerWilsonCross": 14000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 4216
+  },
+  {
+    "id": "restriction.main.all.0.5.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.0008264284422935352,
+    "first": 16000,
+    "previous": 14000,
+    "estimate": {
+      "rejections": 9143,
+      "p": 0.9143,
+      "mcSE": 0.002799205422972741,
+      "mc95": [
+        0.9086533145584311,
+        0.9196285043916262
+      ]
+    },
+    "lowerWilsonCross": 16000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 5221
+  },
+  {
+    "id": "restriction.main.all.0.5.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.0008264284422935352,
+    "first": 20000,
+    "previous": 18000,
+    "estimate": {
+      "rejections": 9665,
+      "p": 0.9665,
+      "mcSE": 0.001799381838298919,
+      "mc95": [
+        0.9627902709459519,
+        0.9698514585742068
+      ]
+    },
+    "lowerWilsonCross": 20000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 5803
+  },
+  {
+    "id": "restriction.main.all.0.5.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.0008264284422935352,
+    "first": 16000,
+    "previous": 14000,
+    "estimate": {
+      "rejections": 8392,
+      "p": 0.8392,
+      "mcSE": 0.003673463760539908,
+      "mc95": [
+        0.8318700952595555,
+        0.8462694002457773
+      ]
+    },
+    "lowerWilsonCross": 16000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 4216
+  },
+  {
+    "id": "restriction.main.all.0.5.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.0008264284422935352,
+    "first": 20000,
+    "previous": 18000,
+    "estimate": {
+      "rejections": 9208,
+      "p": 0.9208,
+      "mcSE": 0.0027005066191364917,
+      "mc95": [
+        0.9153440676696214,
+        0.9259327593016171
+      ]
+    },
+    "lowerWilsonCross": 20000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 5221
+  },
+  {
+    "id": "restriction.main.all.0.5.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.0008264284422935352,
+    "first": 24000,
+    "previous": 20000,
+    "estimate": {
+      "rejections": 9646,
+      "p": 0.9646,
+      "mcSE": 0.0018478863601423111,
+      "mc95": [
+        0.9607961068729045,
+        0.9680470818410627
+      ]
+    },
+    "lowerWilsonCross": 24000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 5803
+  },
+  {
+    "id": "restriction.main.all.0.75.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.0012396426634403027,
+    "first": 6000,
+    "previous": 5000,
+    "estimate": {
+      "rejections": 8342,
+      "p": 0.8342,
+      "mcSE": 0.0037190100833420707,
+      "mc95": [
+        0.8267828117262214,
+        0.8413605237628184
+      ]
+    },
+    "lowerWilsonCross": 6000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1906
+  },
+  {
+    "id": "restriction.main.all.0.75.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.0012396426634403027,
+    "first": 8000,
+    "previous": 7000,
+    "estimate": {
+      "rejections": 9383,
+      "p": 0.9383,
+      "mcSE": 0.002406098709529598,
+      "mc95": [
+        0.933413729229975,
+        0.9428496577982898
+      ]
+    },
+    "lowerWilsonCross": 8000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 2365
+  },
+  {
+    "id": "restriction.main.all.0.75.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.0012396426634403027,
+    "first": 9000,
+    "previous": 8000,
+    "estimate": {
+      "rejections": 9598,
+      "p": 0.9598,
+      "mcSE": 0.0019642800207709697,
+      "mc95": [
+        0.9557702113589042,
+        0.9634766637394216
+      ]
+    },
+    "lowerWilsonCross": 9000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 2630
+  },
+  {
+    "id": "restriction.main.all.0.75.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.0012396426634403027,
+    "first": 7000,
+    "previous": 6000,
+    "estimate": {
+      "rejections": 8092,
+      "p": 0.8092,
+      "mcSE": 0.003929317497988677,
+      "mc95": [
+        0.8013805103359569,
+        0.8167820250716168
+      ]
+    },
+    "lowerWilsonCross": 7000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1906
+  },
+  {
+    "id": "restriction.main.all.0.75.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.0012396426634403027,
+    "first": 9000,
+    "previous": 8000,
+    "estimate": {
+      "rejections": 9161,
+      "p": 0.9161,
+      "mcSE": 0.0027723778602492116,
+      "mc95": [
+        0.9105051517348902,
+        0.9213752848210327
+      ]
+    },
+    "lowerWilsonCross": 9000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 2365
+  },
+  {
+    "id": "restriction.main.all.0.75.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.0012396426634403027,
+    "first": 12000,
+    "previous": 10000,
+    "estimate": {
+      "rejections": 9775,
+      "p": 0.9775,
+      "mcSE": 0.001483028994996388,
+      "mc95": [
+        0.9744047368013297,
+        0.9802285447546742
+      ]
+    },
+    "lowerWilsonCross": 12000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 2630
+  },
+  {
+    "id": "restriction.main.all.1.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.0016528568845870703,
+    "first": 3500,
+    "previous": 3000,
+    "estimate": {
+      "rejections": 8328,
+      "p": 0.8328,
+      "mcSE": 0.0037315433804258526,
+      "mc95": [
+        0.8253588024379281,
+        0.8399856082465496
+      ]
+    },
+    "lowerWilsonCross": 3500,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1086
+  },
+  {
+    "id": "restriction.main.all.1.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.0016528568845870703,
+    "first": 4500,
+    "previous": 4000,
+    "estimate": {
+      "rejections": 9227,
+      "p": 0.9227,
+      "mcSE": 0.002670668642868299,
+      "mc95": [
+        0.9173017580919754,
+        0.9277736096854544
+      ]
+    },
+    "lowerWilsonCross": 4500,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1351
+  },
+  {
+    "id": "restriction.main.all.1.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.0016528568845870703,
+    "first": 6000,
+    "previous": 5000,
+    "estimate": {
+      "rejections": 9774,
+      "p": 0.9774,
+      "mcSE": 0.0014862449327079285,
+      "mc95": [
+        0.9742984881811219,
+        0.9801348701745562
+      ]
+    },
+    "lowerWilsonCross": 6000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1504
+  },
+  {
+    "id": "restriction.main.all.1.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.0016528568845870703,
+    "first": 4000,
+    "previous": 3500,
+    "estimate": {
+      "rejections": 8091,
+      "p": 0.8091,
+      "mcSE": 0.00393010419709198,
+      "mc95": [
+        0.8012790079050133,
+        0.8166836043022344
+      ]
+    },
+    "lowerWilsonCross": 4000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1086
+  },
+  {
+    "id": "restriction.main.all.1.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.0016528568845870703,
+    "first": 6000,
+    "previous": 5000,
+    "estimate": {
+      "rejections": 9471,
+      "p": 0.9471,
+      "mcSE": 0.002238338446258741,
+      "mc95": [
+        0.9425387352030743,
+        0.9513178934538666
+      ]
+    },
+    "lowerWilsonCross": 6000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1351
+  },
+  {
+    "id": "restriction.main.all.1.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.0016528568845870703,
+    "first": 7000,
+    "previous": 6000,
+    "estimate": {
+      "rejections": 9747,
+      "p": 0.9747,
+      "mcSE": 0.0015703474137909734,
+      "mc95": [
+        0.97143508840473,
+        0.9776003435421496
+      ]
+    },
+    "lowerWilsonCross": 7000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 1504
+  },
+  {
+    "id": "restriction.period.early.1.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.00002900773257526443,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 2901862
+  },
+  {
+    "id": "restriction.period.early.1.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.00002900773257526443,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 3588895
+  },
+  {
+    "id": "restriction.period.early.1.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.00002900773257526443,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 3986619
+  },
+  {
+    "id": "restriction.period.early.1.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.00002900773257526443,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 2901862
+  },
+  {
+    "id": "restriction.period.early.1.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.00002900773257526443,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 3588895
+  },
+  {
+    "id": "restriction.period.early.1.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.00002900773257526443,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 3986619
+  },
+  {
+    "id": "restriction.period.late.1.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.0032636455876550808,
+    "first": 1250,
+    "previous": 1000,
+    "estimate": {
+      "rejections": 8748,
+      "p": 0.8748,
+      "mcSE": 0.003309455544345625,
+      "mc95": [
+        0.8681693124311035,
+        0.8811428423902373
+      ]
+    },
+    "lowerWilsonCross": 1250,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 310
+  },
+  {
+    "id": "restriction.period.late.1.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.0032636455876550808,
+    "first": 1500,
+    "previous": 1250,
+    "estimate": {
+      "rejections": 9329,
+      "p": 0.9329,
+      "mcSE": 0.002501951038689607,
+      "mc95": [
+        0.9278281574649785,
+        0.9376393767456896
+      ]
+    },
+    "lowerWilsonCross": 1500,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 391
+  },
+  {
+    "id": "restriction.period.late.1.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.0032636455876550808,
+    "first": 1750,
+    "previous": 1500,
+    "estimate": {
+      "rejections": 9657,
+      "p": 0.9657,
+      "mcSE": 0.0018199865384117542,
+      "mc95": [
+        0.9619502682441096,
+        0.9690920756734421
+      ]
+    },
+    "lowerWilsonCross": 1750,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 438
+  },
+  {
+    "id": "restriction.period.late.1.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.0032636455876550808,
+    "first": 1500,
+    "previous": 1250,
+    "estimate": {
+      "rejections": 8695,
+      "p": 0.8695,
+      "mcSE": 0.003368527126208129,
+      "mc95": [
+        0.862755663726445,
+        0.875960561477625
+      ]
+    },
+    "lowerWilsonCross": 1500,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 310
+  },
+  {
+    "id": "restriction.period.late.1.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.0032636455876550808,
+    "first": 1750,
+    "previous": 1500,
+    "estimate": {
+      "rejections": 9247,
+      "p": 0.9247,
+      "mcSE": 0.002638747998578114,
+      "mc95": [
+        0.9193634868147902,
+        0.929710344969157
+      ]
+    },
+    "lowerWilsonCross": 1750,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 391
+  },
+  {
+    "id": "restriction.period.late.1.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.0032636455876550808,
+    "first": 2000,
+    "previous": 1750,
+    "estimate": {
+      "rejections": 9595,
+      "p": 0.9595,
+      "mcSE": 0.0019712876502428556,
+      "mc95": [
+        0.9554566141252409,
+        0.9631904913721073
+      ]
+    },
+    "lowerWilsonCross": 2000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 438
+  },
+  {
+    "id": "multiplicity.main.all.0.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "multiplicity.main.all.0.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "multiplicity.main.all.0.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "multiplicity.main.all.0.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "multiplicity.main.all.0.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "multiplicity.main.all.0.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 200000,
+    "status": "null",
+    "necessaryN": null
+  },
+  {
+    "id": "multiplicity.main.all.0.25.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.00011277297117393122,
+    "first": 90000,
+    "previous": 80000,
+    "estimate": {
+      "rejections": 8020,
+      "p": 0.802,
+      "mcSE": 0.003984921580156879,
+      "mc95": [
+        0.7940743683678531,
+        0.8096936966162582
+      ]
+    },
+    "lowerWilsonCross": 100000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 37528
+  },
+  {
+    "id": "multiplicity.main.all.0.25.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.00011277297117393122,
+    "first": 120000,
+    "previous": 100000,
+    "estimate": {
+      "rejections": 9267,
+      "p": 0.9267,
+      "mcSE": 0.002606282985402775,
+      "mc95": [
+        0.9214262802768878,
+        0.9316460155135766
+      ]
+    },
+    "lowerWilsonCross": 120000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 45012
+  },
+  {
+    "id": "multiplicity.main.all.0.25.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.00011277297117393122,
+    "first": 140000,
+    "previous": 120000,
+    "estimate": {
+      "rejections": 9647,
+      "p": 0.9647,
+      "mcSE": 0.001845370152571023,
+      "mc95": [
+        0.960900991328308,
+        0.968142120585985
+      ]
+    },
+    "lowerWilsonCross": 140000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 49213
+  },
+  {
+    "id": "multiplicity.main.all.0.25.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.00011277297117393122,
+    "first": 120000,
+    "previous": 100000,
+    "estimate": {
+      "rejections": 8386,
+      "p": 0.8386,
+      "mcSE": 0.0036789949714561994,
+      "mc95": [
+        0.8312594926956293,
+        0.8456804636077485
+      ]
+    },
+    "lowerWilsonCross": 120000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 37528
+  },
+  {
+    "id": "multiplicity.main.all.0.25.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.00011277297117393122,
+    "first": 140000,
+    "previous": 120000,
+    "estimate": {
+      "rejections": 9129,
+      "p": 0.9129,
+      "mcSE": 0.0028198154194911404,
+      "mc95": [
+        0.9072134973590305,
+        0.9182693967864648
+      ]
+    },
+    "lowerWilsonCross": 140000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 45012
+  },
+  {
+    "id": "multiplicity.main.all.0.25.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.00011277297117393122,
+    "first": 160000,
+    "previous": 140000,
+    "estimate": {
+      "rejections": 9558,
+      "p": 0.9558,
+      "mcSE": 0.0020553919334277836,
+      "mc95": [
+        0.9515934517868082,
+        0.9596564952984828
+      ]
+    },
+    "lowerWilsonCross": 160000,
+    "limit": 200000,
+    "status": "grid",
+    "necessaryN": 49213
+  },
+  {
+    "id": "multiplicity.main.all.0.5.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.00022554594234786243,
+    "first": 24000,
+    "previous": 20000,
+    "estimate": {
+      "rejections": 8202,
+      "p": 0.8202,
+      "mcSE": 0.0038402078068771224,
+      "mc95": [
+        0.8125508155424119,
+        0.8276032719010069
+      ]
+    },
+    "lowerWilsonCross": 24000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 9583
+  },
+  {
+    "id": "multiplicity.main.all.0.5.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.00022554594234786243,
+    "first": 32000,
+    "previous": 28000,
+    "estimate": {
+      "rejections": 9357,
+      "p": 0.9357,
+      "mcSE": 0.0024528658748492554,
+      "mc95": [
+        0.9307231753221361,
+        0.9403422084976563
+      ]
+    },
+    "lowerWilsonCross": 32000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 11499
+  },
+  {
+    "id": "multiplicity.main.all.0.5.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.00022554594234786243,
+    "first": 36000,
+    "previous": 32000,
+    "estimate": {
+      "rejections": 9639,
+      "p": 0.9639,
+      "mcSE": 0.0018653897716027078,
+      "mc95": [
+        0.9600621304606833,
+        0.9673815958510028
+      ]
+    },
+    "lowerWilsonCross": 36000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 12574
+  },
+  {
+    "id": "multiplicity.main.all.0.5.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.00022554594234786243,
+    "first": 32000,
+    "previous": 28000,
+    "estimate": {
+      "rejections": 8683,
+      "p": 0.8683,
+      "mcSE": 0.0033816432396099982,
+      "mc95": [
+        0.8615304381116516,
+        0.8747867086885078
+      ]
+    },
+    "lowerWilsonCross": 32000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 9583
+  },
+  {
+    "id": "multiplicity.main.all.0.5.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.00022554594234786243,
+    "first": 36000,
+    "previous": 32000,
+    "estimate": {
+      "rejections": 9177,
+      "p": 0.9177,
+      "mcSE": 0.0027482123280416315,
+      "mc95": [
+        0.9121518529121502,
+        0.9229273548489865
+      ]
+    },
+    "lowerWilsonCross": 36000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 11499
+  },
+  {
+    "id": "multiplicity.main.all.0.5.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.00022554594234786243,
+    "first": 45000,
+    "previous": 40000,
+    "estimate": {
+      "rejections": 9730,
+      "p": 0.973,
+      "mcSE": 0.0016208331191088126,
+      "mc95": [
+        0.9696370151123176,
+        0.9759997224290223
+      ]
+    },
+    "lowerWilsonCross": 45000,
+    "limit": 100000,
+    "status": "grid",
+    "necessaryN": 12574
+  },
+  {
+    "id": "multiplicity.main.all.0.75.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.00033831891352179363,
+    "first": 12000,
+    "previous": 10000,
+    "estimate": {
+      "rejections": 8523,
+      "p": 0.8523,
+      "mcSE": 0.003548023534307517,
+      "mc95": [
+        0.8452107383028609,
+        0.8591186964451603
+      ]
+    },
+    "lowerWilsonCross": 12000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 4353
+  },
+  {
+    "id": "multiplicity.main.all.0.75.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.00033831891352179363,
+    "first": 14000,
+    "previous": 12000,
+    "estimate": {
+      "rejections": 9184,
+      "p": 0.9184,
+      "mcSE": 0.002737543424313119,
+      "mc95": [
+        0.9128724734222168,
+        0.9236061967412009
+      ]
+    },
+    "lowerWilsonCross": 14000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 5227
+  },
+  {
+    "id": "multiplicity.main.all.0.75.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.00033831891352179363,
+    "first": 16000,
+    "previous": 14000,
+    "estimate": {
+      "rejections": 9543,
+      "p": 0.9543,
+      "mcSE": 0.0020883368981081565,
+      "mc95": [
+        0.9500295537216407,
+        0.9582215453587627
+      ]
+    },
+    "lowerWilsonCross": 16000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 5717
+  },
+  {
+    "id": "multiplicity.main.all.0.75.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.00033831891352179363,
+    "first": 14000,
+    "previous": 12000,
+    "estimate": {
+      "rejections": 8411,
+      "p": 0.8411,
+      "mcSE": 0.0036558280867677578,
+      "mc95": [
+        0.8338039053274002,
+        0.8481341309841242
+      ]
+    },
+    "lowerWilsonCross": 14000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 4353
+  },
+  {
+    "id": "multiplicity.main.all.0.75.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.00033831891352179363,
+    "first": 16000,
+    "previous": 14000,
+    "estimate": {
+      "rejections": 9017,
+      "p": 0.9017,
+      "mcSE": 0.0029771985153832126,
+      "mc95": [
+        0.8957096276067771,
+        0.9073818681022212
+      ]
+    },
+    "lowerWilsonCross": 18000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 5227
+  },
+  {
+    "id": "multiplicity.main.all.0.75.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.00033831891352179363,
+    "first": 20000,
+    "previous": 18000,
+    "estimate": {
+      "rejections": 9646,
+      "p": 0.9646,
+      "mcSE": 0.0018478863601423111,
+      "mc95": [
+        0.9607961068729045,
+        0.9680470818410627
+      ]
+    },
+    "lowerWilsonCross": 20000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 5717
+  },
+  {
+    "id": "multiplicity.main.all.1.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.00045109188469572486,
+    "first": 7000,
+    "previous": 6000,
+    "estimate": {
+      "rejections": 8448,
+      "p": 0.8448,
+      "mcSE": 0.003620952360912803,
+      "mc95": [
+        0.8375707886794893,
+        0.851764406044092
+      ]
+    },
+    "lowerWilsonCross": 7000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 2503
+  },
+  {
+    "id": "multiplicity.main.all.1.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.00045109188469572486,
+    "first": 8000,
+    "previous": 7000,
+    "estimate": {
+      "rejections": 9022,
+      "p": 0.9022,
+      "mcSE": 0.002970440371392767,
+      "mc95": [
+        0.8962226690566362,
+        0.9078684426539916
+      ]
+    },
+    "lowerWilsonCross": 9000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 3008
+  },
+  {
+    "id": "multiplicity.main.all.1.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.00045109188469572486,
+    "first": 10000,
+    "previous": 9000,
+    "estimate": {
+      "rejections": 9631,
+      "p": 0.9631,
+      "mcSE": 0.001885162857686307,
+      "mc95": [
+        0.95922375079488,
+        0.9666205899141993
+      ]
+    },
+    "lowerWilsonCross": 10000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 3292
+  },
+  {
+    "id": "multiplicity.main.all.1.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.00045109188469572486,
+    "first": 8000,
+    "previous": 7000,
+    "estimate": {
+      "rejections": 8223,
+      "p": 0.8223,
+      "mcSE": 0.003822600031392246,
+      "mc95": [
+        0.8146844952207511,
+        0.8296679794295106
+      ]
+    },
+    "lowerWilsonCross": 8000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 2503
+  },
+  {
+    "id": "multiplicity.main.all.1.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.00045109188469572486,
+    "first": 10000,
+    "previous": 9000,
+    "estimate": {
+      "rejections": 9251,
+      "p": 0.9251,
+      "mcSE": 0.0026322991851231493,
+      "mc95": [
+        0.9197759590786571,
+        0.9300975655065936
+      ]
+    },
+    "lowerWilsonCross": 10000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 3008
+  },
+  {
+    "id": "multiplicity.main.all.1.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.00045109188469572486,
+    "first": 12000,
+    "previous": 10000,
+    "estimate": {
+      "rejections": 9699,
+      "p": 0.9699,
+      "mcSE": 0.0017086248856902446,
+      "mc95": [
+        0.9663665003399704,
+        0.9730726179912677
+      ]
+    },
+    "lowerWilsonCross": 12000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 3292
+  },
+  {
+    "id": "multiplicity.period.early.1.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 6.681220717031299e-7,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 1013110720
+  },
+  {
+    "id": "multiplicity.period.early.1.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 6.681220717031299e-7,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 1214995929
+  },
+  {
+    "id": "multiplicity.period.early.1.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 6.681220717031299e-7,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 1328311820
+  },
+  {
+    "id": "multiplicity.period.early.1.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 6.681220717031299e-7,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 1013110720
+  },
+  {
+    "id": "multiplicity.period.early.1.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 6.681220717031299e-7,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 1214995929
+  },
+  {
+    "id": "multiplicity.period.early.1.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 6.681220717031299e-7,
+    "first": null,
+    "previous": null,
+    "estimate": null,
+    "lowerWilsonCross": null,
+    "limit": 10000,
+    "status": "not reached",
+    "necessaryN": 1328311820
+  },
+  {
+    "id": "multiplicity.period.late.1.33",
+    "method": "fixed",
+    "y": 0.8,
+    "effect": 0.0008978929360922077,
+    "first": 2000,
+    "previous": 1750,
+    "estimate": {
+      "rejections": 8480,
+      "p": 0.848,
+      "mcSE": 0.0035902089075707,
+      "mc95": [
+        0.8408297705717647,
+        0.8549029665622443
+      ]
+    },
+    "lowerWilsonCross": 2000,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 669
+  },
+  {
+    "id": "multiplicity.period.late.1.33",
+    "method": "fixed",
+    "y": 0.9,
+    "effect": 0.0008978929360922077,
+    "first": 2500,
+    "previous": 2250,
+    "estimate": {
+      "rejections": 9328,
+      "p": 0.9328,
+      "mcSE": 0.0025036804907974984,
+      "mc95": [
+        0.9277248100970106,
+        0.9375428009133315
+      ]
+    },
+    "lowerWilsonCross": 2500,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 808
+  },
+  {
+    "id": "multiplicity.period.late.1.33",
+    "method": "fixed",
+    "y": 0.95,
+    "effect": 0.0008978929360922077,
+    "first": 2750,
+    "previous": 2500,
+    "estimate": {
+      "rejections": 9561,
+      "p": 0.9561,
+      "mcSE": 0.0020487261896114874,
+      "mc95": [
+        0.951906381321585,
+        0.9599433353646837
+      ]
+    },
+    "lowerWilsonCross": 2750,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 887
+  },
+  {
+    "id": "multiplicity.period.late.1.33",
+    "method": "sequential",
+    "y": 0.8,
+    "effect": 0.0008978929360922077,
+    "first": 2250,
+    "previous": 2000,
+    "estimate": {
+      "rejections": 8272,
+      "p": 0.8272,
+      "mcSE": 0.0037807427841629214,
+      "mc95": [
+        0.8196645935894253,
+        0.8344841178768039
+      ]
+    },
+    "lowerWilsonCross": 2250,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 669
+  },
+  {
+    "id": "multiplicity.period.late.1.33",
+    "method": "sequential",
+    "y": 0.9,
+    "effect": 0.0008978929360922077,
+    "first": 2750,
+    "previous": 2500,
+    "estimate": {
+      "rejections": 9177,
+      "p": 0.9177,
+      "mcSE": 0.0027482123280416315,
+      "mc95": [
+        0.9121518529121502,
+        0.9229273548489865
+      ]
+    },
+    "lowerWilsonCross": 2750,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 808
+  },
+  {
+    "id": "multiplicity.period.late.1.33",
+    "method": "sequential",
+    "y": 0.95,
+    "effect": 0.0008978929360922077,
+    "first": 3500,
+    "previous": 3000,
+    "estimate": {
+      "rejections": 9747,
+      "p": 0.9747,
+      "mcSE": 0.0015703474137909734,
+      "mc95": [
+        0.97143508840473,
+        0.9776003435421496
+      ]
+    },
+    "lowerWilsonCross": 3500,
+    "limit": 50000,
+    "status": "grid",
+    "necessaryN": 887
+  }
+]

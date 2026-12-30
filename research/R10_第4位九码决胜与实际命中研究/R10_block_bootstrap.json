@@ -1,0 +1,200 @@
+{
+  "all": {
+    "Dmean": {
+      "pointEstimate": 0.022844534063059287,
+      "bootstrapMean": 0.023369072606537044,
+      "ci95": [
+        0.0005192589296101309,
+        0.045696894841205656
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1037,
+      "effMax": 1192,
+      "effMean": 1112.057,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D3": {
+      "pointEstimate": -0.002107275218786011,
+      "bootstrapMean": -0.0017379742146221154,
+      "ci95": [
+        -0.011157921613685689,
+        0.007587883922153586
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1037,
+      "effMax": 1192,
+      "effMean": 1112.057,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D4": {
+      "pointEstimate": 0.005205478474363367,
+      "bootstrapMean": 0.005336562583188935,
+      "ci95": [
+        -0.00023482029627771471,
+        0.011529685249361798
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1037,
+      "effMax": 1192,
+      "effMean": 1112.057,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D5": {
+      "pointEstimate": -0.00012846865364850977,
+      "bootstrapMean": -0.00013262487496895988,
+      "ci95": [
+        -0.00039426994348797475,
+        0
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1037,
+      "effMax": 1192,
+      "effMean": 1112.057,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    }
+  },
+  "early": {
+    "Dmean": {
+      "pointEstimate": 0.03193791970673693,
+      "bootstrapMean": 0.036732672419075664,
+      "ci95": [
+        0.009007668989683384,
+        0.0641862653663353
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 472,
+      "effMax": 617,
+      "effMean": 558.4635,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D3": {
+      "pointEstimate": -0.010784043714151238,
+      "bootstrapMean": -0.0087723205798973,
+      "ci95": [
+        -0.01911887994634473,
+        0.0015640869388584202
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 472,
+      "effMax": 617,
+      "effMean": 558.4635,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D4": {
+      "pointEstimate": 0.007695425840587132,
+      "bootstrapMean": 0.008070841208777354,
+      "ci95": [
+        0.0013639088729016785,
+        0.016283624967354398
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 472,
+      "effMax": 617,
+      "effMean": 558.4635,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D5": {
+      "pointEstimate": -0.0002560163850486431,
+      "bootstrapMean": -0.00026538017366171214,
+      "ci95": [
+        -0.0007966011683483802,
+        0
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 472,
+      "effMax": 617,
+      "effMean": 558.4635,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    }
+  },
+  "late": {
+    "Dmean": {
+      "pointEstimate": 0.013685492205347798,
+      "bootstrapMean": 0.012009648116013209,
+      "ci95": [
+        -0.02305752328479599,
+        0.046762012649863176
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 504,
+      "effMax": 608,
+      "effMean": 552.6991,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D3": {
+      "pointEstimate": 0.006632141424560198,
+      "bootstrapMean": 0.007460020610237048,
+      "ci95": [
+        -0.006688642535203383,
+        0.02166548211324331
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 504,
+      "effMax": 608,
+      "effMean": 552.6991,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D4": {
+      "pointEstimate": 0.0026975531488166874,
+      "bootstrapMean": 0.0031282765286471553,
+      "ci95": [
+        -0.005609700493003903,
+        0.012956875965725517
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 504,
+      "effMax": 608,
+      "effMean": 552.6991,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    },
+    "D5": {
+      "pointEstimate": 0,
+      "bootstrapMean": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 504,
+      "effMax": 608,
+      "effMean": 552.6991,
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33
+    }
+  }
+}

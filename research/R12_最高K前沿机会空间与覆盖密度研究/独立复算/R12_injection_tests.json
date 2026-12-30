@@ -1,0 +1,42 @@
+[
+  {
+    "name": "时间倒序",
+    "detected": true
+  },
+  {
+    "name": "重复池",
+    "detected": true
+  },
+  {
+    "name": "遗漏池",
+    "detected": true
+  },
+  {
+    "name": "重数",
+    "detected": true
+  },
+  {
+    "name": "空间",
+    "detected": true
+  },
+  {
+    "name": "实际J",
+    "detected": true
+  },
+  {
+    "name": "贡献联动",
+    "detected": true
+  },
+  {
+    "name": "分段分母",
+    "detected": true
+  },
+  {
+    "name": "分层清零",
+    "detected": true
+  },
+  {
+    "name": "区块区间",
+    "detected": true
+  }
+]

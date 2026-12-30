@@ -1,0 +1,302 @@
+{
+  "0": {
+    "roleName": "00 热→热",
+    "action": 1,
+    "actionName": "保持",
+    "windowCount": 1484,
+    "comparableWindows": 723,
+    "meanD": 0.00035396446184828543,
+    "earlyMean": -0.0031360961136242,
+    "lateMean": 0.003739418317074997,
+    "d": {
+      "total": 1484,
+      "D0": 0,
+      "D1": 761,
+      "D2": 723,
+      "D3": 0,
+      "prop": {
+        "D0": 0,
+        "D1": 0.5128032345013477,
+        "D2": 0.4871967654986523,
+        "D3": 0
+      },
+      "windows": 1484,
+      "candidateOccurrences": 10188
+    }
+  },
+  "5": {
+    "roleName": "10 偏上→热",
+    "action": 3,
+    "actionName": "进档",
+    "windowCount": 1062,
+    "comparableWindows": 387,
+    "meanD": -0.020442334008225482,
+    "earlyMean": 0.00669720290932412,
+    "lateMean": -0.04887422982661077,
+    "d": {
+      "total": 1062,
+      "D0": 76,
+      "D1": 599,
+      "D2": 322,
+      "D3": 65,
+      "prop": {
+        "D0": 0.07156308851224105,
+        "D1": 0.564030131826742,
+        "D2": 0.3032015065913371,
+        "D3": 0.06120527306967985
+      },
+      "windows": 1062,
+      "candidateOccurrences": 3847
+    }
+  },
+  "6": {
+    "roleName": "11 偏上→偏上",
+    "action": 1,
+    "actionName": "保持",
+    "windowCount": 8,
+    "comparableWindows": 4,
+    "meanD": 0.05555555555555555,
+    "earlyMean": 0,
+    "lateMean": 0.1111111111111111,
+    "d": {
+      "total": 8,
+      "D0": 1,
+      "D1": 3,
+      "D2": 3,
+      "D3": 1,
+      "prop": {
+        "D0": 0.125,
+        "D1": 0.375,
+        "D2": 0.375,
+        "D3": 0.125
+      },
+      "windows": 8,
+      "candidateOccurrences": 28
+    }
+  },
+  "7": {
+    "roleName": "12 偏上→均",
+    "action": 3,
+    "actionName": "进档",
+    "windowCount": 65,
+    "comparableWindows": 7,
+    "meanD": -0.21428571428571427,
+    "earlyMean": -0.375,
+    "lateMean": 0,
+    "d": {
+      "total": 65,
+      "D0": 16,
+      "D1": 42,
+      "D2": 6,
+      "D3": 1,
+      "prop": {
+        "D0": 0.24615384615384617,
+        "D1": 0.6461538461538462,
+        "D2": 0.09230769230769231,
+        "D3": 0.015384615384615385
+      },
+      "windows": 65,
+      "candidateOccurrences": 160
+    }
+  },
+  "11": {
+    "roleName": "21 均→偏上",
+    "action": 4,
+    "actionName": "退档",
+    "windowCount": 761,
+    "comparableWindows": 287,
+    "meanD": -0.0005155905673429789,
+    "earlyMean": 0.012232232495924185,
+    "lateMean": -0.013532733836172102,
+    "d": {
+      "total": 761,
+      "D0": 6,
+      "D1": 468,
+      "D2": 282,
+      "D3": 5,
+      "prop": {
+        "D0": 0.00788436268068331,
+        "D1": 0.6149802890932983,
+        "D2": 0.37056504599211565,
+        "D3": 0.006570302233902759
+      },
+      "windows": 761,
+      "candidateOccurrences": 4150
+    }
+  },
+  "12": {
+    "roleName": "22 均→均",
+    "action": 1,
+    "actionName": "保持",
+    "windowCount": 364,
+    "comparableWindows": 28,
+    "meanD": 0.021428571428571432,
+    "earlyMean": 0.04285714285714286,
+    "lateMean": 0,
+    "d": {
+      "total": 364,
+      "D0": 128,
+      "D1": 208,
+      "D2": 12,
+      "D3": 16,
+      "prop": {
+        "D0": 0.3516483516483517,
+        "D1": 0.5714285714285714,
+        "D2": 0.03296703296703297,
+        "D3": 0.04395604395604396
+      },
+      "windows": 364,
+      "candidateOccurrences": 742
+    }
+  },
+  "16": {
+    "roleName": "31 偏下→偏上",
+    "action": 5,
+    "actionName": "跨档",
+    "windowCount": 783,
+    "comparableWindows": 298,
+    "meanD": -0.005013945785757865,
+    "earlyMean": -0.03408088824755491,
+    "lateMean": 0.022165532879818605,
+    "d": {
+      "total": 783,
+      "D0": 133,
+      "D1": 352,
+      "D2": 137,
+      "D3": 161,
+      "prop": {
+        "D0": 0.1698595146871009,
+        "D1": 0.4495530012771392,
+        "D2": 0.17496807151979565,
+        "D3": 0.20561941251596424
+      },
+      "windows": 783,
+      "candidateOccurrences": 2406
+    }
+  },
+  "17": {
+    "roleName": "32 偏下→均",
+    "action": 3,
+    "actionName": "进档",
+    "windowCount": 362,
+    "comparableWindows": 208,
+    "meanD": -0.024065170940170934,
+    "earlyMean": -0.045213032581453635,
+    "lateMean": -0.006285995224048312,
+    "d": {
+      "total": 362,
+      "D0": 5,
+      "D1": 149,
+      "D2": 164,
+      "D3": 44,
+      "prop": {
+        "D0": 0.013812154696132596,
+        "D1": 0.4116022099447514,
+        "D2": 0.4530386740331492,
+        "D3": 0.12154696132596685
+      },
+      "windows": 362,
+      "candidateOccurrences": 1703
+    }
+  },
+  "18": {
+    "roleName": "33 偏下→偏下",
+    "action": 1,
+    "actionName": "保持",
+    "windowCount": 23,
+    "comparableWindows": 1,
+    "meanD": 0,
+    "earlyMean": 0,
+    "lateMean": null,
+    "d": {
+      "total": 23,
+      "D0": 10,
+      "D1": 12,
+      "D2": 1,
+      "D3": 0,
+      "prop": {
+        "D0": 0.43478260869565216,
+        "D1": 0.5217391304347826,
+        "D2": 0.043478260869565216,
+        "D3": 0
+      },
+      "windows": 23,
+      "candidateOccurrences": 41
+    }
+  },
+  "21": {
+    "roleName": "41 冷→偏上",
+    "action": 5,
+    "actionName": "跨档",
+    "windowCount": 16,
+    "comparableWindows": 1,
+    "meanD": 0,
+    "earlyMean": 0,
+    "lateMean": null,
+    "d": {
+      "total": 16,
+      "D0": 8,
+      "D1": 7,
+      "D2": 1,
+      "D3": 0,
+      "prop": {
+        "D0": 0.5,
+        "D1": 0.4375,
+        "D2": 0.0625,
+        "D3": 0
+      },
+      "windows": 16,
+      "candidateOccurrences": 28
+    }
+  },
+  "23": {
+    "roleName": "43 冷→偏下",
+    "action": 4,
+    "actionName": "退档",
+    "windowCount": 705,
+    "comparableWindows": 147,
+    "meanD": -0.003034229564841811,
+    "earlyMean": -0.02324263038548752,
+    "lateMean": 0.01533704390847248,
+    "d": {
+      "total": 705,
+      "D0": 30,
+      "D1": 528,
+      "D2": 100,
+      "D3": 47,
+      "prop": {
+        "D0": 0.0425531914893617,
+        "D1": 0.7489361702127659,
+        "D2": 0.14184397163120568,
+        "D3": 0.06666666666666667
+      },
+      "windows": 705,
+      "candidateOccurrences": 2929
+    }
+  },
+  "24": {
+    "roleName": "44 冷→冷",
+    "action": 1,
+    "actionName": "保持",
+    "windowCount": 316,
+    "comparableWindows": 147,
+    "meanD": -0.024030882194147497,
+    "earlyMean": -0.008775510204081627,
+    "lateMean": -0.03789940218511647,
+    "d": {
+      "total": 316,
+      "D0": 14,
+      "D1": 155,
+      "D2": 118,
+      "D3": 29,
+      "prop": {
+        "D0": 0.04430379746835443,
+        "D1": 0.49050632911392406,
+        "D2": 0.37341772151898733,
+        "D3": 0.09177215189873418
+      },
+      "windows": 316,
+      "candidateOccurrences": 1253
+    }
+  }
+}

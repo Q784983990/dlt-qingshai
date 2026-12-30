@@ -1,0 +1,11 @@
+{
+  "study": "R07",
+  "entry": [],
+  "before": "b496c5efda0906b0a644c1b6eca818e3dbc1e8cf11f68e95eb6491e9398200f3",
+  "node": "v24.16.0",
+  "exit": null,
+  "tests": null,
+  "restore": null,
+  "final": "b496c5efda0906b0a644c1b6eca818e3dbc1e8cf11f68e95eb6491e9398200f3",
+  "state": "无独立验收入口，仅档案核验"
+}

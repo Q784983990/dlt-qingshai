@@ -1,0 +1,33 @@
+{
+  "R22": "PASS",
+  "scope": "索引与审计完整性。历史验收未全部通过。",
+  "historical": {
+    "studies": 36,
+    "files": 634,
+    "archives": 20,
+    "verified": 23,
+    "failed": [
+      "R11",
+      "R11-A",
+      "R11-A.1"
+    ],
+    "archiveOnly": 10
+  },
+  "tests": 24,
+  "blocked": 24,
+  "normal": 0,
+  "restored": 0,
+  "restorePasses": 24,
+  "hashes": {
+    "R22_复现审计.json": "f42c80bde823c1d8fce65b8756301bdc72078a771718b2dc4d761f2261712a05",
+    "R22_异常注入程序.js": "2a42c33707acabfe7bc4cac2088ddd1029e794460270d92cae17dfe43c3a092e",
+    "R22_异常注入结果.json": "f4ed436312d7033fa8222cc7731d3aa59cf14a16e5b0ee8634cdd31063c3973b",
+    "R22_旧包核对.json": "233dd4ae17f87785c38fe15a8e9392c10a39d536a3928eb9dcff86fff7aeac83",
+    "R22_最终执行手册.md": "71e5cdcb1d0b5d6cdeac21ea95956235e04a88c5de9b90f49a1c3c69ab18628f",
+    "R22_标准登记与复盘模板.json": "602aa53f8b4c9d98cf3bee7bed27af6cb21960dff9a3a7c999836ff3de81012d",
+    "R22_独立验收程序.js": "d7e4f8df327af797a9637e0f46fe99ddd93733c144b73d9f9c33672e84ac62b5",
+    "R22_研究总索引.json": "ef2ac7629461b3789dc07958b7447af7c159568f67f602ef47668ce39802fc18",
+    "R22_研究计划.json": "4abfec21547221e643dda6e25d7a8ac5d8985a86bc288bccda858e51ea7d1dda",
+    "R22_终验.js": "d190b95c98f65a6ce2db925fa549f25df60be47d98bfeb57bbc63bcdc3aab7dd"
+  }
+}

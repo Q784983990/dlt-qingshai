@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its models in your research, please cite it as below."
+title: "Qingshai: Frozen Models for Super Lotto Front-9, Back-4 and Joint Combinatorics"
+type: software
+authors:
+  - name: "Q784983990"
+version: 1.0.0
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/Q784983990/dlt-qingshai"
+keywords:
+  - lottery
+  - combinatorics
+  - statistics
+  - reproducible-research
+  - negative-results
+abstract: >-
+  An open, reproducible research codebase for the Chinese Super Lotto
+  (front 5 of 35, back 2 of 12): a 33-draw rolling window, five frequency
+  tiers, whole-group substitution actions, structure and path selection,
+  coverage-optimized 9-number pools, a structural coverage rule for
+  4-number back pools, a uniform random reference, and the joint 18-cell
+  combinatorial matrix. Research only; no validated predictive advantage
+  was found.

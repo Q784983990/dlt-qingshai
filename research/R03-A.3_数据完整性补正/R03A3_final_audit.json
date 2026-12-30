@@ -1,0 +1,240 @@
+{
+  "overallPassed": true,
+  "normalPassed": true,
+  "tests": [
+    {
+      "name": "T01 修改D实际角色编号",
+      "changed": true,
+      "expectedCode": "ERR_D_R02A",
+      "actualCode": "ERR_D_R02A",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "D 与 R02A 不一致"
+    },
+    {
+      "name": "T02 修改D可承担角色编号",
+      "changed": true,
+      "expectedCode": "ERR_D_ROLES",
+      "actualCode": "ERR_D_ROLES",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "D 角色不一致"
+    },
+    {
+      "name": "T03 修改D池内同角色号码",
+      "changed": true,
+      "expectedCode": "ERR_D_POOL_ROLE",
+      "actualCode": "ERR_D_POOL_ROLE",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "D 池内同角色不一致"
+    },
+    {
+      "name": "T04 重复逐期基准记录",
+      "changed": true,
+      "expectedCode": "ERR_DUP_KEY",
+      "actualCode": "ERR_DUP_KEY",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "重复逐期基准 17012|M0"
+    },
+    {
+      "name": "T05 清空某一期U0",
+      "changed": true,
+      "expectedCode": "ERR_U0",
+      "actualCode": "ERR_U0",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "U0错误 17012"
+    },
+    {
+      "name": "T06 修改参与次数",
+      "changed": true,
+      "expectedCode": "ERR_PART_SUM",
+      "actualCode": "ERR_PART_SUM",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "参与次数和失败 17012"
+    },
+    {
+      "name": "T07 修改参与比例",
+      "changed": true,
+      "expectedCode": "ERR_PART_RATIO",
+      "actualCode": "ERR_PART_RATIO",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "参与比例失败 17012"
+    },
+    {
+      "name": "T08 修改J3候补号码",
+      "changed": true,
+      "expectedCode": "ERR_J",
+      "actualCode": "ERR_J",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "J包含失败 17012 M0"
+    },
+    {
+      "name": "T09 修改R03参考实际次数",
+      "changed": true,
+      "expectedCode": "ERR_42",
+      "actualCode": "ERR_42",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "42组不一致 M0|all|E3"
+    },
+    {
+      "name": "T10 修改R03参考比例ratio",
+      "changed": true,
+      "expectedCode": "ERR_42",
+      "actualCode": "ERR_42",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "42组不一致 M0|all|E3"
+    },
+    {
+      "name": "T11 修改原始联动J3布尔值",
+      "changed": true,
+      "expectedCode": "ERR_J_JOINT",
+      "actualCode": "ERR_J_JOINT",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "J与原始补全不一致"
+    },
+    {
+      "name": "T12 修改输入摘要校验值",
+      "changed": true,
+      "expectedCode": "ERR_FINGERPRINT",
+      "actualCode": "ERR_FINGERPRINT",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "npy 指纹不一致 issue.npy"
+    },
+    {
+      "name": "T13 删除1条D类角色记录",
+      "changed": true,
+      "expectedCode": "ERR_D_SET",
+      "actualCode": "ERR_D_SET",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "D 记录缺失 26128 M0"
+    },
+    {
+      "name": "T14 删除17012期M0候补03的原始补全记录",
+      "changed": true,
+      "expectedCode": "ERR_JOINT_SET",
+      "actualCode": "ERR_JOINT_SET",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "原始补全数量/去重错误"
+    },
+    {
+      "name": "T15 删除M0全部时段J3的ratio字段",
+      "changed": true,
+      "expectedCode": "ERR_42_FIELD",
+      "actualCode": "ERR_42_FIELD",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "42字段缺失 M0|all|J3.ratio"
+    },
+    {
+      "name": "T16 添加1条重复的原始补全记录",
+      "changed": true,
+      "expectedCode": "ERR_JOINT_DUP",
+      "actualCode": "ERR_JOINT_DUP",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "原始补全重复 17012|M0|2"
+    },
+    {
+      "name": "T17 删除1条D并复制另一条保持总数10",
+      "changed": true,
+      "expectedCode": "ERR_D_DUP",
+      "actualCode": "ERR_D_DUP",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "D 记录重复 17039|M0|14"
+    },
+    {
+      "name": "T18 删除1条补全并复制另一条保持总数1222",
+      "changed": true,
+      "expectedCode": "ERR_JOINT_DUP",
+      "actualCode": "ERR_JOINT_DUP",
+      "caught": true,
+      "passed": true,
+      "errorMessage": "原始补全重复 17012|M0|3"
+    }
+  ],
+  "environment": {
+    "node": "v24.16.0",
+    "platform": "win32",
+    "built": "2026-12-27T09:15:33.429Z"
+  },
+  "fingerprints": {
+    "npz": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+    "npy": {
+      "issue.npy": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+      "ptr.npy": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+      "nums.npy": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+      "role.npy": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+      "pos.npy": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+      "band.npy": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+      "structure.npy": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+      "path.npy": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1"
+    }
+  },
+  "npzVer": {
+    "npzSha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+    "entries": [
+      {
+        "name": "issue.npy",
+        "sha256": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+        "fileSha256": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+        "identical": true
+      },
+      {
+        "name": "ptr.npy",
+        "sha256": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+        "fileSha256": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+        "identical": true
+      },
+      {
+        "name": "nums.npy",
+        "sha256": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+        "fileSha256": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+        "identical": true
+      },
+      {
+        "name": "role.npy",
+        "sha256": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+        "fileSha256": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+        "identical": true
+      },
+      {
+        "name": "pos.npy",
+        "sha256": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+        "fileSha256": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+        "identical": true
+      },
+      {
+        "name": "band.npy",
+        "sha256": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+        "fileSha256": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+        "identical": true
+      },
+      {
+        "name": "structure.npy",
+        "sha256": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+        "fileSha256": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+        "identical": true
+      },
+      {
+        "name": "path.npy",
+        "sha256": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1",
+        "fileSha256": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1",
+        "identical": true
+      }
+    ],
+    "allIdentical": true
+  }
+}

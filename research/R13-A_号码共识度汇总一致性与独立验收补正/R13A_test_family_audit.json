@@ -1,0 +1,586 @@
+{
+  "expected": 115,
+  "actual": 115,
+  "unique": 115,
+  "missing": [],
+  "nondecreasing": true,
+  "sources": "3 × (32 block + 7 sim) − 2 primary",
+  "idsAndValues": [
+    {
+      "id": "all.block.missGap",
+      "p": 0.00009999000099990002,
+      "holm": 0.011498850114988501
+    },
+    {
+      "id": "early.block.missGap",
+      "p": 0.00009999000099990002,
+      "holm": 0.011498850114988501
+    },
+    {
+      "id": "late.block.missGap",
+      "p": 0.00009999000099990002,
+      "holm": 0.011498850114988501
+    },
+    {
+      "id": "early.block.condS5",
+      "p": 0.00011241007194244605,
+      "holm": 0.012589928057553958
+    },
+    {
+      "id": "late.block.B",
+      "p": 0.0026997300269973002,
+      "holm": 0.2996700329967003
+    },
+    {
+      "id": "late.block.C6",
+      "p": 0.0026997300269973002,
+      "holm": 0.2996700329967003
+    },
+    {
+      "id": "late.sim.B",
+      "p": 0.0029399853000734995,
+      "holm": 0.32045839770801143
+    },
+    {
+      "id": "all.sim.B",
+      "p": 0.0033699831500842497,
+      "holm": 0.363958180209099
+    },
+    {
+      "id": "all.block.B",
+      "p": 0.0035996400359964,
+      "holm": 0.3851614838516148
+    },
+    {
+      "id": "all.block.pairL1",
+      "p": 0.0044995500449955,
+      "holm": 0.476952304769523
+    },
+    {
+      "id": "late.sim.D",
+      "p": 0.005574972125139375,
+      "holm": 0.5853720731396344
+    },
+    {
+      "id": "late.sim.S4",
+      "p": 0.005794971025144874,
+      "holm": 0.602676986615067
+    },
+    {
+      "id": "late.block.pairL1",
+      "p": 0.0059994000599940004,
+      "holm": 0.617938206179382
+    },
+    {
+      "id": "late.block.R_opportunity4",
+      "p": 0.006799320067993201,
+      "holm": 0.6935306469353064
+    },
+    {
+      "id": "all.block.C6",
+      "p": 0.0072992700729927005,
+      "holm": 0.7372262773722628
+    },
+    {
+      "id": "all.block.R_density5",
+      "p": 0.008899110088991101,
+      "holm": 0.8899110088991101
+    },
+    {
+      "id": "late.block.R_frontier4",
+      "p": 0.0105989401059894,
+      "holm": 1
+    },
+    {
+      "id": "early.block.R_frontier5",
+      "p": 0.0112988701129887,
+      "holm": 1
+    },
+    {
+      "id": "early.block.rest5",
+      "p": 0.013098690130986902,
+      "holm": 1
+    },
+    {
+      "id": "late.block.condS4",
+      "p": 0.013598640135986401,
+      "holm": 1
+    },
+    {
+      "id": "all.sim.density4",
+      "p": 0.015264923675381624,
+      "holm": 1
+    },
+    {
+      "id": "late.block.pairL4",
+      "p": 0.015798420157984203,
+      "holm": 1
+    },
+    {
+      "id": "late.block.D",
+      "p": 0.017198280171982803,
+      "holm": 1
+    },
+    {
+      "id": "late.block.linear4",
+      "p": 0.017198280171982803,
+      "holm": 1
+    },
+    {
+      "id": "late.block.linear5",
+      "p": 0.017198280171982803,
+      "holm": 1
+    },
+    {
+      "id": "late.block.pairL2",
+      "p": 0.018198180181981802,
+      "holm": 1
+    },
+    {
+      "id": "all.sim.S4",
+      "p": 0.019239903800480997,
+      "holm": 1
+    },
+    {
+      "id": "all.block.pairL4",
+      "p": 0.021497850214978503,
+      "holm": 1
+    },
+    {
+      "id": "all.block.C1",
+      "p": 0.023997600239976002,
+      "holm": 1
+    },
+    {
+      "id": "late.block.C5",
+      "p": 0.025697430256974303,
+      "holm": 1
+    },
+    {
+      "id": "late.block.condLin4",
+      "p": 0.026297370262973702,
+      "holm": 1
+    },
+    {
+      "id": "early.block.condRest4",
+      "p": 0.027297270272972702,
+      "holm": 1
+    },
+    {
+      "id": "late.block.rest4",
+      "p": 0.0331966803319668,
+      "holm": 1
+    },
+    {
+      "id": "late.block.R_density5",
+      "p": 0.039196080391960805,
+      "holm": 1
+    },
+    {
+      "id": "all.block.R_frontier4",
+      "p": 0.041695830416958304,
+      "holm": 1
+    },
+    {
+      "id": "late.sim.density4",
+      "p": 0.050879745601271995,
+      "holm": 1
+    },
+    {
+      "id": "all.block.condS4",
+      "p": 0.051394860513948606,
+      "holm": 1
+    },
+    {
+      "id": "all.block.pairL2",
+      "p": 0.058194180581941805,
+      "holm": 1
+    },
+    {
+      "id": "all.block.R_density4",
+      "p": 0.0674932506749325,
+      "holm": 1
+    },
+    {
+      "id": "all.block.condRest5",
+      "p": 0.06939306069393061,
+      "holm": 1
+    },
+    {
+      "id": "early.block.C1",
+      "p": 0.07439256074392561,
+      "holm": 1
+    },
+    {
+      "id": "all.block.linear4",
+      "p": 0.08459154084591541,
+      "holm": 1
+    },
+    {
+      "id": "all.block.linear5",
+      "p": 0.08459154084591541,
+      "holm": 1
+    },
+    {
+      "id": "all.block.condLin4",
+      "p": 0.09199080091990801,
+      "holm": 1
+    },
+    {
+      "id": "all.block.pairL3",
+      "p": 0.09629037096290372,
+      "holm": 1
+    },
+    {
+      "id": "all.block.rest4",
+      "p": 0.09679032096790322,
+      "holm": 1
+    },
+    {
+      "id": "early.block.C0",
+      "p": 0.10218978102189781,
+      "holm": 1
+    },
+    {
+      "id": "early.block.A",
+      "p": 0.10378962103789621,
+      "holm": 1
+    },
+    {
+      "id": "late.block.pairL3",
+      "p": 0.104989501049895,
+      "holm": 1
+    },
+    {
+      "id": "early.block.C3",
+      "p": 0.11598840115988401,
+      "holm": 1
+    },
+    {
+      "id": "early.block.R_opportunity4",
+      "p": 0.1257874212578742,
+      "holm": 1
+    },
+    {
+      "id": "late.sim.G41",
+      "p": 0.12785936070319648,
+      "holm": 1
+    },
+    {
+      "id": "late.block.C1",
+      "p": 0.13008699130086993,
+      "holm": 1
+    },
+    {
+      "id": "late.block.R_density4",
+      "p": 0.13658634136586342,
+      "holm": 1
+    },
+    {
+      "id": "early.sim.density4",
+      "p": 0.14304428477857611,
+      "holm": 1
+    },
+    {
+      "id": "all.block.C3",
+      "p": 0.15948405159484053,
+      "holm": 1
+    },
+    {
+      "id": "all.block.rest5",
+      "p": 0.1695830416958304,
+      "holm": 1
+    },
+    {
+      "id": "late.block.missDelta",
+      "p": 0.20407959204079593,
+      "holm": 1
+    },
+    {
+      "id": "early.block.condRest5",
+      "p": 0.21487851214878512,
+      "holm": 1
+    },
+    {
+      "id": "early.block.condLin5",
+      "p": 0.2318768123187681,
+      "holm": 1
+    },
+    {
+      "id": "early.block.R_density5",
+      "p": 0.2323767623237676,
+      "holm": 1
+    },
+    {
+      "id": "all.block.condRest4",
+      "p": 0.23317668233176683,
+      "holm": 1
+    },
+    {
+      "id": "late.block.C4",
+      "p": 0.23737626237376264,
+      "holm": 1
+    },
+    {
+      "id": "early.sim.B",
+      "p": 0.24026379868100659,
+      "holm": 1
+    },
+    {
+      "id": "all.block.R_opportunity4",
+      "p": 0.24137586241375864,
+      "holm": 1
+    },
+    {
+      "id": "all.sim.density5",
+      "p": 0.25409372953135234,
+      "holm": 1
+    },
+    {
+      "id": "early.block.C5",
+      "p": 0.2592740725927407,
+      "holm": 1
+    },
+    {
+      "id": "early.block.B",
+      "p": 0.25997400259974,
+      "holm": 1
+    },
+    {
+      "id": "early.block.R_density4",
+      "p": 0.2646735326467353,
+      "holm": 1
+    },
+    {
+      "id": "early.sim.S5",
+      "p": 0.2657486712566437,
+      "holm": 1
+    },
+    {
+      "id": "early.block.pairL1",
+      "p": 0.26917308269173085,
+      "holm": 1
+    },
+    {
+      "id": "early.block.missDelta",
+      "p": 0.293970602939706,
+      "holm": 1
+    },
+    {
+      "id": "early.sim.G41",
+      "p": 0.31186844065779673,
+      "holm": 1
+    },
+    {
+      "id": "all.block.C4",
+      "p": 0.33626637336266374,
+      "holm": 1
+    },
+    {
+      "id": "late.block.condRest5",
+      "p": 0.34136586341365865,
+      "holm": 1
+    },
+    {
+      "id": "late.block.condLin5",
+      "p": 0.36176382361763826,
+      "holm": 1
+    },
+    {
+      "id": "late.sim.density5",
+      "p": 0.36429817850910745,
+      "holm": 1
+    },
+    {
+      "id": "late.block.A",
+      "p": 0.37566243375662434,
+      "holm": 1
+    },
+    {
+      "id": "early.block.C6",
+      "p": 0.3828617138286171,
+      "holm": 1
+    },
+    {
+      "id": "early.block.pairL4",
+      "p": 0.40785921407859216,
+      "holm": 1
+    },
+    {
+      "id": "late.block.C0",
+      "p": 0.42245775422457754,
+      "holm": 1
+    },
+    {
+      "id": "late.block.R_opportunity5",
+      "p": 0.42455754424557546,
+      "holm": 1
+    },
+    {
+      "id": "all.block.C5",
+      "p": 0.46355364463553644,
+      "holm": 1
+    },
+    {
+      "id": "all.block.R_frontier5",
+      "p": 0.4694530546945305,
+      "holm": 1
+    },
+    {
+      "id": "late.block.C2",
+      "p": 0.47165283471652836,
+      "holm": 1
+    },
+    {
+      "id": "early.block.R_opportunity5",
+      "p": 0.48525147485251474,
+      "holm": 1
+    },
+    {
+      "id": "early.block.pairL3",
+      "p": 0.48775122487751227,
+      "holm": 1
+    },
+    {
+      "id": "all.sim.G41",
+      "p": 0.4995425022874886,
+      "holm": 1
+    },
+    {
+      "id": "all.block.C2",
+      "p": 0.5225477452254774,
+      "holm": 1
+    },
+    {
+      "id": "late.block.condS5",
+      "p": 0.5383352150261727,
+      "holm": 1
+    },
+    {
+      "id": "all.block.missDelta",
+      "p": 0.5462453754624538,
+      "holm": 1
+    },
+    {
+      "id": "late.sim.S5",
+      "p": 0.598602006989965,
+      "holm": 1
+    },
+    {
+      "id": "late.block.condRest4",
+      "p": 0.6148385161483851,
+      "holm": 1
+    },
+    {
+      "id": "all.block.R_opportunity5",
+      "p": 0.6220377962203779,
+      "holm": 1
+    },
+    {
+      "id": "early.sim.density5",
+      "p": 0.644841775791121,
+      "holm": 1
+    },
+    {
+      "id": "all.block.condLin5",
+      "p": 0.6459354064593541,
+      "holm": 1
+    },
+    {
+      "id": "late.block.C3",
+      "p": 0.6601339866013398,
+      "holm": 1
+    },
+    {
+      "id": "early.block.pairL2",
+      "p": 0.6905309469053095,
+      "holm": 1
+    },
+    {
+      "id": "all.block.C0",
+      "p": 0.7193280671932807,
+      "holm": 1
+    },
+    {
+      "id": "late.block.rest5",
+      "p": 0.754024597540246,
+      "holm": 1
+    },
+    {
+      "id": "all.block.A",
+      "p": 0.8007199280071993,
+      "holm": 1
+    },
+    {
+      "id": "early.block.C4",
+      "p": 0.817918208179182,
+      "holm": 1
+    },
+    {
+      "id": "early.sim.S4",
+      "p": 0.8301708491457542,
+      "holm": 1
+    },
+    {
+      "id": "late.block.R_frontier5",
+      "p": 0.8421157884211579,
+      "holm": 1
+    },
+    {
+      "id": "early.block.condS4",
+      "p": 0.8541145885411459,
+      "holm": 1
+    },
+    {
+      "id": "early.block.C2",
+      "p": 0.8634136586341365,
+      "holm": 1
+    },
+    {
+      "id": "all.block.condS5",
+      "p": 0.880561122244489,
+      "holm": 1
+    },
+    {
+      "id": "all.sim.S5",
+      "p": 0.8935655321723391,
+      "holm": 1
+    },
+    {
+      "id": "early.block.rest4",
+      "p": 0.9022097790220978,
+      "holm": 1
+    },
+    {
+      "id": "early.block.D",
+      "p": 0.926907309269073,
+      "holm": 1
+    },
+    {
+      "id": "early.block.linear4",
+      "p": 0.926907309269073,
+      "holm": 1
+    },
+    {
+      "id": "early.block.linear5",
+      "p": 0.926907309269073,
+      "holm": 1
+    },
+    {
+      "id": "early.sim.D",
+      "p": 0.9271253643731782,
+      "holm": 1
+    },
+    {
+      "id": "early.block.R_frontier4",
+      "p": 0.9397060293970603,
+      "holm": 1
+    },
+    {
+      "id": "early.block.condLin4",
+      "p": 0.9691030896910309,
+      "holm": 1
+    }
+  ],
+  "pass": true
+}

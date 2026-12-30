@@ -1,0 +1,68 @@
+{
+  "M0": {
+    "nRecords": 25,
+    "actualLAbove": 0,
+    "actualLEqual": 2,
+    "actualLBelow": 23,
+    "actualSAbove": 0,
+    "actualSEqual": 6,
+    "actualSBelow": 19,
+    "actionChangedInF": {
+      "total": 22,
+      "records": 125,
+      "distribution": [
+        103,
+        22,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "roleChangedInF": {
+      "total": 22,
+      "records": 125,
+      "distribution": [
+        103,
+        22,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "M2": {
+    "nRecords": 22,
+    "actualLAbove": 0,
+    "actualLEqual": 1,
+    "actualLBelow": 21,
+    "actualSAbove": 0,
+    "actualSEqual": 6,
+    "actualSBelow": 16,
+    "actionChangedInF": {
+      "total": 18,
+      "records": 110,
+      "distribution": [
+        92,
+        18,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "roleChangedInF": {
+      "total": 18,
+      "records": 110,
+      "distribution": [
+        92,
+        18,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

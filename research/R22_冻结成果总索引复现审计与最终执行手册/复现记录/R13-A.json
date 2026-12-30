@@ -1,0 +1,29 @@
+{
+  "study": "R13-A",
+  "entry": [
+    "R13A_verify.js"
+  ],
+  "before": "72fd86b4ef287b8800bed27b5fd82b6af4fec2a0fb33e9e3d17049b5f96e8ebf",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R13A_verify.js",
+      "exit": 0,
+      "stdout": "f0557f29d460ac9708f4909bd8593ae2a5f4f8260318df2a6d39a41231b1ef0f",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 34,
+  "restore": 0,
+  "final": "210473c0cb0aea05b70f7718da43e40ab214a5629a09d1149e96c74d1cbf0b03",
+  "changed": [
+    "R13A_change_log.json",
+    "R13A_final_audit.json",
+    "R13A_input_audit.json"
+  ],
+  "failedCases": [],
+  "finalAudit": "620c616a48db21b3781166167bffe4c83c50418ed26469baf3510f1c5ea3cd7b",
+  "state": "PASS"
+}

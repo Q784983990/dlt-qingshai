@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "time": "2026-12-29T04:48:37.696Z",
+  "node": "v24.16.0",
+  "os": [
+    "win32",
+    "10.0.26300",
+    "x64"
+  ],
+  "originalExit": 0,
+  "copyExit": 0,
+  "restoredExit": 0,
+  "tests": 26,
+  "intercepted": 26,
+  "failed": 0,
+  "orbitAudit": {
+    "completeVectors": 877,
+    "exhaustivePools": 54590,
+    "largeVectors": 3069,
+    "randomPools": 9207
+  },
+  "files": {
+    "R15_block_bootstrap.json": {
+      "expected": "465b375ceb56a353cbd17aeffd0f79225e1af097fbed0c9653f2c2524f793030",
+      "actual": "465b375ceb56a353cbd17aeffd0f79225e1af097fbed0c9653f2c2524f793030"
+    },
+    "R15_conditional_reference.json": {
+      "expected": "ac60a9046de0e7fce63a94aaceb162c56f31fb301e3edc1f3153ca14d8472546",
+      "actual": "ac60a9046de0e7fce63a94aaceb162c56f31fb301e3edc1f3153ca14d8472546"
+    },
+    "R15_decomposition.json": {
+      "expected": "2631310be315bb2fd14843e2114a3bfe81596d560ba0a5afc3350f7e4d03a2aa",
+      "actual": "2631310be315bb2fd14843e2114a3bfe81596d560ba0a5afc3350f7e4d03a2aa"
+    },
+    "R15_eq5_cases.jsonl": {
+      "expected": "0772b6a271e73551211fa0e5ce64040d38ecb354d0bf82130dd7382a6ae57505",
+      "actual": "0772b6a271e73551211fa0e5ce64040d38ecb354d0bf82130dd7382a6ae57505"
+    },
+    "R15_exploratory_tests.json": {
+      "expected": "ac5f6b4ad7870645a725955077710e71b6e26c975bc85fac746168cdbb0558c6",
+      "actual": "ac5f6b4ad7870645a725955077710e71b6e26c975bc85fac746168cdbb0558c6"
+    },
+    "R15_frontier_classes.jsonl": {
+      "expected": "c572afc9aad7680887e4aeed0174e13f997244bdb953aab665908943f6abb49d",
+      "actual": "c572afc9aad7680887e4aeed0174e13f997244bdb953aab665908943f6abb49d"
+    },
+    "R15_ge4_cases.jsonl": {
+      "expected": "0067df9935f277bd3bdc535ae355a4932f19066b20b90b6b2d12680d3c7d7b31",
+      "actual": "0067df9935f277bd3bdc535ae355a4932f19066b20b90b6b2d12680d3c7d7b31"
+    },
+    "R15_input_audit.json": {
+      "expected": "8b748b2fe2a14917385e10c3ae62eed4d287cc58d00cf3b149250067d428e6e7",
+      "actual": "8b748b2fe2a14917385e10c3ae62eed4d287cc58d00cf3b149250067d428e6e7"
+    },
+    "R15_opportunity_groups.json": {
+      "expected": "6926fa532a98b614c0eedeae7752382d751f296d509baa44709a556ad8cc44d7",
+      "actual": "6926fa532a98b614c0eedeae7752382d751f296d509baa44709a556ad8cc44d7"
+    },
+    "R15_perwindow.jsonl": {
+      "expected": "eedcdf8bc55ede493effaf61c835baa9155086ec17ce9d210821e0b37ddb4e2d",
+      "actual": "eedcdf8bc55ede493effaf61c835baa9155086ec17ce9d210821e0b37ddb4e2d"
+    },
+    "R15_pool_distributions.jsonl": {
+      "expected": "f1a7ac205bfacbf1d16112b118e9a4dcd0ef385b2bb4dbdb41759d9fc6e8df85",
+      "actual": "f1a7ac205bfacbf1d16112b118e9a4dcd0ef385b2bb4dbdb41759d9fc6e8df85"
+    },
+    "R15_reference_moments.jsonl": {
+      "expected": "81ab5ff798ce2f5d62661313b168bd973a577d379a56134021ea4f61ed03fe6d",
+      "actual": "81ab5ff798ce2f5d62661313b168bd973a577d379a56134021ea4f61ed03fe6d"
+    },
+    "R15_研究报告.md": {
+      "expected": "b1eea2e3c441d90a2e0a6a9816262aaee16536e148eda583c15bd74c4588eb0f",
+      "actual": "b1eea2e3c441d90a2e0a6a9816262aaee16536e148eda583c15bd74c4588eb0f"
+    }
+  },
+  "inputCount": 26,
+  "independent": [
+    "transposition by subset membership",
+    "direct pool occupancy and K scan",
+    "integer bivariate selection polynomial",
+    "explicit orbit checks",
+    "all conditional count margins vs exact rational counts",
+    "direct intersections and reconstructed aggregates",
+    "independent block sums and random starts",
+    "ID set and Holm"
+  ],
+  "shared": [
+    "frozen loader",
+    "simulation stream and index order replay",
+    "schema and report renderer"
+  ]
+}

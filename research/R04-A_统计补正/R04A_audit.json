@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "unique1490": true,
+    "emptyIssues": true,
+    "pathDetailsUnique": true,
+    "eachWindowOneP0P1": true,
+    "p1NotLessP0": true,
+    "sameHitSameActive": true,
+    "diffCannotBothHit": true,
+    "hyperSum1": true,
+    "pairedProbSum1": true,
+    "segmentSum": true,
+    "freeze": true
+  },
+  "freezeReconstructed": {
+    "structureHit": 138,
+    "libraryHit": 92,
+    "pathHitP0": 11
+  }
+}

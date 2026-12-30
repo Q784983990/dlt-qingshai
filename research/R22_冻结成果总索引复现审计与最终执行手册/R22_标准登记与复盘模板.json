@@ -1,0 +1,127 @@
+{
+  "version": "R22",
+  "mode": "TEMPLATE_ONLY",
+  "activated": false,
+  "conventions": {
+    "PRE": "开奖前独立封存，不得出现实开信息",
+    "POST": "开奖后单独追加并引用PRE哈希",
+    "states": [
+      "READY",
+      "NO_STRUCTURE",
+      "NO_PATH",
+      "ACTIVE_LT_9",
+      "INVALID"
+    ],
+    "tags": [
+      "ACTUAL_PRESEALED",
+      "HISTORICAL_REPLAY",
+      "THEORETICAL",
+      "CONDITIONAL_EXPECTATION",
+      "MISSING"
+    ],
+    "nullMeaning": "未填或缺失，绝非零命中",
+    "cell": "3*X+Y，须X、Y均有真实观测",
+    "jointReference": "M0×H0＝前区历史实绩＋后区条件随机期望"
+  },
+  "PRE": {
+    "issue": null,
+    "createdUTC": null,
+    "officialCutoffUTC": null,
+    "scheduledDrawUTC": null,
+    "previousHash": null,
+    "operator": null,
+    "sourceManifest": [],
+    "sourceAsOfUTC": null,
+    "windowIssues": [],
+    "removedIssue": null,
+    "model": "V8.1/P4/P0/M0",
+    "frozenFileHashes": [],
+    "front": {
+      "state": null,
+      "reason": null,
+      "frequencies": null,
+      "oldBands": null,
+      "oldPositions": null,
+      "countsP4": null,
+      "ratiosP4": null,
+      "selectedStructure": null,
+      "libraryHash": null,
+      "feasibleSignatures": null,
+      "path": null,
+      "trainingCount": null,
+      "legalCount": null,
+      "legalHash": null,
+      "active": null,
+      "searchType": null,
+      "seedHash": null,
+      "frontierSize": null,
+      "frontierHash": null,
+      "K": null,
+      "centerScore": null,
+      "pool9": null
+    },
+    "back": {
+      "rule": "H0",
+      "state": null,
+      "reason": null,
+      "source": null,
+      "version": null,
+      "entropyReceipt": null,
+      "rejections": null,
+      "index0to494": null,
+      "pool4": null
+    },
+    "budget": {
+      "pools": null,
+      "positions": null,
+      "unique": null,
+      "duplicates": null,
+      "expansionHash": null
+    }
+  },
+  "receipt": {
+    "preSHA256": null,
+    "signedUTC": null,
+    "signature": null,
+    "externalReceipt": null
+  },
+  "POST": {
+    "issue": null,
+    "preSHA256": null,
+    "previousEventHash": null,
+    "officialSource": null,
+    "publishedUTC": null,
+    "receivedUTC": null,
+    "drawHash": null,
+    "actualFront5": null,
+    "actualBack2": null,
+    "registrationValid": null,
+    "reason": null,
+    "observed": {
+      "label": null,
+      "X": null,
+      "Y": null,
+      "cell": null
+    },
+    "reference": {
+      "label": "CONDITIONAL_EXPECTATION",
+      "H0": [
+        "28/66",
+        "32/66",
+        "6/66"
+      ],
+      "joint18": null
+    },
+    "counts": {
+      "raw": null,
+      "frontValid": null,
+      "backObserved": null,
+      "commonObserved": null,
+      "missingByReason": null,
+      "observed18": null
+    },
+    "verifiedBy": null,
+    "postSHA256": null,
+    "correctionOf": null
+  }
+}

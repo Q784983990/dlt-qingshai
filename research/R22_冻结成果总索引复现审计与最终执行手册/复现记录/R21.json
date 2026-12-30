@@ -1,0 +1,24 @@
+{
+  "study": "R21",
+  "entry": [
+    "R21_终验.js"
+  ],
+  "before": "99d95d177df1998bfde071c32ff03462df4621e5e8e61e5af747c9a6c8c44ee2",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R21_终验.js",
+      "exit": 0,
+      "stdout": "ade992da8f5c7c4fc655e5d55ddf0d2fd509a52ccfdcaa932443fc6c2edb7403",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 20,
+  "restore": 0,
+  "final": "99d95d177df1998bfde071c32ff03462df4621e5e8e61e5af747c9a6c8c44ee2",
+  "changed": [],
+  "finalAudit": "487f39c8e6f59780021089a9072c09746bccaecc6b1a98e71c95df3fdf957692",
+  "state": "PASS"
+}

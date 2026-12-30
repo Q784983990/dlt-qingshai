@@ -1,0 +1,10 @@
+{
+  "pathDetails": 49900,
+  "perwindow": 1490,
+  "sample": 92,
+  "freeze": {
+    "structureHit": 138,
+    "libraryHit": 92,
+    "pathHitP0": 11
+  }
+}

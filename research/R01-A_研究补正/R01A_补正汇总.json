@@ -1,0 +1,275 @@
+{
+  "built": "2026-12-27T06:18:45.516Z",
+  "fullCover": {
+    "all": {
+      "common": 28648,
+      "onlyM0": 11604,
+      "onlyM2": 11604,
+      "m0Total": 40252,
+      "m2Total": 40252,
+      "windows": 1486,
+      "identityViolations": []
+    },
+    "changed": {
+      "common": 5588,
+      "onlyM0": 11604,
+      "onlyM2": 11604,
+      "m0Total": 17192,
+      "m2Total": 17192,
+      "windows": 642,
+      "identityViolations": []
+    },
+    "unchanged": {
+      "common": 23060,
+      "onlyM0": 0,
+      "onlyM2": 0,
+      "m0Total": 23060,
+      "m2Total": 23060,
+      "windows": 844,
+      "identityViolations": []
+    },
+    "identityCheck": {
+      "all_common_plus_onlyM0_equals_m0Total": true,
+      "all_common_plus_onlyM2_equals_m2Total": true,
+      "all_m0Total_equals_m2Total": true
+    }
+  },
+  "h4Down": [
+    {
+      "issue": "18060",
+      "m0H4": 227,
+      "m2H4": 226,
+      "delta": -1,
+      "reason": "M2 在同 K 前沿内最大化 H（平均覆盖），H4 不参与优化，故个别窗口 H4 可下降"
+    },
+    {
+      "issue": "20032",
+      "m0H4": 261,
+      "m2H4": 258,
+      "delta": -3,
+      "reason": "M2 在同 K 前沿内最大化 H（平均覆盖），H4 不参与优化，故个别窗口 H4 可下降"
+    },
+    {
+      "issue": "22070",
+      "m0H4": 206,
+      "m2H4": 200,
+      "delta": -6,
+      "reason": "M2 在同 K 前沿内最大化 H（平均覆盖），H4 不参与优化，故个别窗口 H4 可下降"
+    },
+    {
+      "issue": "24022",
+      "m0H4": 122,
+      "m2H4": 108,
+      "delta": -14,
+      "reason": "M2 在同 K 前沿内最大化 H（平均覆盖），H4 不参与优化，故个别窗口 H4 可下降"
+    }
+  ],
+  "bootstrap": {
+    "allValid": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 1479,
+        "max": 1490,
+        "mean": 1486.9122
+      },
+      "meanDiffCI": [
+        -0.027535258562793822,
+        0.016150740242261104
+      ],
+      "p3DiffCI": [
+        -0.005369127516778523,
+        0.01478494623655914
+      ],
+      "p4DiffCI": [
+        -0.004710632570659489,
+        0.0020215633423180594
+      ],
+      "p5DiffCI": [
+        0,
+        0.0020134228187919465
+      ]
+    },
+    "earlyValid": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 740,
+        "max": 740,
+        "mean": 740
+      },
+      "meanDiffCI": [
+        -0.05540540540540541,
+        0.006756756756756757
+      ],
+      "p3DiffCI": [
+        -0.006756756756756757,
+        0.01891891891891892
+      ],
+      "p4DiffCI": [
+        -0.008108108108108109,
+        0
+      ],
+      "p5DiffCI": [
+        0,
+        0
+      ]
+    },
+    "lateValid": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 746,
+        "max": 746,
+        "mean": 746
+      },
+      "meanDiffCI": [
+        -0.01876675603217158,
+        0.03753351206434316
+      ],
+      "p3DiffCI": [
+        -0.012064343163538873,
+        0.01876675603217158
+      ],
+      "p4DiffCI": [
+        -0.005361930294906166,
+        0.006702412868632708
+      ],
+      "p5DiffCI": [
+        0,
+        0.002680965147453083
+      ]
+    },
+    "changedWindows": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 550,
+        "max": 721,
+        "mean": 642.7115
+      },
+      "meanDiffCI": [
+        -0.06200317965023847,
+        0.03864734299516908
+      ],
+      "p3DiffCI": [
+        -0.01171303074670571,
+        0.03414634146341464
+      ],
+      "p4DiffCI": [
+        -0.010903426791277258,
+        0.005008347245409015
+      ],
+      "p5DiffCI": [
+        0,
+        0.004225352112676056
+      ]
+    }
+  },
+  "descriptive": {
+    "allValid": {
+      "n": 1486,
+      "meanDiff": -0.005383580080753701,
+      "ge3": {
+        "o": 163,
+        "n": 170,
+        "diff": 7
+      },
+      "ge4": {
+        "o": 25,
+        "n": 23,
+        "diff": -2
+      },
+      "five": {
+        "o": 0,
+        "n": 1,
+        "diff": 1
+      }
+    },
+    "earlyValid": {
+      "n": 740,
+      "meanDiff": -0.021621621621621623,
+      "ge3": {
+        "o": 65,
+        "n": 69,
+        "diff": 4
+      },
+      "ge4": {
+        "o": 12,
+        "n": 9,
+        "diff": -3
+      },
+      "five": {
+        "o": 0,
+        "n": 0,
+        "diff": 0
+      }
+    },
+    "lateValid": {
+      "n": 746,
+      "meanDiff": 0.010723860589812333,
+      "ge3": {
+        "o": 98,
+        "n": 101,
+        "diff": 3
+      },
+      "ge4": {
+        "o": 13,
+        "n": 14,
+        "diff": 1
+      },
+      "five": {
+        "o": 0,
+        "n": 1,
+        "diff": 1
+      }
+    },
+    "changedWindows": {
+      "n": 642,
+      "meanDiff": -0.012461059190031152,
+      "ge3": {
+        "o": 58,
+        "n": 65,
+        "diff": 7
+      },
+      "ge4": {
+        "o": 8,
+        "n": 6,
+        "diff": -2
+      },
+      "five": {
+        "o": 0,
+        "n": 1,
+        "diff": 1
+      }
+    },
+    "eleven": {
+      "n": 11,
+      "meanDiff": -0.18181818181818182,
+      "ge3": {
+        "o": 9,
+        "n": 8,
+        "diff": -1
+      },
+      "ge4": {
+        "o": 2,
+        "n": 1,
+        "diff": -1
+      },
+      "five": {
+        "o": 0,
+        "n": 0,
+        "diff": 0
+      }
+    }
+  },
+  "npzVerification": null
+}

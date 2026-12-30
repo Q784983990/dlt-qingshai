@@ -1,0 +1,11 @@
+{
+  "main": {
+    "oldAll": 0.0027325877976884187,
+    "newAll": -0.0025406990136128777,
+    "changedWindows": 1337,
+    "posToNeg": 67,
+    "negToPos": 71,
+    "zeroToNonzero": 58,
+    "nonzeroToZero": 11
+  }
+}

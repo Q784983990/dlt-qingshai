@@ -1,0 +1,11 @@
+{
+ "primary":["all.uniform.within","all.fixed.within"],
+ "segments":["all","early","late"],
+ "uniform":["within","between","fullWithin"],
+ "fixed":["within","fullWithin"],
+ "block":["L4E","L4N","K1","K2","K3"],
+ "family":"All listed segment x method x metric combinations except primary. Degenerate and absent rows stay in Holm family at p=1 (descriptive).",
+ "seed":20261229,"RNG":"mulberry32","reps":200000,"blockLength":33,"blockReps":10000,
+ "direction":"two-sided absolute centered deviation, add one correction",
+ "deltaUpper":[0,0.1,0.25,0.5,0.75,1]
+}

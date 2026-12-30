@@ -1,0 +1,89 @@
+{
+  "hashes": [
+    {
+      "file": "DLT-V8.1-ChatGPT研究交接版/data/review_v8/P4_inputs.npz",
+      "sha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+      "expected": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+      "match": true
+    },
+    {
+      "file": "DLT-V8.1-ChatGPT研究交接版/data/review_v8/replay.jsonl",
+      "sha256": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db",
+      "expected": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db",
+      "match": true
+    },
+    {
+      "file": "DLT-V8.1-ChatGPT研究交接版/data/review_v8/frozen.json",
+      "sha256": "3a63795603d5f2f829ba526114294f6a237833303301abba8542bc44349e10fb",
+      "expected": "3a63795603d5f2f829ba526114294f6a237833303301abba8542bc44349e10fb",
+      "match": true
+    },
+    {
+      "file": "DLT-V8.1-ChatGPT研究交接版/data/review_v8/original/records.jsonl",
+      "sha256": "d433dab42bd9a31aea6837d5236e6b566bae7e3587a8a74b13ca3026c29954a8",
+      "expected": "d433dab42bd9a31aea6837d5236e6b566bae7e3587a8a74b13ca3026c29954a8",
+      "match": true
+    },
+    {
+      "file": "R01_平均覆盖对照研究/R01_perwindow.jsonl",
+      "sha256": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b",
+      "expected": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b",
+      "match": true
+    },
+    {
+      "file": "R10_第4位九码决胜与实际命中研究/R10_frontier_reproduction.jsonl",
+      "sha256": "72805a05ab56777b1fc1b1b2bf2e836aa084ce0df347ad77f2dc719730fe434e",
+      "expected": "72805a05ab56777b1fc1b1b2bf2e836aa084ce0df347ad77f2dc719730fe434e",
+      "match": true
+    },
+    {
+      "file": "R11-A.1_分层统计与独立验收最终补正/R11A1_perwindow.jsonl",
+      "sha256": "215e66d9d7c77f1f218ce3678266b97c4343fe1024ca2fc5d1483bc7f04dba37",
+      "match": null
+    },
+    {
+      "file": "R11-A.1_分层统计与独立验收最终补正/R11A1_frontier_pool_details.jsonl",
+      "sha256": "e7285ea16a1991f37969984501fdabdecfaa0901e9708ac8636571958e5a4a35",
+      "match": null
+    },
+    {
+      "file": "R11-A.1_分层统计与独立验收最终补正/R11A1_highhit_windows.jsonl",
+      "sha256": "87f809239f09e1f48aa30e644ba007491ff22ecfbae8a3ecafb3c502656ebe01",
+      "match": null
+    }
+  ],
+  "arrays": {
+    "issue": {
+      "sha256": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+      "byteEqual": true
+    },
+    "ptr": {
+      "sha256": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+      "byteEqual": true
+    },
+    "nums": {
+      "sha256": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+      "byteEqual": true
+    },
+    "role": {
+      "sha256": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+      "byteEqual": true
+    },
+    "pos": {
+      "sha256": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+      "byteEqual": true
+    },
+    "band": {
+      "sha256": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+      "byteEqual": true
+    },
+    "structure": {
+      "sha256": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+      "byteEqual": true
+    },
+    "path": {
+      "sha256": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1",
+      "byteEqual": true
+    }
+  }
+}

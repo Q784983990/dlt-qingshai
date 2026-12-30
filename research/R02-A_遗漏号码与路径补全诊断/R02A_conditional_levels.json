@@ -1,0 +1,552 @@
+{
+  "M0": {
+    "all": {
+      "n": 25,
+      "L": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0.0115995115995116,
+          "diff": -0.0115995115995116,
+          "actualProp": 0,
+          "expectedProp": 0.000463980463980464
+        },
+        "2": {
+          "actual": 1,
+          "expected": 0.9658119658119657,
+          "diff": 0.03418803418803429,
+          "actualProp": 0.04,
+          "expectedProp": 0.03863247863247863
+        },
+        "3": {
+          "actual": 9,
+          "expected": 9.940170940170942,
+          "diff": -0.9401709401709422,
+          "actualProp": 0.36,
+          "expectedProp": 0.3976068376068377
+        },
+        "4": {
+          "actual": 13,
+          "expected": 12.897741147741149,
+          "diff": 0.10225885225885101,
+          "actualProp": 0.52,
+          "expectedProp": 0.5159096459096459
+        },
+        "5": {
+          "actual": 2,
+          "expected": 1.184676434676435,
+          "diff": 0.8153235653235651,
+          "actualProp": 0.08,
+          "expectedProp": 0.047387057387057396
+        }
+      },
+      "S": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.18528693528693527,
+          "diff": -0.18528693528693527,
+          "actualProp": 0,
+          "expectedProp": 0.007411477411477411
+        },
+        "3": {
+          "actual": 6,
+          "expected": 4.465811965811967,
+          "diff": 1.5341880341880332,
+          "actualProp": 0.24,
+          "expectedProp": 0.17863247863247866
+        },
+        "4": {
+          "actual": 15,
+          "expected": 15.151404151404154,
+          "diff": -0.15140415140415442,
+          "actualProp": 0.6,
+          "expectedProp": 0.6060561660561662
+        },
+        "5": {
+          "actual": 4,
+          "expected": 5.197496947496949,
+          "diff": -1.1974969474969486,
+          "actualProp": 0.16,
+          "expectedProp": 0.20789987789987793
+        }
+      }
+    },
+    "early": {
+      "n": 12,
+      "L": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0.004578754578754579,
+          "diff": -0.004578754578754579,
+          "actualProp": 0,
+          "expectedProp": 0.00038156288156288156
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.37576312576312576,
+          "diff": -0.37576312576312576,
+          "actualProp": 0,
+          "expectedProp": 0.03131359381359381
+        },
+        "3": {
+          "actual": 4,
+          "expected": 4.7826617826617825,
+          "diff": -0.7826617826617825,
+          "actualProp": 0.3333333333333333,
+          "expectedProp": 0.39855514855514856
+        },
+        "4": {
+          "actual": 6,
+          "expected": 6.275946275946275,
+          "diff": -0.27594627594627497,
+          "actualProp": 0.5,
+          "expectedProp": 0.5229955229955229
+        },
+        "5": {
+          "actual": 2,
+          "expected": 0.561050061050061,
+          "diff": 1.438949938949939,
+          "actualProp": 0.16666666666666666,
+          "expectedProp": 0.04675417175417176
+        }
+      },
+      "S": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.07112332112332112,
+          "diff": -0.07112332112332112,
+          "actualProp": 0,
+          "expectedProp": 0.005926943426943426
+        },
+        "3": {
+          "actual": 2,
+          "expected": 2.108974358974359,
+          "diff": -0.10897435897435903,
+          "actualProp": 0.16666666666666666,
+          "expectedProp": 0.17574786324786326
+        },
+        "4": {
+          "actual": 7,
+          "expected": 7.354090354090355,
+          "diff": -0.3540903540903546,
+          "actualProp": 0.5833333333333334,
+          "expectedProp": 0.6128408628408629
+        },
+        "5": {
+          "actual": 3,
+          "expected": 2.465811965811966,
+          "diff": 0.5341880341880341,
+          "actualProp": 0.25,
+          "expectedProp": 0.20548433048433049
+        }
+      }
+    },
+    "late": {
+      "n": 13,
+      "L": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0.007020757020757021,
+          "diff": -0.007020757020757021,
+          "actualProp": 0,
+          "expectedProp": 0.0005400582323659247
+        },
+        "2": {
+          "actual": 1,
+          "expected": 0.5900488400488401,
+          "diff": 0.40995115995115994,
+          "actualProp": 0.07692307692307693,
+          "expectedProp": 0.04538837231144924
+        },
+        "3": {
+          "actual": 5,
+          "expected": 5.157509157509157,
+          "diff": -0.15750915750915695,
+          "actualProp": 0.38461538461538464,
+          "expectedProp": 0.3967314736545505
+        },
+        "4": {
+          "actual": 7,
+          "expected": 6.621794871794871,
+          "diff": 0.37820512820512864,
+          "actualProp": 0.5384615384615384,
+          "expectedProp": 0.5093688362919132
+        },
+        "5": {
+          "actual": 0,
+          "expected": 0.6236263736263736,
+          "diff": -0.6236263736263736,
+          "actualProp": 0,
+          "expectedProp": 0.047971259509721045
+        }
+      },
+      "S": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.11416361416361416,
+          "diff": -0.11416361416361416,
+          "actualProp": 0,
+          "expectedProp": 0.008781816474124167
+        },
+        "3": {
+          "actual": 4,
+          "expected": 2.3568376068376065,
+          "diff": 1.6431623931623935,
+          "actualProp": 0.3076923076923077,
+          "expectedProp": 0.18129520052596973
+        },
+        "4": {
+          "actual": 8,
+          "expected": 7.797313797313797,
+          "diff": 0.20268620268620285,
+          "actualProp": 0.6153846153846154,
+          "expectedProp": 0.5997933690241383
+        },
+        "5": {
+          "actual": 1,
+          "expected": 2.7316849816849818,
+          "diff": -1.7316849816849818,
+          "actualProp": 0.07692307692307693,
+          "expectedProp": 0.21012961397576782
+        }
+      }
+    }
+  },
+  "M2": {
+    "all": {
+      "n": 23,
+      "L": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0.009768009768009768,
+          "diff": -0.009768009768009768,
+          "actualProp": 0,
+          "expectedProp": 0.00042469607686998993
+        },
+        "2": {
+          "actual": 1,
+          "expected": 0.8195970695970696,
+          "diff": 0.18040293040293043,
+          "actualProp": 0.043478260869565216,
+          "expectedProp": 0.03563465519987259
+        },
+        "3": {
+          "actual": 9,
+          "expected": 8.972222222222225,
+          "diff": 0.027777777777775015,
+          "actualProp": 0.391304347826087,
+          "expectedProp": 0.39009661835748805
+        },
+        "4": {
+          "actual": 12,
+          "expected": 11.894078144078144,
+          "diff": 0.10592185592185643,
+          "actualProp": 0.5217391304347826,
+          "expectedProp": 0.5171338323512237
+        },
+        "5": {
+          "actual": 1,
+          "expected": 1.3043345543345541,
+          "diff": -0.30433455433455414,
+          "actualProp": 0.043478260869565216,
+          "expectedProp": 0.05671019801454583
+        }
+      },
+      "S": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.14316239316239315,
+          "diff": -0.14316239316239315,
+          "actualProp": 0,
+          "expectedProp": 0.006224451876625789
+        },
+        "3": {
+          "actual": 7,
+          "expected": 3.9126984126984126,
+          "diff": 3.0873015873015874,
+          "actualProp": 0.30434782608695654,
+          "expectedProp": 0.17011732229123533
+        },
+        "4": {
+          "actual": 11,
+          "expected": 13.801587301587306,
+          "diff": -2.801587301587306,
+          "actualProp": 0.4782608695652174,
+          "expectedProp": 0.6000690131124916
+        },
+        "5": {
+          "actual": 5,
+          "expected": 5.142551892551892,
+          "diff": -0.14255189255189205,
+          "actualProp": 0.21739130434782608,
+          "expectedProp": 0.2235892127196475
+        }
+      }
+    },
+    "early": {
+      "n": 9,
+      "L": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0.004578754578754579,
+          "diff": -0.004578754578754579,
+          "actualProp": 0,
+          "expectedProp": 0.0005087505087505088
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.23717948717948714,
+          "diff": -0.23717948717948714,
+          "actualProp": 0,
+          "expectedProp": 0.026353276353276348
+        },
+        "3": {
+          "actual": 4,
+          "expected": 3.5735653235653237,
+          "diff": 0.42643467643467625,
+          "actualProp": 0.4444444444444444,
+          "expectedProp": 0.39706281372948043
+        },
+        "4": {
+          "actual": 4,
+          "expected": 4.794566544566544,
+          "diff": -0.7945665445665444,
+          "actualProp": 0.4444444444444444,
+          "expectedProp": 0.5327296160629493
+        },
+        "5": {
+          "actual": 1,
+          "expected": 0.39010989010989006,
+          "diff": 0.6098901098901099,
+          "actualProp": 0.1111111111111111,
+          "expectedProp": 0.04334554334554334
+        }
+      },
+      "S": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.04426129426129426,
+          "diff": -0.04426129426129426,
+          "actualProp": 0,
+          "expectedProp": 0.004917921584588251
+        },
+        "3": {
+          "actual": 2,
+          "expected": 1.5210622710622712,
+          "diff": 0.4789377289377288,
+          "actualProp": 0.2222222222222222,
+          "expectedProp": 0.16900691900691903
+        },
+        "4": {
+          "actual": 5,
+          "expected": 5.587912087912089,
+          "diff": -0.5879120879120894,
+          "actualProp": 0.5555555555555556,
+          "expectedProp": 0.620879120879121
+        },
+        "5": {
+          "actual": 2,
+          "expected": 1.8467643467643464,
+          "diff": 0.15323565323565358,
+          "actualProp": 0.2222222222222222,
+          "expectedProp": 0.20519603852937182
+        }
+      }
+    },
+    "late": {
+      "n": 14,
+      "L": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0.005189255189255189,
+          "diff": -0.005189255189255189,
+          "actualProp": 0,
+          "expectedProp": 0.0003706610849467992
+        },
+        "2": {
+          "actual": 1,
+          "expected": 0.5824175824175823,
+          "diff": 0.41758241758241765,
+          "actualProp": 0.07142857142857142,
+          "expectedProp": 0.04160125588697017
+        },
+        "3": {
+          "actual": 5,
+          "expected": 5.398656898656898,
+          "diff": -0.39865689865689813,
+          "actualProp": 0.35714285714285715,
+          "expectedProp": 0.38561834990406413
+        },
+        "4": {
+          "actual": 8,
+          "expected": 7.099511599511599,
+          "diff": 0.9004884004884008,
+          "actualProp": 0.5714285714285714,
+          "expectedProp": 0.5071079713936857
+        },
+        "5": {
+          "actual": 0,
+          "expected": 0.9142246642246642,
+          "diff": -0.9142246642246642,
+          "actualProp": 0,
+          "expectedProp": 0.06530176173033315
+        }
+      },
+      "S": {
+        "0": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "1": {
+          "actual": 0,
+          "expected": 0,
+          "diff": 0,
+          "actualProp": 0,
+          "expectedProp": 0
+        },
+        "2": {
+          "actual": 0,
+          "expected": 0.0989010989010989,
+          "diff": -0.0989010989010989,
+          "actualProp": 0,
+          "expectedProp": 0.0070643642072213495
+        },
+        "3": {
+          "actual": 5,
+          "expected": 2.391636141636141,
+          "diff": 2.608363858363859,
+          "actualProp": 0.35714285714285715,
+          "expectedProp": 0.17083115297401008
+        },
+        "4": {
+          "actual": 6,
+          "expected": 8.213675213675215,
+          "diff": -2.2136752136752147,
+          "actualProp": 0.42857142857142855,
+          "expectedProp": 0.5866910866910867
+        },
+        "5": {
+          "actual": 3,
+          "expected": 3.2957875457875456,
+          "diff": -0.2957875457875456,
+          "actualProp": 0.21428571428571427,
+          "expectedProp": 0.23541339612768183
+        }
+      }
+    }
+  }
+}

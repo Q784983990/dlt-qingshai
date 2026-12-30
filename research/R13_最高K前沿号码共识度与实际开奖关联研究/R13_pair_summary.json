@@ -1,0 +1,512 @@
+{
+  "all": {
+    "L1": {
+      "comparable": 190163,
+      "tie": 33469,
+      "highOnly": 24771,
+      "lowOnly": 23157,
+      "both": 3177,
+      "neither": 139058,
+      "groups": 1486,
+      "high": 27948,
+      "low": 26334,
+      "rawDiff": 0.008487455498703743,
+      "incomparable": 0,
+      "equalWeight": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 1486,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          1479,
+          1490
+        ],
+        "effMean": 1486.9269,
+        "sum": {
+          "point": 14.116658265094825,
+          "bootstrapMean": 13.68970280589943,
+          "ci95": [
+            3.848755730848727,
+            23.797265594217343
+          ]
+        },
+        "mean": {
+          "point": 0.00949977003034645,
+          "bootstrapMean": 0.009207016163482356,
+          "ci95": [
+            0.002591044620280867,
+            0.016035789574018255
+          ],
+          "p": 0.0044995500449955
+        }
+      }
+    },
+    "L2": {
+      "comparable": 45030,
+      "tie": 11023,
+      "highOnly": 5829,
+      "lowOnly": 5437,
+      "both": 753,
+      "neither": 33011,
+      "groups": 5006,
+      "high": 6582,
+      "low": 6190,
+      "rawDiff": 0.008705307572729292,
+      "incomparable": 10,
+      "equalWeight": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 1476,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          1462,
+          1488
+        ],
+        "effMean": 1476.8163,
+        "sum": {
+          "point": 11.912436143219814,
+          "bootstrapMean": 11.55843524580114,
+          "ci95": [
+            -0.6717170347568803,
+            24.062168321874232
+          ]
+        },
+        "mean": {
+          "point": 0.00807075619459337,
+          "bootstrapMean": 0.007826133839011694,
+          "ci95": [
+            -0.00045601971130813327,
+            0.01626233755560716
+          ],
+          "p": 0.058194180581941805
+        }
+      }
+    },
+    "L3": {
+      "comparable": 37055,
+      "tie": 9910,
+      "highOnly": 4798,
+      "lowOnly": 4419,
+      "both": 606,
+      "neither": 27232,
+      "groups": 5288,
+      "high": 5404,
+      "low": 5025,
+      "rawDiff": 0.010228039400890569,
+      "incomparable": 16,
+      "equalWeight": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 1470,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          1449,
+          1486
+        ],
+        "effMean": 1471.0351,
+        "sum": {
+          "point": 10.141357647913367,
+          "bootstrapMean": 9.871142891811573,
+          "ci95": [
+            -2.1457772430527955,
+            21.7342354771418
+          ]
+        },
+        "mean": {
+          "point": 0.006898882753682562,
+          "bootstrapMean": 0.006711427663552318,
+          "ci95": [
+            -0.0014569433646216584,
+            0.014767353630338296
+          ],
+          "p": 0.09629037096290372
+        }
+      }
+    },
+    "L4": {
+      "comparable": 4199,
+      "tie": 1283,
+      "highOnly": 524,
+      "lowOnly": 466,
+      "both": 61,
+      "neither": 3148,
+      "groups": 4199,
+      "high": 585,
+      "low": 527,
+      "rawDiff": 0.01381281257442248,
+      "incomparable": 55,
+      "equalWeight": {
+        "originalN": 1490,
+        "validN": 1486,
+        "comparableN": 1431,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          1400,
+          1462
+        ],
+        "effMean": 1433.7933,
+        "sum": {
+          "point": 26.633333333333322,
+          "bootstrapMean": 27.400164047619096,
+          "ci95": [
+            4.704761904761912,
+            50.22380952380948
+          ]
+        },
+        "mean": {
+          "point": 0.018611693454460742,
+          "bootstrapMean": 0.019115701032165984,
+          "ci95": [
+            0.003273809523809532,
+            0.03507880617035545
+          ],
+          "p": 0.021497850214978503
+        }
+      }
+    }
+  },
+  "early": {
+    "L1": {
+      "comparable": 95577,
+      "tie": 16742,
+      "highOnly": 12057,
+      "lowOnly": 11728,
+      "both": 1551,
+      "neither": 70241,
+      "groups": 740,
+      "high": 13608,
+      "low": 13279,
+      "rawDiff": 0.0034422507507036212,
+      "incomparable": 0,
+      "equalWeight": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 740,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          734,
+          741
+        ],
+        "effMean": 739.9629,
+        "sum": {
+          "point": 3.815440095468344,
+          "bootstrapMean": 3.2715739760704765,
+          "ci95": [
+            -3.3106872898316353,
+            10.125060074811902
+          ]
+        },
+        "mean": {
+          "point": 0.005156000129011276,
+          "bootstrapMean": 0.004422385945237468,
+          "ci95": [
+            -0.004470794882635106,
+            0.013708086505410793
+          ],
+          "p": 0.26917308269173085
+        }
+      }
+    },
+    "L2": {
+      "comparable": 22594,
+      "tie": 5573,
+      "highOnly": 2839,
+      "lowOnly": 2731,
+      "both": 381,
+      "neither": 16643,
+      "groups": 2493,
+      "high": 3220,
+      "low": 3112,
+      "rawDiff": 0.004780030096485793,
+      "incomparable": 6,
+      "equalWeight": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 734,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          721,
+          741
+        ],
+        "effMean": 733.8129,
+        "sum": {
+          "point": 1.8693553468804995,
+          "bootstrapMean": 1.233013279542445,
+          "ci95": [
+            -7.481982691156452,
+            10.181234391038954
+          ]
+        },
+        "mean": {
+          "point": 0.002546805649700953,
+          "bootstrapMean": 0.0016796599267399138,
+          "ci95": [
+            -0.010218607071837185,
+            0.0138529883494244
+          ],
+          "p": 0.6905309469053095
+        }
+      }
+    },
+    "L3": {
+      "comparable": 18551,
+      "tie": 4989,
+      "highOnly": 2326,
+      "lowOnly": 2231,
+      "both": 305,
+      "neither": 13689,
+      "groups": 2631,
+      "high": 2631,
+      "low": 2536,
+      "rawDiff": 0.005121017734892997,
+      "incomparable": 9,
+      "equalWeight": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 731,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          717,
+          740
+        ],
+        "effMean": 731.3575,
+        "sum": {
+          "point": 2.82692387155042,
+          "bootstrapMean": 2.53653371333766,
+          "ci95": [
+            -5.381135378424464,
+            10.287876594796098
+          ]
+        },
+        "mean": {
+          "point": 0.0038672009186736253,
+          "bootstrapMean": 0.0034666956508471827,
+          "ci95": [
+            -0.00735979837350495,
+            0.014045442751252237
+          ],
+          "p": 0.48775122487751227
+        }
+      }
+    },
+    "L4": {
+      "comparable": 2119,
+      "tie": 624,
+      "highOnly": 252,
+      "lowOnly": 242,
+      "both": 29,
+      "neither": 1596,
+      "groups": 2119,
+      "high": 281,
+      "low": 271,
+      "rawDiff": 0.004719207173194903,
+      "incomparable": 28,
+      "equalWeight": {
+        "originalN": 741,
+        "validN": 740,
+        "comparableN": 712,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          687,
+          732
+        ],
+        "effMean": 712.7339,
+        "sum": {
+          "point": 6.471428571428571,
+          "bootstrapMean": 5.915524047619055,
+          "ci95": [
+            -9.376190476190477,
+            21.290476190476188
+          ]
+        },
+        "mean": {
+          "point": 0.009089085072231138,
+          "bootstrapMean": 0.008305065311578782,
+          "ci95": [
+            -0.01314874264312467,
+            0.02987377279102382
+          ],
+          "p": 0.40785921407859216
+        }
+      }
+    }
+  },
+  "late": {
+    "L1": {
+      "comparable": 94586,
+      "tie": 16727,
+      "highOnly": 12714,
+      "lowOnly": 11429,
+      "both": 1626,
+      "neither": 68817,
+      "groups": 746,
+      "high": 14340,
+      "low": 13055,
+      "rawDiff": 0.013585520055822215,
+      "incomparable": 0,
+      "equalWeight": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 746,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          740,
+          749
+        ],
+        "effMean": 746.8775,
+        "sum": {
+          "point": 10.301218169626479,
+          "bootstrapMean": 10.261834236248935,
+          "ci95": [
+            3.240505800050127,
+            17.661506732974793
+          ]
+        },
+        "mean": {
+          "point": 0.013808603444539515,
+          "bootstrapMean": 0.013739729809879123,
+          "ci95": [
+            0.004332227005414608,
+            0.02364288003849864
+          ],
+          "p": 0.0059994000599940004
+        }
+      }
+    },
+    "L2": {
+      "comparable": 22436,
+      "tie": 5450,
+      "highOnly": 2990,
+      "lowOnly": 2706,
+      "both": 372,
+      "neither": 16368,
+      "groups": 2513,
+      "high": 3362,
+      "low": 3078,
+      "rawDiff": 0.012658227848101266,
+      "incomparable": 4,
+      "equalWeight": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 742,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          735,
+          749
+        ],
+        "effMean": 743.6566,
+        "sum": {
+          "point": 10.043080796339314,
+          "bootstrapMean": 10.44091260634587,
+          "ci95": [
+            2.221360860573327,
+            18.75179129486212
+          ]
+        },
+        "mean": {
+          "point": 0.013535149321212013,
+          "bootstrapMean": 0.01403905586320702,
+          "ci95": [
+            0.002981692430299768,
+            0.025226981704080418
+          ],
+          "p": 0.018198180181981802
+        }
+      }
+    },
+    "L3": {
+      "comparable": 18504,
+      "tie": 4921,
+      "highOnly": 2472,
+      "lowOnly": 2188,
+      "both": 301,
+      "neither": 13543,
+      "groups": 2657,
+      "high": 2773,
+      "low": 2489,
+      "rawDiff": 0.015348032857760483,
+      "incomparable": 7,
+      "equalWeight": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 739,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          729,
+          749
+        ],
+        "effMean": 740.506,
+        "sum": {
+          "point": 7.314433776362956,
+          "bootstrapMean": 7.577296178387717,
+          "ci95": [
+            -1.2731368167436286,
+            16.181046311717754
+          ]
+        },
+        "mean": {
+          "point": 0.009897745299543919,
+          "bootstrapMean": 0.010237340904971108,
+          "ci95": [
+            -0.0017158178123229495,
+            0.021843057941242496
+          ],
+          "p": 0.104989501049895
+        }
+      }
+    },
+    "L4": {
+      "comparable": 2080,
+      "tie": 659,
+      "highOnly": 272,
+      "lowOnly": 224,
+      "both": 32,
+      "neither": 1552,
+      "groups": 2080,
+      "high": 304,
+      "low": 256,
+      "rawDiff": 0.023076923076923078,
+      "incomparable": 27,
+      "equalWeight": {
+        "originalN": 749,
+        "validN": 746,
+        "comparableN": 719,
+        "effectiveB": 10000,
+        "failed": 0,
+        "effRange": [
+          696,
+          741
+        ],
+        "effMean": 721.0554,
+        "sum": {
+          "point": 20.161904761904758,
+          "bootstrapMean": 20.966185714285732,
+          "ci95": [
+            3.738095238095238,
+            37.188095238095215
+          ]
+        },
+        "mean": {
+          "point": 0.028041592158421082,
+          "bootstrapMean": 0.029093914627597372,
+          "ci95": [
+            0.005177417227278723,
+            0.051654169955274915
+          ],
+          "p": 0.015798420157984203
+        }
+      }
+    }
+  }
+}

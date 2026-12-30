@@ -1,0 +1,14 @@
+{
+  "D1": {
+    "pairs": 33004,
+    "centerDiff": 28971,
+    "centerSame": 4033,
+    "meanD": 0.0037672496866067657
+  },
+  "D2": {
+    "pairs": 13921,
+    "centerDiff": 12482,
+    "centerSame": 1439,
+    "meanD": -0.0023068127740434124
+  }
+}

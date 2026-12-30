@@ -1,0 +1,137 @@
+[
+  {
+    "name": "T01 交换同一组合两角色",
+    "changed": true,
+    "expectedCode": "E_DETAIL",
+    "actualCode": "E_DETAIL",
+    "caught": true,
+    "passed": true,
+    "error": "明细不一致 17001|5|1"
+  },
+  {
+    "name": "T02 交换两个历史期号",
+    "changed": true,
+    "expectedCode": "E_WIN_ORDER",
+    "actualCode": "E_WIN_ORDER",
+    "caught": true,
+    "passed": true,
+    "error": "期号顺序错误"
+  },
+  {
+    "name": "T03 修改参与次数",
+    "changed": true,
+    "expectedCode": "E_DETAIL",
+    "actualCode": "E_DETAIL",
+    "caught": true,
+    "passed": true,
+    "error": "明细不一致 17001|0|1"
+  },
+  {
+    "name": "T04 交换同档两号码位置",
+    "changed": true,
+    "expectedCode": "E_DETAIL",
+    "actualCode": "E_DETAIL",
+    "caught": true,
+    "passed": true,
+    "error": "明细不一致 17001|0|1"
+  },
+  {
+    "name": "T05 颠倒内外方向且表面自洽",
+    "changed": true,
+    "expectedCode": "E_PAIR_L",
+    "actualCode": "E_PAIR_L",
+    "caught": true,
+    "passed": true,
+    "error": "评价对中心距离错误"
+  },
+  {
+    "name": "T06 删除有效号码对",
+    "changed": true,
+    "expectedCode": "E_PAIRS",
+    "actualCode": "E_PAIRS",
+    "caught": true,
+    "passed": true,
+    "error": "号码对数量错误"
+  },
+  {
+    "name": "T07 复制号码对替换另一条",
+    "changed": true,
+    "expectedCode": "E_PAIR_DUP",
+    "actualCode": "E_PAIR_DUP",
+    "caught": true,
+    "passed": true,
+    "error": "重复对 17001|0|1|6"
+  },
+  {
+    "name": "T08 不可比较null改0",
+    "changed": true,
+    "expectedCode": "E_NULL",
+    "actualCode": "E_NULL",
+    "caught": true,
+    "passed": true,
+    "error": "空窗D_t应为null"
+  },
+  {
+    "name": "T09 改变Yinner实际命中",
+    "changed": true,
+    "expectedCode": "E_HIT",
+    "actualCode": "E_HIT",
+    "caught": true,
+    "passed": true,
+    "error": "命中不一致"
+  },
+  {
+    "name": "T10 同增两方参与次数",
+    "changed": true,
+    "expectedCode": "E_PART",
+    "actualCode": "E_PART",
+    "caught": true,
+    "passed": true,
+    "error": "参与次数与冻结不一致 17001|0"
+  },
+  {
+    "name": "T11 修改正式角色编码",
+    "changed": true,
+    "expectedCode": "E_ROLE_NAME",
+    "actualCode": "E_ROLE_NAME",
+    "caught": true,
+    "passed": true,
+    "error": "角色名错误"
+  },
+  {
+    "name": "T12 D1来源改D2",
+    "changed": true,
+    "expectedCode": "E_SOURCE",
+    "actualCode": "E_SOURCE",
+    "caught": true,
+    "passed": true,
+    "error": "来源类别错误 17001|0"
+  },
+  {
+    "name": "T13 17001窗口得分改0.91",
+    "changed": true,
+    "expectedCode": "E_WIN_SCORE",
+    "actualCode": "E_WIN_SCORE",
+    "caught": true,
+    "passed": true,
+    "error": "窗口得分不一致 17001"
+  },
+  {
+    "name": "T14 用旧加权分替换等权分",
+    "changed": true,
+    "expectedCode": "E_WIN_SCORE",
+    "actualCode": "E_WIN_SCORE",
+    "caught": true,
+    "passed": true,
+    "error": "窗口得分不一致 17001"
+  },
+  {
+    "name": "T15 pointEstimate替换为bootstrapMean",
+    "changed": true,
+    "expectedCode": "E_BOOT",
+    "actualCode": "E_BOOT",
+    "caught": true,
+    "passed": true,
+    "error": "pointEstimate与历史点估计不一致"
+  }
+]

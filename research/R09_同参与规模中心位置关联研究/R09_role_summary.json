@@ -1,0 +1,134 @@
+{
+  "0": {
+    "roleName": "00 热→热",
+    "action": 1,
+    "actionName": "保持",
+    "pairs": 23222,
+    "centerDiff": 20143,
+    "centerSame": 3079,
+    "meanD": 0.007903637991239052,
+    "early": null,
+    "late": null
+  },
+  "5": {
+    "roleName": "10 偏上→热",
+    "action": 3,
+    "actionName": "进档",
+    "pairs": 4707,
+    "centerDiff": 4304,
+    "centerSame": 403,
+    "meanD": -0.020352000053087002,
+    "early": null,
+    "late": null
+  },
+  "6": {
+    "roleName": "11 偏上→偏上",
+    "action": 1,
+    "actionName": "保持",
+    "pairs": 26,
+    "centerDiff": 25,
+    "centerSame": 1,
+    "meanD": 0.05555555555555556,
+    "early": null,
+    "late": null
+  },
+  "7": {
+    "roleName": "12 偏上→均",
+    "action": 3,
+    "actionName": "进档",
+    "pairs": 143,
+    "centerDiff": 138,
+    "centerSame": 5,
+    "meanD": 0.018518518518518514,
+    "early": null,
+    "late": null
+  },
+  "11": {
+    "roleName": "21 均→偏上",
+    "action": 4,
+    "actionName": "退档",
+    "pairs": 7738,
+    "centerDiff": 6779,
+    "centerSame": 959,
+    "meanD": -0.008710215710215716,
+    "early": null,
+    "late": null
+  },
+  "12": {
+    "roleName": "22 均→均",
+    "action": 1,
+    "actionName": "保持",
+    "pairs": 530,
+    "centerDiff": 471,
+    "centerSame": 59,
+    "meanD": -0.006991869918699184,
+    "early": null,
+    "late": null
+  },
+  "16": {
+    "roleName": "31 偏下→偏上",
+    "action": 5,
+    "actionName": "跨档",
+    "pairs": 2200,
+    "centerDiff": 1992,
+    "centerSame": 208,
+    "meanD": 0.02511489901886562,
+    "early": null,
+    "late": null
+  },
+  "17": {
+    "roleName": "32 偏下→均",
+    "action": 3,
+    "actionName": "进档",
+    "pairs": 2186,
+    "centerDiff": 1981,
+    "centerSame": 205,
+    "meanD": -0.025299691433876743,
+    "early": null,
+    "late": null
+  },
+  "18": {
+    "roleName": "33 偏下→偏下",
+    "action": 1,
+    "actionName": "保持",
+    "pairs": 24,
+    "centerDiff": 20,
+    "centerSame": 4,
+    "meanD": 0.015151515151515159,
+    "early": null,
+    "late": null
+  },
+  "21": {
+    "roleName": "41 冷→偏上",
+    "action": 5,
+    "actionName": "跨档",
+    "pairs": 14,
+    "centerDiff": 14,
+    "centerSame": 0,
+    "meanD": -0.08333333333333333,
+    "early": null,
+    "late": null
+  },
+  "23": {
+    "roleName": "43 冷→偏下",
+    "action": 4,
+    "actionName": "退档",
+    "pairs": 4733,
+    "centerDiff": 4288,
+    "centerSame": 445,
+    "meanD": 0.010131539550329362,
+    "early": null,
+    "late": null
+  },
+  "24": {
+    "roleName": "44 冷→冷",
+    "action": 1,
+    "actionName": "保持",
+    "pairs": 1402,
+    "centerDiff": 1298,
+    "centerSame": 104,
+    "meanD": -0.03485175792868101,
+    "early": null,
+    "late": null
+  }
+}

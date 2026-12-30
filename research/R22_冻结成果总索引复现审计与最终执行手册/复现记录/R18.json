@@ -1,0 +1,40 @@
+{
+  "study": "R18",
+  "entry": [
+    "R18_独立验收程序.js",
+    "R18_异常注入程序.js",
+    "终验.js"
+  ],
+  "before": "716102311afd0ea7e94a8d8591cff1dd6f4cb3d87a71266d4d31d728eafa7c4a",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R18_独立验收程序.js",
+      "exit": 0,
+      "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    },
+    {
+      "file": "R18_异常注入程序.js",
+      "exit": 0,
+      "stdout": "2486e525a88a0bdc396420ab3be9c0a9035f9215a3b0d79f4ff0ab58bbf9fa0f",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    },
+    {
+      "file": "终验.js",
+      "exit": 0,
+      "stdout": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 20,
+  "restore": 0,
+  "final": "716102311afd0ea7e94a8d8591cff1dd6f4cb3d87a71266d4d31d728eafa7c4a",
+  "changed": [],
+  "finalAudit": "0da668c2ade3e8dd1e3104073faab1bf6d6b176068fb3c6ec5fb55ab210b1f3a",
+  "state": "PASS"
+}

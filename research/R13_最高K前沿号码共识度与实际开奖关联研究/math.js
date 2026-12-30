@@ -1,0 +1,5 @@
+const sum=v=>v.reduce((a,b)=>a+b,0),mean=v=>v.length?sum(v)/v.length:null,seq=n=>Array.from({length:n},(_,i)=>i),dict=(keys,fn)=>Object.fromEntries(keys.map(k=>[k,fn(k)])),stat=v=>({n:v.length,sum:sum(v),mean:mean(v)}),cov=(x,y)=>{let a=mean(x),b=mean(y);return sum(x.map((v,i)=>(v-a)*(y[i]-b)))/(x.length-1)},near=(x,y)=>{if(!(Math.abs(x-y)<1e-8))throw Error([x,y].join(' != '))}
+function random(seed){return ()=>{let t=seed=(seed+0x6D2B79F5)|0;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296}}
+let pmf=[0,1,2,3,4,5].map(j=>{let c=(n,k)=>seq(k).reduce((p,i)=>p*(n-i)/(i+1),1);return c(9,j)*c(26,5-j)/324632}),mu=9/7,varX=sum(pmf.map((p,j)=>p*(j-mu)**2)),coef=dict([4,5],k=>({b:sum(pmf.slice(k)),beta:sum(pmf.map((p,j)=>j>=k?p*(j-mu):0))/varX}))
+const pairs=['L1','L2','L3','L4'],layers=seq(7).map(i=>'C'+i),segs=['all','early','late'],choose=(a,g)=>a.filter(w=>g=='all'||w.segment==g)
+module.exports={sum,mean,seq,dict,stat,cov,near,random,pmf,mu,varX,coef,pairs,layers,segs,choose}

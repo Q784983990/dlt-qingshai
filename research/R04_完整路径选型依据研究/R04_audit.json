@@ -1,0 +1,26 @@
+{
+  "environment": {
+    "node": "v24.16.0",
+    "cpus": 12,
+    "built": "2026-12-27T09:43:25.143Z"
+  },
+  "fingerprints": {
+    "replay": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db",
+    "frozen": "3a63795603d5f2f829ba526114294f6a237833303301abba8542bc44349e10fb",
+    "dlt": "3b9a5328c913eb9e902d7ab57a62ea89603847200ade3603a375888e2deadff5"
+  },
+  "scale": {
+    "windows": 1490,
+    "valid": 1486,
+    "empty": 4,
+    "combos": 483701680,
+    "cache": "本次由 324632 全枚举重新计算，未使用 P4_inputs 候选代替"
+  },
+  "freezeChecks": {
+    "p0TotalSame": 0,
+    "structureHits": 138,
+    "libHits": 92,
+    "pathHits": 11,
+    "expectedPath": 3.7525413391162945
+  }
+}

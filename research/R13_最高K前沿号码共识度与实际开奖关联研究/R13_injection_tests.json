@@ -1,0 +1,68 @@
+[
+  {
+    "name": "篡改号码",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "重复池",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "遗漏池",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "错误共识度",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "分层分母",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "错误配对",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "错误时间顺序",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "错误区间",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "删除零共识号码",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "混入26149",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  },
+  {
+    "name": "贡献联动",
+    "mode": "in-memory mutation",
+    "baselinePassed": true,
+    "detected": true
+  }
+]

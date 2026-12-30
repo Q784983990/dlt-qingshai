@@ -1,0 +1,344 @@
+{
+  "all": {
+    "4": {
+      "R_total": {
+        "sum": 9.42737622908394,
+        "mean": 0.006344129360083405,
+        "positive": 25,
+        "negative": 1461,
+        "zero": 0,
+        "positiveSum": 24.738011040193197,
+        "negativeSum": -15.310634811108796
+      },
+      "R_opportunity": {
+        "sum": 2.196918834142368,
+        "mean": 0.0014784110593151873,
+        "positive": 101,
+        "negative": 1385,
+        "zero": 0,
+        "positiveSum": 16.71110720743891,
+        "negativeSum": -14.514188373296184
+      },
+      "R_density": {
+        "sum": 4.654723151384977,
+        "mean": 0.003132384354902407,
+        "positive": 39,
+        "negative": 62,
+        "zero": 1385,
+        "positiveSum": 10.687956456895902,
+        "negativeSum": -6.033233305510929
+      },
+      "R_decision": {
+        "sum": 2.5757342435566546,
+        "mean": 0.001733333945865851,
+        "positive": 23,
+        "negative": 76,
+        "zero": 1387,
+        "positiveSum": 14.485232891038484,
+        "negativeSum": -11.909498647481827
+      },
+      "R_frontier": {
+        "sum": 6.851641985527404,
+        "mean": 0.004610795414217634,
+        "positive": 101,
+        "negative": 1385,
+        "zero": 0,
+        "positiveSum": 21.36583035882389,
+        "negativeSum": -14.514188373296184
+      },
+      "residual": {
+        "sum": 10.326304862120786,
+        "mean": 0.006949061145437945,
+        "positive": 101,
+        "negative": 1385,
+        "zero": 0,
+        "positiveSum": 94.64109206732545,
+        "negativeSum": -84.31478720520447
+      }
+    },
+    "5": {
+      "R_total": {
+        "sum": -0.5767638433672438,
+        "mean": -0.00038813179230635524,
+        "positive": 0,
+        "negative": 1486,
+        "zero": 0,
+        "positiveSum": 0,
+        "negativeSum": -0.5767638433672438
+      },
+      "R_opportunity": {
+        "sum": 0.16702652953475758,
+        "mean": 0.00011240008717009258,
+        "positive": 7,
+        "negative": 1479,
+        "zero": 0,
+        "positiveSum": 0.7410734503558695,
+        "negativeSum": -0.5740469208210994
+      },
+      "R_density": {
+        "sum": -0.3165283862360026,
+        "mean": -0.0002130069893916572,
+        "positive": 0,
+        "negative": 7,
+        "zero": 1479,
+        "positiveSum": 0,
+        "negativeSum": -0.3165283862360026
+      },
+      "R_decision": {
+        "sum": -0.42726198666601145,
+        "mean": -0.0002875248900847991,
+        "positive": 0,
+        "negative": 7,
+        "zero": 1479,
+        "positiveSum": 0,
+        "negativeSum": -0.42726198666601145
+      },
+      "R_frontier": {
+        "sum": -0.14950185670124694,
+        "mean": -0.00010060690222156591,
+        "positive": 7,
+        "negative": 1479,
+        "zero": 0,
+        "positiveSum": 0.4245450641198668,
+        "negativeSum": -0.5740469208210994
+      },
+      "residual": {
+        "sum": 1.6342504743833024,
+        "mean": 0.0010997647876065293,
+        "positive": 7,
+        "negative": 1479,
+        "zero": 0,
+        "positiveSum": 6.97191897286774,
+        "negativeSum": -5.337668498484431
+      }
+    }
+  },
+  "early": {
+    "4": {
+      "R_total": {
+        "sum": 4.245126789718772,
+        "mean": 0.005736657823944287,
+        "positive": 12,
+        "negative": 728,
+        "zero": 0,
+        "positiveSum": 11.874245299292738,
+        "negativeSum": -7.6291185095739635
+      },
+      "R_opportunity": {
+        "sum": -1.5051767492415205,
+        "mean": -0.0020340226341101627,
+        "positive": 36,
+        "negative": 704,
+        "zero": 0,
+        "positiveSum": 5.87243235891788,
+        "negativeSum": -7.377609108159433
+      },
+      "R_density": {
+        "sum": 1.6604639756858908,
+        "mean": 0.002243870237413366,
+        "positive": 13,
+        "negative": 23,
+        "zero": 704,
+        "positiveSum": 4.047290135708379,
+        "negativeSum": -2.386826160022489
+      },
+      "R_decision": {
+        "sum": 4.0898395632744435,
+        "mean": 0.00552681022064114,
+        "positive": 11,
+        "negative": 24,
+        "zero": 705,
+        "positiveSum": 6.372461598332487,
+        "negativeSum": -2.2826220350580453
+      },
+      "R_frontier": {
+        "sum": 0.15528722644437068,
+        "mean": 0.00020984760330320363,
+        "positive": 36,
+        "negative": 704,
+        "zero": 0,
+        "positiveSum": 7.532896334603773,
+        "negativeSum": -7.377609108159433
+      },
+      "residual": {
+        "sum": -9.480941496833337,
+        "mean": -0.012812083103828833,
+        "positive": 36,
+        "negative": 704,
+        "zero": 0,
+        "positiveSum": 33.69724796076788,
+        "negativeSum": -43.17818945760124
+      }
+    },
+    "5": {
+      "R_total": {
+        "sum": -0.2872175263067101,
+        "mean": -0.000388131792306365,
+        "positive": 0,
+        "negative": 740,
+        "zero": 0,
+        "positiveSum": 0,
+        "negativeSum": -0.2872175263067101
+      },
+      "R_opportunity": {
+        "sum": -0.09485263526107957,
+        "mean": -0.0001281792368392967,
+        "positive": 2,
+        "negative": 738,
+        "zero": 0,
+        "positiveSum": 0.19158862746101712,
+        "negativeSum": -0.2864412627220974
+      },
+      "R_density": {
+        "sum": -0.09415060533134413,
+        "mean": -0.00012723054774505964,
+        "positive": 0,
+        "negative": 2,
+        "zero": 738,
+        "positiveSum": 0,
+        "negativeSum": -0.09415060533134413
+      },
+      "R_decision": {
+        "sum": -0.09821428571428571,
+        "mean": -0.0001327220077220077,
+        "positive": 0,
+        "negative": 2,
+        "zero": 738,
+        "positiveSum": 0,
+        "negativeSum": -0.09821428571428571
+      },
+      "R_frontier": {
+        "sum": -0.18900324059242463,
+        "mean": -0.0002554097845843576,
+        "positive": 2,
+        "negative": 738,
+        "zero": 0,
+        "positiveSum": 0.09743802212967298,
+        "negativeSum": -0.2864412627220974
+      },
+      "residual": {
+        "sum": -0.696983045417581,
+        "mean": -0.0009418689802940285,
+        "positive": 2,
+        "negative": 738,
+        "zero": 0,
+        "positiveSum": 1.9910791295990538,
+        "negativeSum": -2.688062175016634
+      }
+    }
+  },
+  "late": {
+    "4": {
+      "R_total": {
+        "sum": 5.182249439365179,
+        "mean": 0.006946715066173162,
+        "positive": 13,
+        "negative": 733,
+        "zero": 0,
+        "positiveSum": 12.863765740900467,
+        "negativeSum": -7.681516301535324
+      },
+      "R_opportunity": {
+        "sum": 3.702095583383924,
+        "mean": 0.004962594615796145,
+        "positive": 65,
+        "negative": 681,
+        "zero": 0,
+        "positiveSum": 10.83867484852103,
+        "negativeSum": -7.136579265137175
+      },
+      "R_density": {
+        "sum": 2.994259175699086,
+        "mean": 0.004013752246245423,
+        "positive": 26,
+        "negative": 39,
+        "zero": 681,
+        "positiveSum": 6.640666321187524,
+        "negativeSum": -3.646407145488438
+      },
+      "R_decision": {
+        "sum": -1.5141053197177898,
+        "mean": -0.002029631795868351,
+        "positive": 12,
+        "negative": 52,
+        "zero": 682,
+        "positiveSum": 8.112771292705997,
+        "negativeSum": -9.626876612423786
+      },
+      "R_frontier": {
+        "sum": 6.696354759083026,
+        "mean": 0.00897634686204159,
+        "positive": 65,
+        "negative": 681,
+        "zero": 0,
+        "positiveSum": 13.832934024220124,
+        "negativeSum": -7.136579265137175
+      },
+      "residual": {
+        "sum": 19.80724635895414,
+        "mean": 0.026551268577686513,
+        "positive": 65,
+        "negative": 681,
+        "zero": 0,
+        "positiveSum": 60.94384410655757,
+        "negativeSum": -41.136597747603425
+      }
+    },
+    "5": {
+      "R_total": {
+        "sum": -0.2895463170605482,
+        "mean": -0.00038813179230636483,
+        "positive": 0,
+        "negative": 746,
+        "zero": 0,
+        "positiveSum": 0,
+        "negativeSum": -0.2895463170605482
+      },
+      "R_opportunity": {
+        "sum": 0.2618791647958346,
+        "mean": 0.0003510444568308775,
+        "positive": 5,
+        "negative": 741,
+        "zero": 0,
+        "positiveSum": 0.5494848228948523,
+        "negativeSum": -0.28760565809901645
+      },
+      "R_density": {
+        "sum": -0.22237778090465848,
+        "mean": -0.00029809354008667355,
+        "positive": 0,
+        "negative": 5,
+        "zero": 741,
+        "positiveSum": 0,
+        "negativeSum": -0.22237778090465848
+      },
+      "R_decision": {
+        "sum": -0.32904770095172575,
+        "mean": -0.00044108270905057073,
+        "positive": 0,
+        "negative": 5,
+        "zero": 741,
+        "positiveSum": 0,
+        "negativeSum": -0.32904770095172575
+      },
+      "R_frontier": {
+        "sum": 0.03950138389117795,
+        "mean": 0.00005295091674420637,
+        "positive": 5,
+        "negative": 741,
+        "zero": 0,
+        "positiveSum": 0.32710704199019386,
+        "negativeSum": -0.28760565809901645
+      },
+      "residual": {
+        "sum": 2.3312335198008842,
+        "mean": 0.0031249779085802737,
+        "positive": 5,
+        "negative": 741,
+        "zero": 0,
+        "positiveSum": 4.9808398432686865,
+        "negativeSum": -2.6496063234677987
+      }
+    }
+  }
+}

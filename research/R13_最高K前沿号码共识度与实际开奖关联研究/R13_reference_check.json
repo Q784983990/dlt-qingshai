@@ -1,0 +1,113 @@
+{
+  "all": {
+    "D": {
+      "analyticSD": 0.02001407064685338,
+      "meanSE": 0.000044752822472847344,
+      "observedSimulationMean": -0.000020054398875574028
+    },
+    "B": {
+      "analyticSD": 0.014219520391841236,
+      "meanSE": 0.00003179581420360145,
+      "observedSimulationMean": -0.00006119084191325264
+    },
+    "S4": {
+      "analyticSD": 0.045359664560286644,
+      "meanSE": 0.00010142729339338904,
+      "observedSimulationMean": 0.000001895334026255332
+    },
+    "density4": {
+      "analyticSD": 0.01906572121885416,
+      "meanSE": 0.00004263224868541805,
+      "observedSimulationMean": -0.000028254137744024846
+    },
+    "G41": {
+      "analyticSD": 0.013250205838583183,
+      "meanSE": 0.000029628360970936605,
+      "observedSimulationMean": 0.000006570663909323441
+    },
+    "S5": {
+      "analyticSD": 0.1528381519448465,
+      "meanSE": 0.0003417564973041185,
+      "observedSimulationMean": 0.0001473256325861401
+    },
+    "density5": {
+      "analyticSD": 0.043195441324620054,
+      "meanSE": 0.000096587943119954,
+      "observedSimulationMean": 0.00009780317348909325
+    }
+  },
+  "early": {
+    "D": {
+      "analyticSD": 0.02835140638521204,
+      "meanSE": 0.0000633956719350557,
+      "observedSimulationMean": -0.000052408627430816406
+    },
+    "B": {
+      "analyticSD": 0.0200693331046242,
+      "meanSE": 0.00004487639308502661,
+      "observedSimulationMean": -0.00006276295921504742
+    },
+    "S4": {
+      "analyticSD": 0.07581848801541669,
+      "meanSE": 0.00016953529315372483,
+      "observedSimulationMean": 0.00011512746334679858
+    },
+    "density4": {
+      "analyticSD": 0.03183156560165809,
+      "meanSE": 0.00007117754451555149,
+      "observedSimulationMean": 0.000019664563312181864
+    },
+    "G41": {
+      "analyticSD": 0.023886498683816048,
+      "meanSE": 0.00005341183480147194,
+      "observedSimulationMean": 0.000024876461450037043
+    },
+    "S5": {
+      "analyticSD": 0.28171353772599983,
+      "meanSE": 0.0006299306205372871,
+      "observedSimulationMean": -0.0004531797489802295
+    },
+    "density5": {
+      "analyticSD": 0.08006258757725532,
+      "meanSE": 0.0001790253882772731,
+      "observedSimulationMean": -0.00012396337998534385
+    }
+  },
+  "late": {
+    "D": {
+      "analyticSD": 0.02825715511755541,
+      "meanSE": 0.00006318491969360996,
+      "observedSimulationMean": 0.000012039608002415261
+    },
+    "B": {
+      "analyticSD": 0.020148499040701037,
+      "meanSE": 0.00004505341349959682,
+      "observedSimulationMean": -0.0000596313689871665
+    },
+    "S4": {
+      "analyticSD": 0.05660737136698787,
+      "meanSE": 0.00012657793040416008,
+      "observedSimulationMean": -0.00006081784528998957
+    },
+    "density4": {
+      "analyticSD": 0.023808461316380567,
+      "meanSE": 0.00005323733794310107,
+      "observedSimulationMean": -0.000054793726021244306
+    },
+    "G41": {
+      "analyticSD": 0.01592134850758777,
+      "meanSE": 0.000035601217556431075,
+      "observedSimulationMean": -0.0000018781657249167243
+    },
+    "S5": {
+      "analyticSD": 0.18189727479580228,
+      "meanSE": 0.0004067346713653731,
+      "observedSimulationMean": 0.0003875277852279857
+    },
+    "density5": {
+      "analyticSD": 0.0512977152286311,
+      "meanSE": 0.0001147051783416453,
+      "observedSimulationMean": 0.00018650979488387873
+    }
+  }
+}

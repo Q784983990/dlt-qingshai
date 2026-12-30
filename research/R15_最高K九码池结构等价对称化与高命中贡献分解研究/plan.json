@@ -1,0 +1,14 @@
+{
+ "study":"R15","segments":["all","early","late"],"measures":["mean","ge3","ge4","eq5"],
+ "effects":["frontIdentity","m0Identity"],
+ "references":["conditional","block"],
+ "primary":["all.ge4.frontIdentity.conditional","all.ge4.frontIdentity.block"],
+ "family":"segments x (mean,ge3,ge4) x effects x references minus both primary references = 34 IDs. One Holm family. eq5 descriptive only.",
+ "test":"two-sided absolute deviation from zero, add-one tails, ties included at 1e-10. Block centered by observed statistic. Nominal alpha .05; two primary references considered together, not independent.",
+ "missing":"Sample original timeline, truncate then drop empty windows; omit invalid replicates, report denominators. Keep zero effects. Degenerate p=1 for family, label descriptive. No post hoc filtering.",
+ "rng":"mulberry32","seed":20261229,"conditionalB":200000,"blockB":10000,"blockLen":33,"circular":false,
+ "conditional":"chronological windows; enumerate class-conditioned draw assignments in ascending class minimum and lexicographic member order, inactive numbers fixed (irrelevant); one joint index per replicate per valid window shared by all pools. Sum early and late replicate-wise.",
+ "block":"reset seed per segment, shared raw starts across statistics, floor .025B and .975B order statistics",
+ "orbitAudit":{"enumerateThrough":128,"largerChecksPerDistinctVector":3,"seed":20261230},
+ "zeroTolerance":1e-12
+}

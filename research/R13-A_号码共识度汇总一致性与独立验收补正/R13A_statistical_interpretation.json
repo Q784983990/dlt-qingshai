@@ -1,0 +1,1198 @@
+{
+  "categories": {
+    "A": "全期 D 主检验，两种参考单列，不计入 Holm 族",
+    "B": "探索性关联，未通过多重校正",
+    "C": "开奖后选组，原始差距受选择影响",
+    "D": "全中机会样本稀少或重采样退化，仅作描述"
+  },
+  "primary": [
+    {
+      "id": "all.block.D",
+      "grade": "A",
+      "p": 0.08459154084591541,
+      "point": 0.03815392210404272,
+      "ci95": [
+        -0.00789420613123345,
+        0.07922540923535029
+      ]
+    },
+    {
+      "id": "all.sim.D",
+      "grade": "A",
+      "p": 0.05665971670141649,
+      "point": 0.03815392210404272,
+      "reference95": [
+        -0.03917374640742769,
+        0.03936019815662443
+      ]
+    }
+  ],
+  "exploratory": [
+    {
+      "id": "all.block.missGap",
+      "p": 0.00009999000099990002,
+      "holm": 0.011498850114988501,
+      "grade": "C",
+      "denominator": 76,
+      "point": -0.5666130597599871,
+      "context": "开奖后选组，原始差距受选择影响"
+    },
+    {
+      "id": "early.block.missGap",
+      "p": 0.00009999000099990002,
+      "holm": 0.011498850114988501,
+      "grade": "C",
+      "denominator": 24,
+      "point": -0.5767957769533759,
+      "context": "开奖后选组，原始差距受选择影响"
+    },
+    {
+      "id": "late.block.missGap",
+      "p": 0.00009999000099990002,
+      "holm": 0.011498850114988501,
+      "grade": "C",
+      "denominator": 52,
+      "point": -0.5619133441322691,
+      "context": "开奖后选组，原始差距受选择影响"
+    },
+    {
+      "id": "early.block.condS5",
+      "p": 0.00011241007194244605,
+      "holm": 0.012589928057553958,
+      "grade": "D",
+      "denominator": 2,
+      "point": 0.3125168202509858,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.B",
+      "p": 0.0026997300269973002,
+      "holm": 0.2996700329967003,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.05965194933916477,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.C6",
+      "p": 0.0026997300269973002,
+      "holm": 0.2996700329967003,
+      "grade": "B",
+      "denominator": 745,
+      "point": 0.01782837967401716,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.sim.B",
+      "p": 0.0029399853000734995,
+      "holm": 0.32045839770801143,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.05965194933916477,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.sim.B",
+      "p": 0.0033699831500842497,
+      "holm": 0.363958180209099,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.04169006992399939,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.B",
+      "p": 0.0035996400359964,
+      "holm": 0.3851614838516148,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.04169006992399939,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.pairL1",
+      "p": 0.0044995500449955,
+      "holm": 0.476952304769523,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.00949977003034645,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.sim.D",
+      "p": 0.005574972125139375,
+      "holm": 0.5853720731396344,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.07859764442187846,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.sim.S4",
+      "p": 0.005794971025144874,
+      "holm": 0.602676986615067,
+      "grade": "B",
+      "denominator": 65,
+      "point": 0.15563170288005707,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.pairL1",
+      "p": 0.0059994000599940004,
+      "holm": 0.617938206179382,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.013808603444539515,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.R_opportunity4",
+      "p": 0.006799320067993201,
+      "holm": 0.6935306469353064,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.004962594615796145,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.C6",
+      "p": 0.0072992700729927005,
+      "holm": 0.7372262773722628,
+      "grade": "B",
+      "denominator": 1483,
+      "point": 0.011647079600552335,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.R_density5",
+      "p": 0.008899110088991101,
+      "holm": 0.8899110088991101,
+      "grade": "D",
+      "denominator": 1486,
+      "point": -0.0002130069893916572,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.R_frontier4",
+      "p": 0.0105989401059894,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.00897634686204159,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.R_frontier5",
+      "p": 0.0112988701129887,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 740,
+      "point": -0.0002554097845843576,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.rest5",
+      "p": 0.013098690130986902,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 740,
+      "point": -0.00025093176503243137,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.condS4",
+      "p": 0.013598640135986401,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 65,
+      "point": 0.15563170288005707,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.sim.density4",
+      "p": 0.015264923675381624,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 101,
+      "point": 0.046086367835505994,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.pairL4",
+      "p": 0.015798420157984203,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 719,
+      "point": 0.028041592158421082,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.D",
+      "p": 0.017198280171982803,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.07859764442187846,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.linear4",
+      "p": 0.017198280171982803,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.0026890689684904616,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.linear5",
+      "p": 0.017198280171982803,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.00013445344842452303,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.pairL2",
+      "p": 0.018198180181981802,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 742,
+      "point": 0.013535149321212013,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.sim.S4",
+      "p": 0.019239903800480997,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 101,
+      "point": 0.10596326136425076,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.pairL4",
+      "p": 0.021497850214978503,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1431,
+      "point": 0.018611693454460742,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.C1",
+      "p": 0.023997600239976002,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1458,
+      "point": -0.007478528581167241,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.C5",
+      "p": 0.025697430256974303,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 456,
+      "point": 0.034006892230576465,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.condLin4",
+      "p": 0.026297370262973702,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.004513492914686883,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.condRest4",
+      "p": 0.027297270272972702,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.002291802992854128,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.rest4",
+      "p": 0.0331966803319668,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.006287277893551068,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.R_density5",
+      "p": 0.039196080391960805,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 746,
+      "point": -0.00029809354008667355,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "all.block.R_frontier4",
+      "p": 0.041695830416958304,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.004610795414217634,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.sim.density4",
+      "p": 0.050879745601271995,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 65,
+      "point": 0.046065525779991665,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.condS4",
+      "p": 0.051394860513948606,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 101,
+      "point": 0.10596326136425076,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.pairL2",
+      "p": 0.058194180581941805,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1476,
+      "point": 0.00807075619459337,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.R_density4",
+      "p": 0.0674932506749325,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.003132384354902407,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.condRest5",
+      "p": 0.06939306069393061,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 1486,
+      "point": -0.00016669703328809366,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.C1",
+      "p": 0.07439256074392561,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 726,
+      "point": -0.006888114945966185,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.linear4",
+      "p": 0.08459154084591541,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.0013053639038528774,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.linear5",
+      "p": 0.08459154084591541,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.00006526819519264383,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.condLin4",
+      "p": 0.09199080091990801,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.002241988879765146,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.pairL3",
+      "p": 0.09629037096290372,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1470,
+      "point": 0.006898882753682562,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.rest4",
+      "p": 0.09679032096790322,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.0033054315103647237,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.C0",
+      "p": 0.10218978102189781,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.0031095007067547236,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.A",
+      "p": 0.10378962103789621,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": -0.026200275935351264,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.pairL3",
+      "p": 0.104989501049895,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 739,
+      "point": 0.009897745299543919,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.C3",
+      "p": 0.11598840115988401,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 668,
+      "point": 0.013963739188290025,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.R_opportunity4",
+      "p": 0.1257874212578742,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": -0.0020340226341101627,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.sim.G41",
+      "p": 0.12785936070319648,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 52,
+      "point": 0.024261706335666412,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.C1",
+      "p": 0.13008699130086993,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 732,
+      "point": -0.008064102760341906,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.R_density4",
+      "p": 0.13658634136586342,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.004013752246245423,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.sim.density4",
+      "p": 0.14304428477857611,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 36,
+      "point": 0.04612399932462907,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.C3",
+      "p": 0.15948405159484053,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1346,
+      "point": 0.009031463006203121,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.rest5",
+      "p": 0.1695830416958304,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 1486,
+      "point": -0.00016587509741420987,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.missDelta",
+      "p": 0.20407959204079593,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 52,
+      "point": 0.024261706335666412,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.condRest5",
+      "p": 0.21487851214878512,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 740,
+      "point": -0.00021508806617555183,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.condLin5",
+      "p": 0.2318768123187681,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 740,
+      "point": 0.00008785751843048964,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.R_density5",
+      "p": 0.2323767623237676,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 740,
+      "point": -0.00012723054774505964,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "all.block.condRest4",
+      "p": 0.23317668233176683,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.0008903954751380193,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.C4",
+      "p": 0.23737626237376264,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 528,
+      "point": -0.013114778739778746,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.sim.B",
+      "p": 0.24026379868100659,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.023582553648711004,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.R_opportunity4",
+      "p": 0.24137586241375864,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.0014784110593151873,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.sim.density5",
+      "p": 0.25409372953135234,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 7,
+      "point": -0.04521834089085821,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.C5",
+      "p": 0.2592740725927407,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 442,
+      "point": -0.017480068950657263,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.B",
+      "p": 0.25997400259974,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.023582553648711004,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.R_density4",
+      "p": 0.2646735326467353,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.002243870237413366,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.sim.S5",
+      "p": 0.2657486712566437,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 2,
+      "point": 0.3125168202509858,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.pairL1",
+      "p": 0.26917308269173085,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.005156000129011276,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.missDelta",
+      "p": 0.293970602939706,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 24,
+      "point": -0.02412788441408731,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.sim.G41",
+      "p": 0.31186844065779673,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 24,
+      "point": -0.02412788441408731,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.C4",
+      "p": 0.33626637336266374,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1049,
+      "point": -0.008099550592400877,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.condRest5",
+      "p": 0.34136586341365865,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 746,
+      "point": -0.00011869520441849708,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.condLin5",
+      "p": 0.36176382361763826,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 746,
+      "point": -0.00017939833566818047,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.sim.density5",
+      "p": 0.36429817850910745,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 5,
+      "point": -0.044475556180932296,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.A",
+      "p": 0.37566243375662434,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": 0.018945695082713602,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.C6",
+      "p": 0.3828617138286171,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 738,
+      "point": 0.005407149309588266,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.pairL4",
+      "p": 0.40785921407859216,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 712,
+      "point": 0.009089085072231138,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.C0",
+      "p": 0.42245775422457754,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": -0.001934861730659615,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.R_opportunity5",
+      "p": 0.42455754424557546,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 746,
+      "point": 0.0003510444568308775,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "all.block.C5",
+      "p": 0.46355364463553644,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 898,
+      "point": 0.00866475766253046,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.R_frontier5",
+      "p": 0.4694530546945305,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 1486,
+      "point": -0.00010060690222156591,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.C2",
+      "p": 0.47165283471652836,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 630,
+      "point": 0.008015873015872881,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.R_opportunity5",
+      "p": 0.48525147485251474,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 740,
+      "point": -0.0001281792368392967,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.pairL3",
+      "p": 0.48775122487751227,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 731,
+      "point": 0.0038672009186736253,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.sim.G41",
+      "p": 0.4995425022874886,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 76,
+      "point": 0.008980782941007343,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.C2",
+      "p": 0.5225477452254774,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1263,
+      "point": 0.0049146024205405725,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.condS5",
+      "p": 0.5383352150261727,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 5,
+      "point": -0.09617293327141727,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "all.block.missDelta",
+      "p": 0.5462453754624538,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 76,
+      "point": 0.008980782941007343,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.sim.S5",
+      "p": 0.598602006989965,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 5,
+      "point": -0.09617293327141727,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.condRest4",
+      "p": 0.6148385161483851,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 746,
+      "point": -0.0004997406684409627,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.R_opportunity5",
+      "p": 0.6220377962203779,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 1486,
+      "point": 0.00011240008717009258,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.sim.density5",
+      "p": 0.644841775791121,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 2,
+      "point": -0.047075302665673,
+      "context": "全中机会数 2，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "all.block.condLin5",
+      "p": 0.6459354064593541,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 1486,
+      "point": -0.000046309956103566815,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "late.block.C3",
+      "p": 0.6601339866013398,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 678,
+      "point": 0.0041719342604298075,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.pairL2",
+      "p": 0.6905309469053095,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 734,
+      "point": 0.002546805649700953,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.C0",
+      "p": 0.7193280671932807,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": 0.0005771357146207453,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.rest5",
+      "p": 0.754024597540246,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 746,
+      "point": -0.00008150253168031825,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "all.block.A",
+      "p": 0.8007199280071993,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 1486,
+      "point": -0.0035361478199566294,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.C4",
+      "p": 0.817918208179182,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 521,
+      "point": -0.0030169393413155064,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.sim.S4",
+      "p": 0.8301708491457542,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 36,
+      "point": 0.01628413084960047,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "late.block.R_frontier5",
+      "p": 0.8421157884211579,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 746,
+      "point": 0.00005295091674420637,
+      "context": "全中机会数 5，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.condS4",
+      "p": 0.8541145885411459,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 36,
+      "point": 0.01628413084960047,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.C2",
+      "p": 0.8634136586341365,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 633,
+      "point": 0.0018280297901150783,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "all.block.condS5",
+      "p": 0.880561122244489,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 7,
+      "point": 0.02059556773498361,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "all.sim.S5",
+      "p": 0.8935655321723391,
+      "holm": 1,
+      "grade": "D",
+      "denominator": 7,
+      "point": 0.02059556773498361,
+      "context": "全中机会数 7，有效事件数与时间轴分母分开看"
+    },
+    {
+      "id": "early.block.rest4",
+      "p": 0.9022097790220978,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.0002994079943417369,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.D",
+      "p": 0.926907309269073,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": -0.002617722286640327,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.linear4",
+      "p": 0.926907309269073,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": -0.000089560391038524,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.linear5",
+      "p": 0.926907309269073,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": -0.000004478019551926239,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.sim.D",
+      "p": 0.9271253643731782,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": -0.002617722286640327,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.R_frontier4",
+      "p": 0.9397060293970603,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": 0.00020984760330320363,
+      "context": "探索性关联，未通过多重校正"
+    },
+    {
+      "id": "early.block.condLin4",
+      "p": 0.9691030896910309,
+      "holm": 1,
+      "grade": "B",
+      "denominator": 740,
+      "point": -0.000047932755439740834,
+      "context": "探索性关联，未通过多重校正"
+    }
+  ],
+  "earlyCondS5": {
+    "support": [
+      {
+        "issue": "17039",
+        "value": 0.06749500499500494
+      },
+      {
+        "issue": "19121",
+        "value": 0.5575386355069667
+      }
+    ],
+    "maxDeviation": 0.24502181525598088,
+    "block": {
+      "originalN": 741,
+      "validN": 740,
+      "comparableN": 2,
+      "effectiveB": 8895,
+      "failed": 1105,
+      "effRange": [
+        1,
+        8
+      ],
+      "effMean": 2.344125913434514,
+      "sum": {
+        "point": 0.6250336405019716,
+        "bootstrapMean": 0.7330470590120933,
+        "ci95": [
+          0.06749500499500494,
+          1.875100921505915
+        ]
+      },
+      "mean": {
+        "point": 0.3125168202509858,
+        "bootstrapMean": 0.3137414374341322,
+        "ci95": [
+          0.06749500499500494,
+          0.5575386355069667
+        ],
+        "p": 0.00011241007194244605
+      }
+    },
+    "conditional": {
+      "windows": 2,
+      "observedMean": 0.3125168202509858,
+      "referenceMean": -0.0004531797489802295,
+      "reference95": [
+        -0.5356974654633,
+        0.5669811059652714
+      ],
+      "twoSided": 0.2657486712566437,
+      "mcSE": 0.0009877406415197566
+    },
+    "note": "有效区块均值只能是两个正值的加权平均，最大偏移小于观测均值的绝对值，双侧超越次数必为零。加一修正给出可达最小 p。重复抽样无法补充未观察到的取值，Holm 也不能修复这种退化。"
+  },
+  "G41": {
+    "gap": {
+      "originalN": 1490,
+      "validN": 1486,
+      "comparableN": 76,
+      "effectiveB": 10000,
+      "failed": 0,
+      "effRange": [
+        43,
+        116
+      ],
+      "effMean": 76.1105,
+      "sum": {
+        "point": -43.062592541759024,
+        "bootstrapMean": -43.18586162835213,
+        "ci95": [
+          -54.70251352468723,
+          -32.53399874280826
+        ]
+      },
+      "mean": {
+        "point": -0.5666130597599871,
+        "bootstrapMean": -0.566876474521446,
+        "ci95": [
+          -0.6017330469521409,
+          -0.5268649781486665
+        ],
+        "p": 0.00009999000099990002
+      }
+    },
+    "expected": -0.5755938427009946,
+    "centered": {
+      "originalN": 1490,
+      "validN": 1486,
+      "comparableN": 76,
+      "effectiveB": 10000,
+      "failed": 0,
+      "effRange": [
+        43,
+        116
+      ],
+      "effMean": 76.1105,
+      "sum": {
+        "point": 0.682539503516558,
+        "bootstrapMean": 0.6219408417637916,
+        "ci95": [
+          -1.508063265940873,
+          2.7430813764508652
+        ]
+      },
+      "mean": {
+        "point": 0.008980782941007343,
+        "bootstrapMean": 0.008603732696699423,
+        "ci95": [
+          -0.01893406900708424,
+          0.03834592702862948
+        ],
+        "p": 0.5462453754624538
+      }
+    },
+    "lower": 76,
+    "higher": 0,
+    "tied": 0,
+    "conditional": {
+      "windows": 76,
+      "observedMean": 0.008980782941007343,
+      "referenceMean": 0.000006570663909323441,
+      "reference95": [
+        -0.0258735182510929,
+        0.026124063946719345
+      ],
+      "twoSided": 0.4995425022874886,
+      "mcSE": 0.0011180335207314738
+    },
+    "note": "原始差以开奖后 G41 为条件，零中心不反映漏选的选择效应。扣除各期条件期望后没有足够证据提出号码替换规则。"
+  },
+  "familyChanged": false
+}

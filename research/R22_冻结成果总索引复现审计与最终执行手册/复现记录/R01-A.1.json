@@ -1,0 +1,26 @@
+{
+  "study": "R01-A.1",
+  "entry": [
+    "R01A1_修正脚本.js"
+  ],
+  "before": "32d97cf2113e3b6d18a72bc186988a37d68aa4f29e668d9761a83c0754b144af",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R01A1_修正脚本.js",
+      "exit": 0,
+      "stdout": "e15c22f15db1083c5fdee8d903a2187af3151501cea3bbd801f3cc96c1b32715",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": null,
+  "restore": null,
+  "final": "4ec5e18f91289459bdd85e3a78ed9c2435e0f06565634f989cef3e5ffc6eedf1",
+  "changed": [
+    "R01A1_修正汇总.json"
+  ],
+  "finalAudit": null,
+  "state": "PASS"
+}

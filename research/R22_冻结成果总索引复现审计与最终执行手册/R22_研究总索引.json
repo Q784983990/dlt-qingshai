@@ -1,0 +1,4904 @@
+[
+  {
+    "study": "R01",
+    "title": "平均覆盖对照研究",
+    "priority": false,
+    "path": "../R01_平均覆盖对照研究",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R01_平均覆盖对照研究/R01_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [],
+    "outputs": [
+      {
+        "path": "../R01_平均覆盖对照研究/R01_audit.json",
+        "bytes": 393830,
+        "sha256": "f0710e73c437842b328057d36f39a75a61a2431df1c89b0f3bded5b1ba1164b8"
+      },
+      {
+        "path": "../R01_平均覆盖对照研究/R01_frontier_analysis.json",
+        "bytes": 476170,
+        "sha256": "f878f5d057d74f8bc0cbb495d149fde5d8a1c47178d5759f4add5488ff7a598f"
+      },
+      {
+        "path": "../R01_平均覆盖对照研究/R01_perwindow.jsonl",
+        "bytes": 1224496,
+        "sha256": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b"
+      },
+      {
+        "path": "../R01_平均覆盖对照研究/R01_role_analysis.json",
+        "bytes": 4495,
+        "sha256": "be63d00a26f0bbc9500936b90826cebc7427ad45f41c097912a444e56104454c"
+      },
+      {
+        "path": "../R01_平均覆盖对照研究/R01_run.js",
+        "bytes": 27306,
+        "sha256": "338323d88d0849bb0cda8de7db04819e3a72471f4af35c9f11d95fc95ca32fa2"
+      },
+      {
+        "path": "../R01_平均覆盖对照研究/R01_summary.json",
+        "bytes": 19187,
+        "sha256": "3bc1a8d68763677020a4fe69c5abb9d43738f6754f11ed4b37390168bee05ac7"
+      },
+      {
+        "path": "../R01_平均覆盖对照研究/R01_研究报告.md",
+        "bytes": 11175,
+        "sha256": "f54d48a801828676331d4c6ec3418a957eda1e9d82fcf7b429be9c8d7a5bd903"
+      }
+    ],
+    "report": "../R01_平均覆盖对照研究/R01_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "M0复现累计1995，至少中4为25期；M2对照未显示稳定差异。",
+    "limitations": "区间以R01-A.1为准。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R01-A",
+    "title": "研究补正",
+    "priority": false,
+    "path": "../R01-A_研究补正",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R01-A_研究补正/R01A_统计校验脚本.js",
+    "verificationSteps": [
+      "../R01-A_研究补正/R01A_统计校验脚本.js"
+    ],
+    "instructions": "../R01-A_研究补正/R01A_补正报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01"
+    ],
+    "outputs": [
+      {
+        "path": "../R01-A_研究补正/R01A_npz_verification.json",
+        "bytes": 2997,
+        "sha256": "63c18e41a531f725710037cb0d1479d1c9a2022c9823e5ad148572b5ca4fdaa5"
+      },
+      {
+        "path": "../R01-A_研究补正/R01A_第26128期核对.json",
+        "bytes": 985,
+        "sha256": "26966e4637947bfd8b04b1951b923389db6aecf48ce24ba5f8f7c1b6531172c7"
+      },
+      {
+        "path": "../R01-A_研究补正/R01A_统计校验脚本.js",
+        "bytes": 12318,
+        "sha256": "87a4a070173f9c0d5b04960cad7e5c39a357166a43a7d144bd79b03af243a10d"
+      },
+      {
+        "path": "../R01-A_研究补正/R01A_补正报告.md",
+        "bytes": 7946,
+        "sha256": "45c3a60994b2f0c40edff86d81e6311da0031f9431cd574a93572e3c3d4ff59f"
+      },
+      {
+        "path": "../R01-A_研究补正/R01A_补正汇总.json",
+        "bytes": 5443,
+        "sha256": "6f69b0c2f75acc8a334c2cfd591fe299244c6fa6575534dd1a0226ab9cf3319f"
+      }
+    ],
+    "report": "../R01-A_研究补正/R01A_补正报告.md",
+    "label": "前区历史描述",
+    "conclusion": "按原始时间轴校正换号窗口重采样，区间含零。",
+    "limitations": "技术校验以R01-A.1为准。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R01-A.1",
+    "title": "最终修补",
+    "priority": false,
+    "path": "../R01-A.1_最终修补",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R01-A.1_最终修补/R01A1_修正脚本.js",
+    "verificationSteps": [
+      "../R01-A.1_最终修补/R01A1_修正脚本.js"
+    ],
+    "instructions": "../R01-A.1_最终修补/R01A1_修正说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01",
+      "R01-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R01-A.1_最终修补/R01A1_修正汇总.json",
+        "bytes": 6699,
+        "sha256": "ba6479801b40943744622416dbbe453536c287af85cda77d72b84cce070a4778"
+      },
+      {
+        "path": "../R01-A.1_最终修补/R01A1_修正脚本.js",
+        "bytes": 15475,
+        "sha256": "3fbbdf8b77dedcac0a60c38ebe91344bbfdd14f8208b1c19cd5ab55ff0baa3eb"
+      },
+      {
+        "path": "../R01-A.1_最终修补/R01A1_修正说明.md",
+        "bytes": 3977,
+        "sha256": "4a80ef7d95c5f0446638be16cbbb416424149beca5c6b6eafb3bc3cd5ceb7825"
+      }
+    ],
+    "report": "../R01-A.1_最终修补/R01A1_修正说明.md",
+    "label": "前区历史描述",
+    "conclusion": "1486窗独立核对M0；两方案各覆盖40252组。",
+    "limitations": "等规模不表示中奖效果相同。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R02",
+    "title": "动作结构与路径相似度归因研究",
+    "priority": false,
+    "path": "../R02_动作结构与路径相似度归因研究",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R02_动作结构与路径相似度归因研究/R02_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01"
+    ],
+    "outputs": [
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_audit.json",
+        "bytes": 41,
+        "sha256": "eb34b1c8efdd94351e2188b374d84a3138b5526c841cfcecb328413dddffc211"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_conditional_baseline.json",
+        "bytes": 1435454,
+        "sha256": "a43db3bc9af2bbc11cfbdfc1cb73934b0accfd5ea1f8c48efa957a041f7e182d"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_highhit_cases.json",
+        "bytes": 53549,
+        "sha256": "22faeb588f3c35f075728aac19478247be8e705df236f44c4eac5f4dfa236c16"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_perwindow.jsonl",
+        "bytes": 340302,
+        "sha256": "fd4c70d5970caf4d1a0ce4ebb9d977605ce34d92c274f4a0f849c0717236c72d"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_pool126.json",
+        "bytes": 658905,
+        "sha256": "fa7499e87f73e40f5460be502ff64d09bd645244fbce1a9442deef65cdb45f16"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_run.js",
+        "bytes": 13168,
+        "sha256": "1878290887ae4a0734a22273dbfc3992058e0836ac07f7e9ed36b4b90aeb2078"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_similarity_summary.json",
+        "bytes": 86228,
+        "sha256": "21c5110747b06c5f1c83ee7607c71c44b384eb36b77f341007b7ed624c924417"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_summary.js",
+        "bytes": 7086,
+        "sha256": "88e8ff4a6b915994309b9a14f3dfe88bc3a9bdfda0696c99df2185e5818d1113"
+      },
+      {
+        "path": "../R02_动作结构与路径相似度归因研究/R02_研究报告.md",
+        "bytes": 8120,
+        "sha256": "1a035cd30db64e8f24ec007204e1cc70b0ff3fbef4d5740a488b5612730c6f80"
+      }
+    ],
+    "report": "../R02_动作结构与路径相似度归因研究/R02_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "高命中条件下未观察到稳定的额外相似性。",
+    "limitations": "原强归因表述已由R02-A撤回。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R02-A",
+    "title": "遗漏号码与路径补全诊断",
+    "priority": false,
+    "path": "../R02-A_遗漏号码与路径补全诊断",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R02-A_遗漏号码与路径补全诊断/R02A_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 28,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01",
+      "R02"
+    ],
+    "outputs": [
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_audit.json",
+        "bytes": 233,
+        "sha256": "d0a55886ac1c743ed8f91e54ef4a5c805b9ac10ddbfcd02ac8aaf7a1e74e66cf"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_completion235.json",
+        "bytes": 89421,
+        "sha256": "a0a4194a172ef3f60a914c935f3f15f3f775345e8311e74e1fe736a1896cdc5b"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_completion_comparison.json",
+        "bytes": 1040,
+        "sha256": "6f110cf94aae6e2a54dc61850145985ca750eebc9f51d6f912b883988c6f08be"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_conditional_levels.json",
+        "bytes": 14707,
+        "sha256": "96e75263190c71694e33762dd4cc21637cb910b00ee075713f03616021afe84a"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_missing_numbers.json",
+        "bytes": 17239,
+        "sha256": "ffc829380fcd0a2568a1de42aff911958ad1fab5f93261c1b2d593a26edec759"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_pool126_summary.json",
+        "bytes": 2209,
+        "sha256": "6c9a7fb2174288a50797149a0ce16cb369331b6342fe2f9cec8c5e361ea9366c"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_role_summary.json",
+        "bytes": 4350,
+        "sha256": "d09352a09aa54911def47f22741f3e85cffd3a3d34ebe8f76f3f10d318d2820f"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_run.js",
+        "bytes": 12340,
+        "sha256": "18fb8aa68a1f7c50c50863f7aae5f57e1d23f389f0e69fa83a2ab039b1a885df"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_summary.js",
+        "bytes": 6103,
+        "sha256": "b4a5822d88ef275e0134e07846928fdfaba3bc5856e893c5025161f5b3b956be"
+      },
+      {
+        "path": "../R02-A_遗漏号码与路径补全诊断/R02A_研究报告.md",
+        "bytes": 6681,
+        "sha256": "38bf361773ab753d43f78fc5b18b314fdef3753385c7fcfcf6b6999359295484"
+      }
+    ],
+    "report": "../R02-A_遗漏号码与路径补全诊断/R02A_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "47条模型期记录、30条去重期池，条件共现未超出机械参考。",
+    "limitations": "不能解释整体高命中的成因。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R03",
+    "title": "逐层排除归因研究",
+    "priority": false,
+    "path": "../R03_逐层排除归因研究",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R03_逐层排除归因研究/R03_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 28,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01",
+      "R02",
+      "R02-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R03_逐层排除归因研究/R03_D_cases.json",
+        "bytes": 3170,
+        "sha256": "1e84d04f44f1a5392f869be17b7c7ec37229604190fd892f3d9f06e5ff92036f"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_audit.json",
+        "bytes": 696,
+        "sha256": "564e43ea4db731aeb4f284d2666fc8d1b7e5aaf78726a60b2124232b3fbb1924"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_conditional_baseline.json",
+        "bytes": 8833,
+        "sha256": "1cc189a5fbea73931e4855ac5cadeca05094c6dcd126d95acb43a940447281cd"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_exclusion_records.json",
+        "bytes": 14433,
+        "sha256": "2efd801fd3d8530b5a5a290d6cd1f4a54d622480ca6e3bd52ed38d2c76dab047"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_joint_completion.json",
+        "bytes": 1243151,
+        "sha256": "f83736c882fd2dfb283c90ee97cc8b3ecc9bf0c9bd0bf34ce107cca23175d93b"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_layer_sets.json",
+        "bytes": 64967,
+        "sha256": "fa62b49d4074dbf65191e6c169903a901253045bc58bb86fa6f8dd386e437f76"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_run.js",
+        "bytes": 19595,
+        "sha256": "30581d212c2043d1bc0bd701f6aa0be2147994ed7238490ee7f1462a34e75cd9"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_summary.json",
+        "bytes": 10328,
+        "sha256": "a6834c75c29b5ce2bc806d534d0d75a8b006e276dea0aa95be95615ee32c6ef1"
+      },
+      {
+        "path": "../R03_逐层排除归因研究/R03_研究报告.md",
+        "bytes": 6496,
+        "sha256": "93804622803c9b70d7699294bd5aea1014472a33a38bb06901253671a2d4f8e1"
+      }
+    ],
+    "report": "../R03_逐层排除归因研究/R03_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "事后排除最多在指定完整路径层，其次为九码压缩层。",
+    "limitations": "角色映射以R03-A系列为准。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R03-A",
+    "title": "角色映射与审计补正",
+    "priority": false,
+    "path": "../R03-A_角色映射与审计补正",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R03-A_角色映射与审计补正/R03A_补正报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 28,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R03",
+      "R02-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_D_cases_corrected.json",
+        "bytes": 7030,
+        "sha256": "c481d78d9677707fd8ba65c4c423ecd7be51f6aa0fd53cc3e20811d2736fd27a"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_audit.json",
+        "bytes": 4273,
+        "sha256": "206c9e5ee05987e267da8394f3d26d0e179795fed0156d72ab30d73533a76b6a"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_conditional_diff.js",
+        "bytes": 1817,
+        "sha256": "85336f26144aecd965b780edf1b784f2f4a5228d094c20e9d7a9c5d42a5fdcec"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_consistency_check.json",
+        "bytes": 9210,
+        "sha256": "4a2e8d61018a7ad5cc1ff322791919928e6e3c7d71b46f3be5d4775477e87b3f"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_layer_details.json",
+        "bytes": 146762,
+        "sha256": "42ac7011fb65bbb2c95c5d1b40c4953ef575804f49e064d7673f84e104d9f3ed"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_npz_verification.json",
+        "bytes": 2997,
+        "sha256": "63c18e41a531f725710037cb0d1479d1c9a2022c9823e5ad148572b5ca4fdaa5"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_perrecord_baseline.json",
+        "bytes": 55676,
+        "sha256": "50d5c216905da3d68f2702aba6977a475ec359a6cb33fc38d764a34c61958007"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_run.js",
+        "bytes": 20396,
+        "sha256": "8f30434132389e3e4a4fd684a60cf9bf714c356fa21152b6420d799dd85e2c6c"
+      },
+      {
+        "path": "../R03-A_角色映射与审计补正/R03A_补正报告.md",
+        "bytes": 4748,
+        "sha256": "6d50bdab4299de165c2d6ea61a9f278d1e10daa7beb94fd6ca247ebe008fe048"
+      }
+    ],
+    "report": "../R03-A_角色映射与审计补正/R03A_补正报告.md",
+    "label": "前区历史描述",
+    "conclusion": "纠正角色与号码错位，保持原九码池和路径。",
+    "limitations": "不据遗漏号码制定补号规则。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R03-A.1",
+    "title": "最终技术验收",
+    "priority": false,
+    "path": "../R03-A.1_最终技术验收",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R03-A.1_最终技术验收/R03A1_verify.js",
+    "verificationSteps": [
+      "../R03-A.1_最终技术验收/R03A1_verify.js"
+    ],
+    "instructions": "../R03-A.1_最终技术验收/R03A1_验收说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 28,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R03",
+      "R03-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R03-A.1_最终技术验收/R03A1_U3_minus_pool.json",
+        "bytes": 27014,
+        "sha256": "67a96ff33592df994d4949d8427e49b975fe6cc4c71c306303fd59c6903e25dd"
+      },
+      {
+        "path": "../R03-A.1_最终技术验收/R03A1_conditional42.json",
+        "bytes": 27900,
+        "sha256": "6fb1ff4354fe172eae21695fe56734d6075d5afaa24985e74bc346210dfcc2ce"
+      },
+      {
+        "path": "../R03-A.1_最终技术验收/R03A1_final_audit.json",
+        "bytes": 3275,
+        "sha256": "4f68c0b79d62953e76f58058bcc7a7733090969d6ce37b73af731864a8e65967"
+      },
+      {
+        "path": "../R03-A.1_最终技术验收/R03A1_input_verification.json",
+        "bytes": 3253,
+        "sha256": "a81aa61b313534607265d04907c970af6fffea43476915d407496ffba01d8f13"
+      },
+      {
+        "path": "../R03-A.1_最终技术验收/R03A1_negative_tests.json",
+        "bytes": 669,
+        "sha256": "66adcbeed29b120606bad46655100e9eda2db3347517467dc36440d70bc1d865"
+      },
+      {
+        "path": "../R03-A.1_最终技术验收/R03A1_verify.js",
+        "bytes": 13898,
+        "sha256": "32769e73b71106f6e119eafb093e659fed7f97624fe1fce7473643477cbdc4fa"
+      },
+      {
+        "path": "../R03-A.1_最终技术验收/R03A1_验收说明.md",
+        "bytes": 2604,
+        "sha256": "28ad6371621be2b3952febd87c66a9785b4d18a9fd863a6ca76679d1a3293f2f"
+      }
+    ],
+    "report": "../R03-A.1_最终技术验收/R03A1_验收说明.md",
+    "label": "前区历史描述",
+    "conclusion": "核对42组条件统计和10条角色记录。",
+    "limitations": "旧验收范围由后续补正扩展。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R03-A.2",
+    "title": "统一验收与错误阻断",
+    "priority": false,
+    "path": "../R03-A.2_统一验收与错误阻断",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R03-A.2_统一验收与错误阻断/R03A2_verify.js",
+    "verificationSteps": [
+      "../R03-A.2_统一验收与错误阻断/R03A2_verify.js"
+    ],
+    "instructions": "../R03-A.2_统一验收与错误阻断/R03A2_验收说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 28,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R03",
+      "R03-A",
+      "R03-A.1"
+    ],
+    "outputs": [
+      {
+        "path": "../R03-A.2_统一验收与错误阻断/R03A2_final_audit.json",
+        "bytes": 6106,
+        "sha256": "91e03b67c9d9d8c0cb435cd06c1d3c2a0249148828c051dc0e931504fac0edb9"
+      },
+      {
+        "path": "../R03-A.2_统一验收与错误阻断/R03A2_input_manifest.json",
+        "bytes": 3171,
+        "sha256": "f82897788f9c16a1d9cfec62b768e99b30206d7fd556e240c9fafc04e3d9a6d6"
+      },
+      {
+        "path": "../R03-A.2_统一验收与错误阻断/R03A2_negative_tests.json",
+        "bytes": 2765,
+        "sha256": "f0055195559706efe908c97886273f0d490057d93557ff9c992894892e302723"
+      },
+      {
+        "path": "../R03-A.2_统一验收与错误阻断/R03A2_validation_results.json",
+        "bytes": 10218,
+        "sha256": "29771847d0b0c99eed4aa8c05e47f7eff0d99d89fa103114a455c93594c9a850"
+      },
+      {
+        "path": "../R03-A.2_统一验收与错误阻断/R03A2_verify.js",
+        "bytes": 23044,
+        "sha256": "d5052de7249e47ec0af5b9b9e1abb8b12c45267f53c07e729f00a78a9f5570eb"
+      },
+      {
+        "path": "../R03-A.2_统一验收与错误阻断/R03A2_验收说明.md",
+        "bytes": 2872,
+        "sha256": "e485bc54b50336fe8f955506e22e9edc9a79c67a1c9572159b70e7cda7af8161"
+      }
+    ],
+    "report": "../R03-A.2_统一验收与错误阻断/R03A2_验收说明.md",
+    "label": "前区历史描述",
+    "conclusion": "统一验收及错误阻断，12项注入。",
+    "limitations": "完整性以后续R03-A.3为准。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R03-A.3",
+    "title": "数据完整性补正",
+    "priority": false,
+    "path": "../R03-A.3_数据完整性补正",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R03-A.3_数据完整性补正/R03A3_verify.js",
+    "verificationSteps": [
+      "../R03-A.3_数据完整性补正/R03A3_verify.js"
+    ],
+    "instructions": "../R03-A.3_数据完整性补正/R03A3_验收说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 28,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R03",
+      "R03-A",
+      "R03-A.2"
+    ],
+    "outputs": [
+      {
+        "path": "../R03-A.3_数据完整性补正/R03A3_final_audit.json",
+        "bytes": 7666,
+        "sha256": "96b030a92f902aca32cfe7ed405caa24d980800bfed5efc3d0f7f012a02969ce"
+      },
+      {
+        "path": "../R03-A.3_数据完整性补正/R03A3_input_manifest.json",
+        "bytes": 4294,
+        "sha256": "d719b873a8ecf729e220bdd14982ffc705147ecd1335aa0781bc4567b1b2a4f6"
+      },
+      {
+        "path": "../R03-A.3_数据完整性补正/R03A3_negative_tests.json",
+        "bytes": 4217,
+        "sha256": "2f41b94a4c0b20e48ed4009268f821c9193535769624ee1fdcc469e05bd0cd66"
+      },
+      {
+        "path": "../R03-A.3_数据完整性补正/R03A3_validation_results.json",
+        "bytes": 10225,
+        "sha256": "a88e4b9298be8b34ce788740dae0d69416b21554c24b19459a273c2565835245"
+      },
+      {
+        "path": "../R03-A.3_数据完整性补正/R03A3_verify.js",
+        "bytes": 26229,
+        "sha256": "1df7e0bfd875a6f8aba3e4b78143013c9b7ae1041ace26e920bfb0deb3002af4"
+      },
+      {
+        "path": "../R03-A.3_数据完整性补正/R03A3_验收说明.md",
+        "bytes": 2493,
+        "sha256": "dd2b36f5bc63f820c8feecb84ab97982516639e8f8e87708dba956fad9d3fa11"
+      }
+    ],
+    "report": "../R03-A.3_数据完整性补正/R03A3_验收说明.md",
+    "label": "前区历史描述",
+    "conclusion": "18项注入检验遗漏、重复及字段完整性。",
+    "limitations": "仅工程复核。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R04",
+    "title": "完整路径选型依据研究",
+    "priority": false,
+    "path": "../R04_完整路径选型依据研究",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R04_完整路径选型依据研究/R04_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [],
+    "outputs": [
+      {
+        "path": "../R04_完整路径选型依据研究/R04_active_coverage.json",
+        "bytes": 353476,
+        "sha256": "df6401ebd23d7f27bd77b78081afa21c2454428a84c243e40acddfa588b1e385"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_audit.json",
+        "bytes": 712,
+        "sha256": "7c634c28ebc8f59f1a7e21a373156c4feaaddc156a207094311eefe0f0edfe98"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_model_comparison.json",
+        "bytes": 567,
+        "sha256": "6e90b3765a91859594da1a4f19c268ce024048f5cd6c10edd1ddd2c06f2fc50a"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_paired_statistics.json",
+        "bytes": 576,
+        "sha256": "2677756cfe2a46093d479acbd0764a30eb85cfab832b7e40d053a076636ff3e4"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_path_details.jsonl",
+        "bytes": 16662668,
+        "sha256": "d942c58f9e7631aada09d61f2f09706632eb2a301368faa897d27c6a3af84d47"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_perwindow.jsonl",
+        "bytes": 686821,
+        "sha256": "20d265a432fafaa203d11c3341dc0aa6d178137faf7fb9d318b7b0f27b97caff"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_run.js",
+        "bytes": 15069,
+        "sha256": "4d0bf48f9796f8f10d4bcca43ab527d765bd4063d96474c6f016677346294d60"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_worker.js",
+        "bytes": 3753,
+        "sha256": "7ea0bbb8325a857f31c07013f8935e96d82ba69fd8cbea3ebd43f2b73b9e04ef"
+      },
+      {
+        "path": "../R04_完整路径选型依据研究/R04_研究报告.md",
+        "bytes": 5035,
+        "sha256": "3109b7951c41c8e39924a662bfbfd78bbc1d8d39450e73ad464140f0c8f6cce0"
+      }
+    ],
+    "report": "../R04_完整路径选型依据研究/R04_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "P0路径命中11期，P1为12期。",
+    "limitations": "平均秩及编码修正见R04-A。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R04-A",
+    "title": "统计补正",
+    "priority": false,
+    "path": "../R04-A_统计补正",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R04-A_统计补正/R04A_verify.js",
+    "verificationSteps": [
+      "../R04-A_统计补正/R04A_verify.js"
+    ],
+    "instructions": "../R04-A_统计补正/R04A_补正报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R04"
+    ],
+    "outputs": [
+      {
+        "path": "../R04-A_统计补正/R04A_active_baseline.json",
+        "bytes": 8266,
+        "sha256": "6791a992f7113cf9cb4c30dbf43b2d16f27d0892cc9f7fe99e5424b9d2f36b45"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_audit.json",
+        "bytes": 412,
+        "sha256": "642f4f59a8a1943e04fe0ff27623b331b7da7eb394cd8dc229463f98406c979a"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_block_bootstrap.json",
+        "bytes": 957,
+        "sha256": "9784e2106b747731222848f81f21b63fb4a254eff83f260f09758cefa3eabdaf"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_encoding_check.json",
+        "bytes": 116,
+        "sha256": "118eee7f3caacd3063d0ada6dff8df86609528a89111c54d39ef9cbf16379374"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_paired_distribution.json",
+        "bytes": 1270,
+        "sha256": "81c748ab0141f63da5ee0157afe6bd831f4e30978eaa494a3cb3ef9a8bcd1df7"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_rank_perwindow.jsonl",
+        "bytes": 163441,
+        "sha256": "9da2acfea10192ff9748b4f5acab37eaaa4c2e27742d19f779ec623a75e0bdb1"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_rank_summary.json",
+        "bytes": 2559,
+        "sha256": "6bf8d0d93c6cecf4968cc1fa1e916aa1b3f48dc34ef5fdeadf3671acd08510d9"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_verify.js",
+        "bytes": 15911,
+        "sha256": "46933fe0a1c9368e713a26c84abf4aa030b4f1d799825b5b7c27c388ce7502ba"
+      },
+      {
+        "path": "../R04-A_统计补正/R04A_补正报告.md",
+        "bytes": 5008,
+        "sha256": "2dbc7107af9a129b47c972385ec7f949675973dae75149a1585300027667288c"
+      }
+    ],
+    "report": "../R04-A_统计补正/R04A_补正报告.md",
+    "label": "前区历史描述",
+    "conclusion": "修正编码未改变路径选择，扣除规模后无充分优势证据。",
+    "limitations": "不能据此替换P0。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R05",
+    "title": "历史路径频次增量信息研究",
+    "priority": false,
+    "path": "../R05_历史路径频次增量信息研究",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R05_历史路径频次增量信息研究/R05_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 92,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R04",
+      "R04-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_block_bootstrap.json",
+        "bytes": 747,
+        "sha256": "5f3e6a923edff5c62a38a07a5f986f0e6de881b13dd184e08acfe33069d498c8"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_final_audit.json",
+        "bytes": 2702,
+        "sha256": "f07def30c6b45319b6dacfb9e9dcb95366e0858ac376bf9ce6174f77a2a0c5d8"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_frequency_summary.json",
+        "bytes": 2312,
+        "sha256": "1713bddc31426f6e9d5822d3ab3245b7c0472cb9b5e985ec558b733768d1b917"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_input_audit.json",
+        "bytes": 149,
+        "sha256": "e40920baeaf35bd2fd4ba3bf59161d1c91d86d4336a41f6080afa4fc1355d513"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_library_hit_cases.json",
+        "bytes": 36296,
+        "sha256": "5162258c6f3bc6df19fa1303e54885a63135c3a20ac0b7bccae2644af7b6c75a"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_perwindow.jsonl",
+        "bytes": 75149,
+        "sha256": "8e3b24043af389788e52c199b8a0278d00c83eb9d7712b19dbc471e023c54482"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_run.js",
+        "bytes": 13202,
+        "sha256": "c6e6964d41124be99d725a4b47c1d9366ba7fecc8c66c13c26155865d25f03f6"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_top_frequency_ties.json",
+        "bytes": 182,
+        "sha256": "fc09c942e0e4dba34f161ea7493ad01e89d49aed987a89deca4d926a79c89f0d"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_weighted_reference.json",
+        "bytes": 1891,
+        "sha256": "afa4f1b2e2c5124c52eb4d9e621ab430f4a5b0e37afe654f998ee3bc18510ad3"
+      },
+      {
+        "path": "../R05_历史路径频次增量信息研究/R05_研究报告.md",
+        "bytes": 5455,
+        "sha256": "6d0ce9b1feda0204584698a5ffbbd219ed4da8b77f01b5433f8323b54ed177c1"
+      }
+    ],
+    "report": "../R05_历史路径频次增量信息研究/R05_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "92期入库样本仅给出训练频次的弱描述性支持。",
+    "limitations": "事后入库子样本。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R06",
+    "title": "唯一最高频与并列决胜贡献研究",
+    "priority": false,
+    "path": "../R06_唯一最高频与并列决胜贡献研究",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R06_唯一最高频与并列决胜贡献研究/R06_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 92,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R04",
+      "R05"
+    ],
+    "outputs": [
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_contribution_decomposition.json",
+        "bytes": 473,
+        "sha256": "35d077401e472396b67b662b6f120a28601169dcd605fc3ab8a0c9e2db741621"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_final_audit.json",
+        "bytes": 4652,
+        "sha256": "aec009fcf931f66c92d6346f773afe7d916d3e063ff9fd32ec15ee97257a10cc"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_input_audit.json",
+        "bytes": 95,
+        "sha256": "06dea51fd7e4a0352f904f9d58308f78052a4838d2b6f075697d14a861fef73e"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_perwindow.jsonl",
+        "bytes": 370362,
+        "sha256": "ae5be7581616384c49b98971a19efaa6770a2a74f85769ff969c484320ce0616"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_run.js",
+        "bytes": 12672,
+        "sha256": "232d1235e87f84b1b1cd05edc2d5c70c5e632a82b48a9ae1bc0946d6481dc074"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_segment_stability.json",
+        "bytes": 2553,
+        "sha256": "553a3b3fbdead9f9a8bfedfce3024c2eec95a251be6ce359bb369f0dd759cd2b"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_tie_break_cases.json",
+        "bytes": 4768,
+        "sha256": "2430bca416a1cfd0ca482bfd0d1e025aadd62a2549c02fa1b86325930d589f67"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_tied_frequency.json",
+        "bytes": 1933,
+        "sha256": "f105e9957ea4d390dc292031723037630b1d06532e220cf43482171ef182f479"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_unique_frequency.json",
+        "bytes": 868,
+        "sha256": "b0ac77adfbcc02aef848819d478f8c2fabaa75b6cf8f9db0702eb3443ca2269f"
+      },
+      {
+        "path": "../R06_唯一最高频与并列决胜贡献研究/R06_研究报告.md",
+        "bytes": 5035,
+        "sha256": "a8451c34b9c9e066a0491b0e23c3faca848a202200a3b5ea5d1500303937349f"
+      }
+    ],
+    "report": "../R06_唯一最高频与并列决胜贡献研究/R06_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "92期中唯一最高频56期，并列36期，贡献方向相反。",
+    "limitations": "编码决胜证据不足。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R07",
+    "title": "开奖前唯一最高频与九码命中研究",
+    "priority": false,
+    "path": "../R07_开奖前唯一最高频与九码命中研究",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R07_开奖前唯一最高频与九码命中研究/R07_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-28",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01",
+      "R04",
+      "R06"
+    ],
+    "outputs": [
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_block_bootstrap.json",
+        "bytes": 1707,
+        "sha256": "b8514d6f15ee13d86255ab60df2aaf04ca461b0ac7097d6be7a2154341d46782"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_final_audit.json",
+        "bytes": 255,
+        "sha256": "b1fe0890067734786db37a20d2e861c1a5594b9a2f0735d677eb8e91f8bb5ff7"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_fixed_reference.json",
+        "bytes": 941,
+        "sha256": "8775628924bd3a441bff3853e84816217dd5c8515a97407175651a33b68be6e2"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_group_comparison.json",
+        "bytes": 2014,
+        "sha256": "587ee3932658e99ed11e3af5baad1782ecfc04ee11dd1bd4987a3b41ce3a6911"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_highhit_cases.json",
+        "bytes": 42011,
+        "sha256": "050c71db9d2ba4e6975fc370744a850260a1841da54ad7ae4a6498dc440b4741"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_input_audit.json",
+        "bytes": 78,
+        "sha256": "a677e6eb151409550a27a4c669810cb9a6abce5e697917f80d9bcd63226608d4"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_path_baseline.json",
+        "bytes": 2062,
+        "sha256": "f4f144478d656d968b4a562e999ff1733ec4cceed2ebf4b32766f861f1d51506"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_perwindow.jsonl",
+        "bytes": 666235,
+        "sha256": "524d7430bc6f2fbab166c64ed579fa52d0796b9994e0092d8271ac47de55e9c6"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_pool_hit_summary.json",
+        "bytes": 5175,
+        "sha256": "c8e2cd333791021b5ce86d4d1e9dede8f34a4ec44464a8aacc1fca0186488a8b"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_run.js",
+        "bytes": 20480,
+        "sha256": "929b711f956ea29c92286173c1de55e124e07202196c75851b1bebbe9c1984da"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_run.js.pre-fix",
+        "bytes": 17576,
+        "sha256": "9aac8c6be287fef99b87bdcf028ab0de88f661bff9dfcf9d08de5bab4cc0ba56"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_structure_adjusted.json",
+        "bytes": 1440,
+        "sha256": "276eb5176ba424c4f9d2db24fbcd0ad984e0ace3513301df48f59a13ab248e11"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_structure_library.json",
+        "bytes": 1966,
+        "sha256": "d36bb3996ef186a35bc10be58f0a4897c0bdb69c0a537e98ccdc5b49eb578cd9"
+      },
+      {
+        "path": "../R07_开奖前唯一最高频与九码命中研究/R07_研究报告.md",
+        "bytes": 12580,
+        "sha256": "a24c7568a233cc06ec35e5bc54aa90fb1d02dd5f07698cb9b4d3590ae708fedc"
+      }
+    ],
+    "report": "../R07_开奖前唯一最高频与九码命中研究/R07_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "唯一最高频的路径层现象未传递为九码正向表现。",
+    "limitations": "不得据此增设过滤。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R08",
+    "title": "同角色号码参与规模关联研究",
+    "priority": false,
+    "path": "../R08_同角色号码参与规模关联研究",
+    "zip": "../R08_同角色号码参与规模关联研究.zip",
+    "zipSHA256": "13e4ea54a70a66e9e9d9fee72bab060a63c3a927e75ecff06bb92f457c36b78f",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": null,
+    "verificationSteps": [],
+    "instructions": "../R08_同角色号码参与规模关联研究/R08_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 940,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R03-A.3"
+    ],
+    "outputs": [
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_action_summary.json",
+        "bytes": 2434,
+        "sha256": "6b944b11cb8b009c080af712922661075b7c6ebb9bd578e1da67a67f86331766"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_block_bootstrap.json",
+        "bytes": 5492,
+        "sha256": "07e3deb0b65d24201afa46621bb1d9d82931719d5f275a4f4c4f5068b9723ca8"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_discrimination_summary.json",
+        "bytes": 7534,
+        "sha256": "bb561ae6ca4a3502b2a6a87940ce965d264c30f01221286916312180d0c195be"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_final_audit.json",
+        "bytes": 9690,
+        "sha256": "393a8839aa860c039c9f7071733fee31b2a0aceddff03f97a332ee2340449ca0"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_input_audit.json",
+        "bytes": 124,
+        "sha256": "9d51efb6ec093f45e222ef80f1d34806ad483f7acf3f2b2e21a4f4faf3414f03"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_number_role_details.jsonl",
+        "bytes": 7868805,
+        "sha256": "028e411cc4082cbd5ccf3307e5727417c6e39e0293a824fce7ba6422f8adbde7"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_pair_comparison.jsonl",
+        "bytes": 356891,
+        "sha256": "b5a28afb856e286a60d6073c230348bbc00cae19b0e3f6707d8fac0d8bf2e726"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_perwindow.jsonl",
+        "bytes": 576027,
+        "sha256": "f5a2b37fbe94b085bcfc0b43da1c6b6dee53b3959d6516cf9edcd966bb4b830d"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_role_summary.json",
+        "bytes": 6615,
+        "sha256": "7609336e5dd75b8402d54f7722bd71e9991963d1efa743be851e82b0a436b4e9"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_run.js",
+        "bytes": 16309,
+        "sha256": "8cf8ac33afd0950e85d4c8f1bf05a13cb91fbc9839b3a14f9d0e0f173fba6214"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_segment_summary.json",
+        "bytes": 977,
+        "sha256": "74e4d574273503533904432d13106bda7c07fcaf462aed82a56d3ffa2ded6134"
+      },
+      {
+        "path": "../R08_同角色号码参与规模关联研究/R08_研究报告.md",
+        "bytes": 6063,
+        "sha256": "6e68bf545132ec84593ed5ed322f39046988c57fb68a5b61236c5afe3a1bfefb"
+      }
+    ],
+    "report": "../R08_同角色号码参与规模关联研究/R08_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "940个可比较窗口，参与规模未提供稳定信号。",
+    "limitations": "不作为号码权重。 不推断未来能力。",
+    "reproduction": "无独立验收入口，仅档案核验"
+  },
+  {
+    "study": "R09",
+    "title": "同参与规模中心位置关联研究",
+    "priority": false,
+    "path": "../R09_同参与规模中心位置关联研究",
+    "zip": "../R09_同参与规模中心位置关联研究.zip",
+    "zipSHA256": "6d1ba9f7f6cecba71a2ff1e5a2eb49c306d2af17b3d21f005a4fb2380886fa46",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R09_同参与规模中心位置关联研究/R09_verify.js",
+    "verificationSteps": [
+      "../R09_同参与规模中心位置关联研究/R09_verify.js"
+    ],
+    "instructions": "../R09_同参与规模中心位置关联研究/R09_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R08"
+    ],
+    "outputs": [
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_action_summary.json",
+        "bytes": 861,
+        "sha256": "11202300bd00c9e92c534c78d636e907097e5f3197f475967ab042e2dcced625"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_block_bootstrap.json",
+        "bytes": 20239,
+        "sha256": "09078e8d06796573609b67bc650ce8dc02a1a3c27314230e45b924b81b842abb"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_center4_summary.json",
+        "bytes": 761,
+        "sha256": "c3918ac06d5c21e5da858dfb92f13a60328d50ef8e4c498928a16b7355b99bbc"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_discrimination_summary.json",
+        "bytes": 1761,
+        "sha256": "e0e4b44e12fdf27161312cafdc1a8060df013d01daabac043732a09c71b58fa0"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_distance_summary.json",
+        "bytes": 768,
+        "sha256": "c26173d48c5578627c7416734b89c033b91228232e37d9a43e8169b7cda3b274"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_equal_participation_pairs.jsonl",
+        "bytes": 14118492,
+        "sha256": "9d2c01a29799e03ca04a51bc254866f2916cf75f00250773e8870decbc068ab9"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_final_audit.json",
+        "bytes": 2628,
+        "sha256": "a0e788d81394a083cf01e461e93391232d3aab9e62a0dc9ecbc3f296f4022df3"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_injection_tests.json",
+        "bytes": 2200,
+        "sha256": "20fc97530f104af082ba1f86726dd73d4a113d1893220c8da36639bdd696592e"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_input_audit.json",
+        "bytes": 219,
+        "sha256": "9969dceda0f19ee1f6e6922ca3cddb6eba99fbdd929223d9afcd94b97e7f0898"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_number_position_details.jsonl",
+        "bytes": 5864410,
+        "sha256": "5cc726a8c34f9c7451679067d544de5abf52c0bf0d49f9ccf3e044568cc54e00"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_pair_summary.json",
+        "bytes": 4923,
+        "sha256": "69244cdaa69a7c307e7f833242ec1dc1f961fa2023d814de1c6622560f923951"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_perwindow.jsonl",
+        "bytes": 132504,
+        "sha256": "4d754323bd86ed3799093f3d266aa859e3bdf54d6a792e7d05f4b2afee2e25b5"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_position_summary.json",
+        "bytes": 1579,
+        "sha256": "bd45673cdd68bcf8157b451f492fe2de9be28c5f068ff21186fef7b1d980106a"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_role_summary.json",
+        "bytes": 2762,
+        "sha256": "07ae913ab49f68a9095df143d50ebcaee051d2a293aea840d1820ca302d91443"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_run.js",
+        "bytes": 20108,
+        "sha256": "61b38eb5e3be8ef6cba9d31adf7576f0bad86d6c7932d6191d6073d3c70b3e99"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_segment_summary.json",
+        "bytes": 489,
+        "sha256": "c950f530a0d782dabcc62b4b2a368149e3b21c88f0a338e117ada107b4c2b25e"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_source_summary.json",
+        "bytes": 241,
+        "sha256": "fcfcf1a2f47edce49e487ab4aea55bd01475bb03ca97d8db0d5b9b6f5b43bded"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_structure_summary.json",
+        "bytes": 484,
+        "sha256": "03687cc96c45bd2aa90445433243a344ac5d1ec204b5af724aaa50fad5119a6d"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_verify.js",
+        "bytes": 8996,
+        "sha256": "91968e879681bb134dff6555a4f5f508aaedbaa42a0d6608e0027128fcb0eae2"
+      },
+      {
+        "path": "../R09_同参与规模中心位置关联研究/R09_研究报告.md",
+        "bytes": 6071,
+        "sha256": "7a25a8ba93e2339fd6c9a675fd9b5f51d8f463fe28f3f7cf4b3bfadb841a2e50"
+      }
+    ],
+    "report": "../R09_同参与规模中心位置关联研究/R09_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "原窗口内号码对加权结论经R09-A改正。",
+    "limitations": "整体中心正向解释已撤回。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R09-A",
+    "title": "角色等权与统计补正",
+    "priority": false,
+    "path": "../R09-A_角色等权与统计补正",
+    "zip": "../R09-A_角色等权与统计补正.zip",
+    "zipSHA256": "9c40b9ca694347c1ab5795bd92326460e193fc8d05cbffe401ce6175dae42075",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R09-A_角色等权与统计补正/R09A_verify.js",
+    "verificationSteps": [
+      "../R09-A_角色等权与统计补正/R09A_verify.js"
+    ],
+    "instructions": "../R09-A_角色等权与统计补正/R09A_补正研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R08",
+      "R09"
+    ],
+    "outputs": [
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_action_summary.json",
+        "bytes": 1095,
+        "sha256": "db4535ab02373aeb3c7deae932b45f7f10ac3f9213fa72271727a598b392c183"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_block_bootstrap.json",
+        "bytes": 24985,
+        "sha256": "6e87ee203a08f09ab9f2fc18b1e60c9bbb9f7b6d188b780d35659d89d97282c2"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_case_17001.json",
+        "bytes": 793,
+        "sha256": "0bf4cd0a9af8a16a0c39d86f6240714bf65bbb417ed3781244610e8c7cbf1693"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_center4_summary.json",
+        "bytes": 667,
+        "sha256": "d6a1577dd9c68c1d7ed19f2bb7dd909b5b9c881567b312962a59bfebfa16e86f"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_discrimination_summary.json",
+        "bytes": 99,
+        "sha256": "29b1d828ae046e1d1f23d659086687fb6c8e2750f629cfe6787bc077f84671ca"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_distance_summary.json",
+        "bytes": 768,
+        "sha256": "c26173d48c5578627c7416734b89c033b91228232e37d9a43e8169b7cda3b274"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_evaluated_pairs.jsonl",
+        "bytes": 18695835,
+        "sha256": "118c4fd06d68c91f091468c2d380252ad7076f5fc0c02f115cf80b6f97a442a9"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_final_audit.json",
+        "bytes": 3871,
+        "sha256": "c91b9f0ab6d8d2a53b7fee078fc7dc7216f5a3a9c78356343fbc9b3b0879ee25"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_injection_tests.json",
+        "bytes": 3273,
+        "sha256": "b9441df3d770437380903a8d4aab2c5dfb99e9804da52e46f72b03b447e1290e"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_input_audit.json",
+        "bytes": 174,
+        "sha256": "4334e3383c67869b7e076474cbd84fbee5c0a2ed1b8640e3f0478451026a9da9"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_number_position_details.jsonl",
+        "bytes": 5864410,
+        "sha256": "008fbe821ae6a2a1e3fb031c829185d34b9d4a709d700a5224ecd463775965da"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_old_new_comparison.json",
+        "bytes": 211,
+        "sha256": "7f9ae04a8c9f57272dbcf0d7fcd0bb6b717daf9e1ca764cf3014bbe19e2bf373"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_pair_summary.json",
+        "bytes": 6257,
+        "sha256": "d43710792f918eed59f8e60f144a951b8d5eb1177733540995c60899aa8201ed"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_perwindow.jsonl",
+        "bytes": 918589,
+        "sha256": "c6ea47ab01c216b7d804d82e4ed0d40888d561afeb788aae71137d46bc35bbbf"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_position_summary.json",
+        "bytes": 5823,
+        "sha256": "cfe9dc7f5c1314f67337a61cc2f1969237435255ac172aa801b1fb88581fb72a"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_pre_draw_pairs.jsonl",
+        "bytes": 14118492,
+        "sha256": "03483b8e5f16b4a3f110c34f1b03fd6004bc4f8587e45de3fa0ce8f2ab28af27"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_role_perwindow.jsonl",
+        "bytes": 701140,
+        "sha256": "3b38941788dddd0893704eaee6995e268b59bd64c4cc8eff55bab519edc652cb"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_role_summary.json",
+        "bytes": 2918,
+        "sha256": "5305269f7bd7f69d8325ee213e8e360e8e3334fac65775bc2f477ac192528098"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_run.js",
+        "bytes": 18175,
+        "sha256": "87dc9e9a2f4701040ef76f3e67a5f16179468708189cb61bb373292f1b46cab3"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_segment_summary.json",
+        "bytes": 491,
+        "sha256": "bf60d34552fdc387fd736a125299930ebdb9238faa8cd8ca90211bb7fc63fd6f"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_source_summary.json",
+        "bytes": 341,
+        "sha256": "c0f6637f5062ac2e8a7a58550bad0d27ab2a649d8f02b93f24e36525422a2729"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_structure_summary.json",
+        "bytes": 678,
+        "sha256": "71f4173d89671ad30d7bd623c066e4a95bfc17a11a194f314d96541df00039d1"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_verify.js",
+        "bytes": 12348,
+        "sha256": "d90e7571e7c98b4c22a51b5809ea564c3887e695784989869e190c344113fcfb"
+      },
+      {
+        "path": "../R09-A_角色等权与统计补正/R09A_补正研究报告.md",
+        "bytes": 4740,
+        "sha256": "366f86a1fa8eda7bb5380e5cfe5248c3f52a426b9c5553bd5b50aa706c307a8e"
+      }
+    ],
+    "report": "../R09-A_角色等权与统计补正/R09A_补正研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "角色等权后主得分约−0.002541。",
+    "limitations": "分段采用R09-A.1。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R09-A.1",
+    "title": "分段统计与独立验收最终补正",
+    "priority": false,
+    "path": "../R09-A.1_分段统计与独立验收最终补正",
+    "zip": "../R09-A.1_分段统计与独立验收最终补正.zip",
+    "zipSHA256": "5a3b22fd156d486ff2928cd3b2b92fb350e203d81c89c060c88605d6598e1b90",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R09-A.1_分段统计与独立验收最终补正/R09A1_verify.js",
+    "verificationSteps": [
+      "../R09-A.1_分段统计与独立验收最终补正/R09A1_verify.js"
+    ],
+    "instructions": "../R09-A.1_分段统计与独立验收最终补正/R09A1_最终补正报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R08",
+      "R09-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_all_metrics_summary.json",
+        "bytes": 20428,
+        "sha256": "b98600b3cb1a4a725f89a73ec2ab4e89c8e0c43ae3703c8ddf2d6286cb2a3725"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_block_bootstrap.json",
+        "bytes": 38043,
+        "sha256": "604bbb4036a0262a89fca1a81b7b15e5734a62f86b9cc1a56cd9aeba99223457"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_case_17001.json",
+        "bytes": 937,
+        "sha256": "a8f53ddb758bd270b746138630ba56a63f78560f4c5e8df67740bdcf3a9dc558"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_center4_perwindow.jsonl",
+        "bytes": 231767,
+        "sha256": "0621281dc79d6ae67f003f406ce4255702111a3692c5934f19b6af1be5ba5a3f"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_discrimination_summary.json",
+        "bytes": 70,
+        "sha256": "a42a0f8214ee0c3b3c1e91344ae3c8584f86df1b60cea265eb6eab0a1c2ba195"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_distance_summary.json",
+        "bytes": 768,
+        "sha256": "c26173d48c5578627c7416734b89c033b91228232e37d9a43e8169b7cda3b274"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_evaluated_pairs.jsonl",
+        "bytes": 18695835,
+        "sha256": "118c4fd06d68c91f091468c2d380252ad7076f5fc0c02f115cf80b6f97a442a9"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_final_audit.json",
+        "bytes": 10588,
+        "sha256": "dc79bec27a3f3e504da67851b21cb34d0f52a16742fcff29ca84bc545ec1f052"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_injection_tests.json",
+        "bytes": 9429,
+        "sha256": "e0a82df2ec9ff279da6d54023fb081ef7b353e1f3844a58eeec89da3a511203a"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_input_audit.json",
+        "bytes": 104,
+        "sha256": "08f243d1e1a24d413afd9c3feb83279bedf716e6e2efef27f2f13d3cb83b617f"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_number_position_details.jsonl",
+        "bytes": 5864410,
+        "sha256": "008fbe821ae6a2a1e3fb031c829185d34b9d4a709d700a5224ecd463775965da"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_old_new_comparison.json",
+        "bytes": 157,
+        "sha256": "576062a0ebc5cad5345d12dc2a108f834798ac5ca675da145f35af172c9e3cf1"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_perwindow.jsonl",
+        "bytes": 955656,
+        "sha256": "c6e502d16ce1c24e40472ebd98bf281e6b0b06399a9de9f6b9aa32fc6d76ca57"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_position_summary.json",
+        "bytes": 5823,
+        "sha256": "cfe9dc7f5c1314f67337a61cc2f1969237435255ac172aa801b1fb88581fb72a"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_pre_draw_pairs.jsonl",
+        "bytes": 14118492,
+        "sha256": "03483b8e5f16b4a3f110c34f1b03fd6004bc4f8587e45de3fa0ce8f2ab28af27"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_role_perwindow.jsonl",
+        "bytes": 701140,
+        "sha256": "3b38941788dddd0893704eaee6995e268b59bd64c4cc8eff55bab519edc652cb"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_run.js",
+        "bytes": 15493,
+        "sha256": "a4cf0580edce967f67bb88a232d34ac0cc2130c73de05868cbd6d9e422de4055"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_verify.js",
+        "bytes": 16898,
+        "sha256": "f4465991744eb6b48abea14cb138964b72efdc16c975719c767e34d768dc89a0"
+      },
+      {
+        "path": "../R09-A.1_分段统计与独立验收最终补正/R09A1_最终补正报告.md",
+        "bytes": 3958,
+        "sha256": "0ccfc1f86b9b8064ab6d2a6b67480e22bdf666a8869737ddee0c0adf6c09303a"
+      }
+    ],
+    "report": "../R09-A.1_分段统计与独立验收最终补正/R09A1_最终补正报告.md",
+    "label": "前区历史描述",
+    "conclusion": "分段与有效分母修正，第4位晚段区间含零。",
+    "limitations": "不证明中心分倍数有效。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R10",
+    "title": "第4位九码决胜与实际命中研究",
+    "priority": false,
+    "path": "../R10_第4位九码决胜与实际命中研究",
+    "zip": "../R10_第4位九码决胜与实际命中研究.zip",
+    "zipSHA256": "808d8ea9109bb0e25972aa33ccd42f7489fcd6d4e7bacc3efd526b1d44776bbd",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R10_第4位九码决胜与实际命中研究/R10_verify.js",
+    "verificationSteps": [
+      "../R10_第4位九码决胜与实际命中研究/R10_verify.js"
+    ],
+    "instructions": "../R10_第4位九码决胜与实际命中研究/R10_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1112,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01",
+      "R09-A.1"
+    ],
+    "outputs": [
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_block_bootstrap.json",
+        "bytes": 4431,
+        "sha256": "4a208d7209be708351bfad790fac7d56dfc0dd210ff670de07a3ffd1348b22ac"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_evaluated_pairs.jsonl",
+        "bytes": 1353598,
+        "sha256": "9d863ca47b0f953f65badb83b4d19c67bc918a4b680dc2e99738af5c9f620c8e"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_final_audit.json",
+        "bytes": 6601,
+        "sha256": "f34472cc6f2ad3eed7ee380b264cc844405b819f808ef0174fff7716b737a8c3"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_frontier_reproduction.jsonl",
+        "bytes": 956018,
+        "sha256": "72805a05ab56777b1fc1b1b2bf2e836aa084ce0df347ad77f2dc719730fe434e"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_highhit_cases.json",
+        "bytes": 198190,
+        "sha256": "622f9ac6da54af50f4ba4e65dc900e998dde1cb766d58ffb148e32be30e4619e"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_injection_tests.json",
+        "bytes": 6010,
+        "sha256": "7efc08520691be15c230af48c15895edf3601137df2d78a500b16158799eb097"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_input_audit.json",
+        "bytes": 113,
+        "sha256": "6a59168815b1b7cf098ac60611e7f537151091c26e7ab31deacc0757de637000"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_main_summary.json",
+        "bytes": 724,
+        "sha256": "4cbb3e07aaa87017477e9926611618acb33f7313c615fb80adb06f14c9964b27"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_opportunity_summary.json",
+        "bytes": 327,
+        "sha256": "dda39955037fa75c1c25a470d65fb847c924a2a926f07694e9e3974f4a422309"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_perwindow.jsonl",
+        "bytes": 157123,
+        "sha256": "a5a96cca173483db7e7c5284e527af3e98704b9d9736420bb4a97233b881704e"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_pool_pairs.jsonl",
+        "bytes": 880502,
+        "sha256": "6ed83139e5fb899d91a8ef00bcbdbc54ef628685bcdaa58b3de7187205228979"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_pre_draw_eligibility.jsonl",
+        "bytes": 4512658,
+        "sha256": "a21f538eafb03d8edfa0466ad59fbf220cf7cc59bdf885950fa9962c6e2ca6b1"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_random_reference.json",
+        "bytes": 233,
+        "sha256": "bf9255877e7f4d1ac448b9185c6927fc70decd5c85a2e27b412f4ca73029d467"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_run.js",
+        "bytes": 15920,
+        "sha256": "b61a9d71b636e8aee4afbebe2dbc114f06bf76cc349e802697c99c623676cda8"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_segment_summary.json",
+        "bytes": 1275,
+        "sha256": "619411812ef0ef2dedd21f40193e88f3027d7f2ea255454ca8ff9fc4c9c92b0f"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_strata_summary.json",
+        "bytes": 1019,
+        "sha256": "3008ebe0263d1ccbe43b2bcff7c945657141595ee47706a4f11dfd3fab57b447"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_threshold_decomposition.json",
+        "bytes": 145,
+        "sha256": "961c9fefa9ce62fd0354511455f6ab4b024d0bbf66d09a03e06c5dc28925081e"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_verify.js",
+        "bytes": 11514,
+        "sha256": "0f114113a0ee6c86b71d2a902509e33648c112d220fe14826ba6d5c4776978f3"
+      },
+      {
+        "path": "../R10_第4位九码决胜与实际命中研究/R10_研究报告.md",
+        "bytes": 4054,
+        "sha256": "8559a80603a040993a9a113e3b1ac88ac189288cf69676a6799e11a9f58ac8a1"
+      }
+    ],
+    "report": "../R10_第4位九码决胜与实际命中研究/R10_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "1112窗有严格比较机会，3881对九码池。",
+    "limitations": "号码级现象不证明决胜优势。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R11",
+    "title": "最高K前沿与M0决胜贡献拆解",
+    "priority": false,
+    "path": "../R11_最高K前沿与M0决胜贡献拆解",
+    "zip": null,
+    "zipSHA256": null,
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R11_最高K前沿与M0决胜贡献拆解/R11_verify.js",
+    "verificationSteps": [
+      "../R11_最高K前沿与M0决胜贡献拆解/R11_verify.js"
+    ],
+    "instructions": "../R11_最高K前沿与M0决胜贡献拆解/R11_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "历史综合B（阶段终评）",
+    "reviewSource": "R12任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01",
+      "R10"
+    ],
+    "outputs": [
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_block_bootstrap.json",
+        "bytes": 8603,
+        "sha256": "f34b6a7906d058813f44286f10667320cd71c177b4ebd2da2e093436b31b971e"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_conditional_distribution.json",
+        "bytes": 2190,
+        "sha256": "6a88f5cf28d08f7db7bc885d2bf6f0722cc6feacc403781d763dc0a1b76f2d2a"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_contribution_decomposition.json",
+        "bytes": 1197,
+        "sha256": "344bee9f26398c6a60f2fba06b323652b533fbd927fb58d4445f2b8ab95c926a"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_final_audit.json",
+        "bytes": 6223,
+        "sha256": "6af42ececa54dc7f5175c4427a579f832f899737cfb426e0a1972265e6ff2131"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_frontier_audit.jsonl",
+        "bytes": 292159,
+        "sha256": "e2b33360df1b12fe7c90460c2eb9564b8fde89802cdb141e2e4b03a981754683"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_frontier_pool_details.jsonl",
+        "bytes": 7258078,
+        "sha256": "e7285ea16a1991f37969984501fdabdecfaa0901e9708ac8636571958e5a4a35"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_frontier_reference.json",
+        "bytes": 318,
+        "sha256": "d99983bccdc5c82b103552dd0de2bad647526f86773838ed9893961c54cf0786"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_fullhit_cases.json",
+        "bytes": 6537,
+        "sha256": "2c183580bd6f8a7853b72fdeb23e630a15120209b900b16406665214054e133a"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_highhit_opportunity.json",
+        "bytes": 152,
+        "sha256": "b3a1c3e9df999a2397dff7b82da82d6b910d560cfe64eeca0617e10026f5cde5"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_injection_tests.json",
+        "bytes": 5631,
+        "sha256": "3b23e272ebcb149f7f1e86176a9794abb4389ce197009daa23a82a24e345360f"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_input_audit.json",
+        "bytes": 416,
+        "sha256": "bb53d4ae4f30bda52c0eeb5d99f062aa663c9a7449762ca7d43a0fac065e2f7f"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_m0_summary.json",
+        "bytes": 239,
+        "sha256": "1e7dcc2a5fd97755849f5619621988a8d7c16cfc5cde4d80378165f9b74ef48b"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_perwindow.jsonl",
+        "bytes": 1304808,
+        "sha256": "215e66d9d7c77f1f218ce3678266b97c4343fe1024ca2fc5d1483bc7f04dba37"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_run.js",
+        "bytes": 16797,
+        "sha256": "7ba8e899fc4a9cf3d50f220a6146d655369c622a664efd32d1c6afefea27c827"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_segment_summary.json",
+        "bytes": 2019,
+        "sha256": "b3843efe1fadca24e7aacdfc7663183310790bdf60616e363aa1bf1c94a60a9d"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_strata_summary.json",
+        "bytes": 2402,
+        "sha256": "cc9b63c01838b1e68ff352128e48f50d476850b3a04a966c7e7a8a876bd22f24"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_uniform_reference.json",
+        "bytes": 290,
+        "sha256": "ff8e3e6264e4f20fff405ec6c4bbf8b2bec5eedc411e46f894440278954cd080"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_verify.js",
+        "bytes": 7072,
+        "sha256": "03690df7a87ad19f3f079ecbf25c858bfef5d5f2a85d7dc8c24b93eab04eca50"
+      },
+      {
+        "path": "../R11_最高K前沿与M0决胜贡献拆解/R11_研究报告.md",
+        "bytes": 4192,
+        "sha256": "bd90a920944abbf7491ab13a22b9aee81cd9d4d7c0b792d6e882e97a62671098"
+      }
+    ],
+    "report": "../R11_最高K前沿与M0决胜贡献拆解/R11_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "前沿与决胜贡献拆分，M0至少中4为25期。",
+    "limitations": "旧机会分类已修正，历史研究B级，工程问题保留。 不推断未来能力。",
+    "reproduction": "FAIL"
+  },
+  {
+    "study": "R11-A",
+    "title": "高命中机会与统计验收补正",
+    "priority": false,
+    "path": "../R11-A_高命中机会与统计验收补正",
+    "zip": "../R11-A_高命中机会与统计验收补正.zip",
+    "zipSHA256": "2d6387ae5d0aba1dd768f805a7806356f69cf56fff496dc030f90e57bcd93ba4",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R11-A_高命中机会与统计验收补正/R11A_verify.js",
+    "verificationSteps": [
+      "../R11-A_高命中机会与统计验收补正/R11A_verify.js"
+    ],
+    "instructions": "../R11-A_高命中机会与统计验收补正/R11A_补正研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "历史综合B（阶段终评）",
+    "reviewSource": "R12任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R10",
+      "R11"
+    ],
+    "outputs": [
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_G41_cases.jsonl",
+        "bytes": 33495,
+        "sha256": "65c7b07b6b41568eef94da63cd647c76aeafafc1dc54a364fa492139d9e83cd1"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_block_bootstrap.json",
+        "bytes": 11888,
+        "sha256": "eb9191d0148ea44fc9336c704afd59262e76997ad1e4d08e2c2cac1080871ec6"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_classification_comparison.jsonl",
+        "bytes": 200341,
+        "sha256": "26c3ee00e69d3000b2ace0e88ed1f08ab9f768caf312086f55e206eb609cb8be"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_conditional_distribution.json",
+        "bytes": 3284,
+        "sha256": "c6fcfcbb2013f0054b2658dc41009dfdf36057be38f129390383e3f7e85c00f6"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_contribution_decomposition.json",
+        "bytes": 1197,
+        "sha256": "344bee9f26398c6a60f2fba06b323652b533fbd927fb58d4445f2b8ab95c926a"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_final_audit.json",
+        "bytes": 7614,
+        "sha256": "401d4b940f40eac96d710fe3650ab7071bbc87d264a05cd731a07d51cf13f393"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_frontier_audit.jsonl",
+        "bytes": 292159,
+        "sha256": "e2b33360df1b12fe7c90460c2eb9564b8fde89802cdb141e2e4b03a981754683"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_frontier_pool_details.jsonl",
+        "bytes": 7258078,
+        "sha256": "e7285ea16a1991f37969984501fdabdecfaa0901e9708ac8636571958e5a4a35"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_frontier_reference.json",
+        "bytes": 318,
+        "sha256": "d99983bccdc5c82b103552dd0de2bad647526f86773838ed9893961c54cf0786"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_fullhit_cases.json",
+        "bytes": 9376,
+        "sha256": "abdb08bae4d35528951235f618faffdcbcfac19a59549c7bed412e9c9d58c80e"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_highhit_opportunity.json",
+        "bytes": 203,
+        "sha256": "68edcb11da7ccf0bd0c7db5da84b159fd881df9fb449c6be47a4ac130a56a96b"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_highhit_windows.jsonl",
+        "bytes": 44326,
+        "sha256": "6741bc41a61fcf91485795d9b4cc0333c704aba82cecb576d793b4dcd8fc1ed3"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_injection_tests.json",
+        "bytes": 6910,
+        "sha256": "12147c84702ad40da8bddf4a1dbf6b07db146107702622b08336709b16c95058"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_input_audit.json",
+        "bytes": 127,
+        "sha256": "9e417b60e241657401b12a80196863eb236aa7a50eb224d38c7be522dfe399d1"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_m0_summary.json",
+        "bytes": 239,
+        "sha256": "1e7dcc2a5fd97755849f5619621988a8d7c16cfc5cde4d80378165f9b74ef48b"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_perwindow.jsonl",
+        "bytes": 1304808,
+        "sha256": "215e66d9d7c77f1f218ce3678266b97c4343fe1024ca2fc5d1483bc7f04dba37"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_run.js",
+        "bytes": 18139,
+        "sha256": "007a579b1f808173cfb77b3db1d7759068ae75cef55da7bf1aabee9e1aacc396"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_strata_summary.json",
+        "bytes": 10293,
+        "sha256": "6cbeca7d54f4dc9e50ac9f2ef927a936d1c5a2e6f6161a339c8572506046dddc"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_uniform_reference.json",
+        "bytes": 290,
+        "sha256": "ff8e3e6264e4f20fff405ec6c4bbf8b2bec5eedc411e46f894440278954cd080"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_verify.js",
+        "bytes": 7980,
+        "sha256": "c789f0b3ec8c172c5efee0f525eac95ae0302f7d113bcaab34a2dc344601ce20"
+      },
+      {
+        "path": "../R11-A_高命中机会与统计验收补正/R11A_补正研究报告.md",
+        "bytes": 4156,
+        "sha256": "978de1d8776bbb38bdfdbe9122178ba2d762d8279457b229c46cb42a4c8db004"
+      }
+    ],
+    "report": "../R11-A_高命中机会与统计验收补正/R11A_补正研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "至少中4机会101期，M0成功25期。",
+    "limitations": "76次事后漏选不能视为可追回。 不推断未来能力。",
+    "reproduction": "FAIL"
+  },
+  {
+    "study": "R11-A.1",
+    "title": "分层统计与独立验收最终补正",
+    "priority": false,
+    "path": "../R11-A.1_分层统计与独立验收最终补正",
+    "zip": "../R11-A.1_分层统计与独立验收最终补正.zip",
+    "zipSHA256": "e87ed401341c9b1e95a7d8e549f501be315381ad59c1f09b3832bd1f4e7c20fc",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R11-A.1_分层统计与独立验收最终补正/R11A1_verify.js",
+    "verificationSteps": [
+      "../R11-A.1_分层统计与独立验收最终补正/R11A1_verify.js"
+    ],
+    "instructions": "../R11-A.1_分层统计与独立验收最终补正/R11A1_最终补正报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "历史综合B（阶段终评）",
+    "reviewSource": "R12任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R10",
+      "R11-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_G41_cases.jsonl",
+        "bytes": 29282,
+        "sha256": "deb8a38c50f33467fba91851d9ae0911366f419689fcea2444361078d8c82fc3"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_block_bootstrap.json",
+        "bytes": 11888,
+        "sha256": "eb9191d0148ea44fc9336c704afd59262e76997ad1e4d08e2c2cac1080871ec6"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_classification_comparison.jsonl",
+        "bytes": 201927,
+        "sha256": "1643664de572479ba37304559137a23eac4d3169ec4a9f68fb95e4da7aeb11f5"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_classification_summary.json",
+        "bytes": 152,
+        "sha256": "72ac127f257b6a487884361f37f104a603aa388195c6bf4975a60bea72620710"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_conditional_distribution.json",
+        "bytes": 5740,
+        "sha256": "ea115545807a35a7945daf13e1259b5702f49ddb606a3713441827a67f4089b0"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_contribution_decomposition.json",
+        "bytes": 1197,
+        "sha256": "344bee9f26398c6a60f2fba06b323652b533fbd927fb58d4445f2b8ab95c926a"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_frontier_audit.jsonl",
+        "bytes": 292159,
+        "sha256": "e2b33360df1b12fe7c90460c2eb9564b8fde89802cdb141e2e4b03a981754683"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_frontier_pool_details.jsonl",
+        "bytes": 7258078,
+        "sha256": "e7285ea16a1991f37969984501fdabdecfaa0901e9708ac8636571958e5a4a35"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_frontier_reference.json",
+        "bytes": 318,
+        "sha256": "d99983bccdc5c82b103552dd0de2bad647526f86773838ed9893961c54cf0786"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_fullhit_cases.json",
+        "bytes": 10368,
+        "sha256": "e7a6a7badb2bd010c4866075e914f9f8264a4035b1b8383de0c28da37afe2102"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_highhit_opportunity.json",
+        "bytes": 152,
+        "sha256": "72ac127f257b6a487884361f37f104a603aa388195c6bf4975a60bea72620710"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_highhit_windows.jsonl",
+        "bytes": 38810,
+        "sha256": "87f809239f09e1f48aa30e644ba007491ff22ecfbae8a3ecafb3c502656ebe01"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_input_audit.json",
+        "bytes": 76,
+        "sha256": "e0cb80694d07f80d143046daab8b1b3f49d89cc99527437b75defbc4f9738bf5"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_m0_summary.json",
+        "bytes": 239,
+        "sha256": "1e7dcc2a5fd97755849f5619621988a8d7c16cfc5cde4d80378165f9b74ef48b"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_perwindow.jsonl",
+        "bytes": 1304808,
+        "sha256": "215e66d9d7c77f1f218ce3678266b97c4343fe1024ca2fc5d1483bc7f04dba37"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_run.js",
+        "bytes": 17902,
+        "sha256": "b136b123e0f1f67632ce36835b92714880d4bfe7827283c620428577c4f91ac2"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_segment_summary.json",
+        "bytes": 4847,
+        "sha256": "0067f531fa28f86bed898137487f4334d66ae328979e9388dd65ded78a6a34a4"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_strata_summary.json",
+        "bytes": 20185,
+        "sha256": "d37e3c8bc0ec686ee690131550cc2b8e0eb895378728bb0482d3a9a95744f0b7"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_uniform_reference.json",
+        "bytes": 290,
+        "sha256": "ff8e3e6264e4f20fff405ec6c4bbf8b2bec5eedc411e46f894440278954cd080"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_verify.js",
+        "bytes": 9077,
+        "sha256": "4bb9ed13fa30c952d26bf27a4e97a5166dd075ca64dc55b28c49d4c269bf0e00"
+      },
+      {
+        "path": "../R11-A.1_分层统计与独立验收最终补正/R11A1_最终补正报告.md",
+        "bytes": 4267,
+        "sha256": "c3cb738325168726fe3bb6fb42477f6929a58e485656d9a70af8c57003a0b14d"
+      }
+    ],
+    "report": "../R11-A.1_分层统计与独立验收最终补正/R11A1_最终补正报告.md",
+    "label": "前区历史描述",
+    "conclusion": "早晚机会36和65，成功12和13。13组分层已补正。",
+    "limitations": "T11字段错误保留，工程未全部通过。 不推断未来能力。",
+    "reproduction": "FAIL"
+  },
+  {
+    "study": "R12",
+    "title": "最高K前沿机会空间与覆盖密度研究",
+    "priority": false,
+    "path": "../R12_最高K前沿机会空间与覆盖密度研究",
+    "zip": "../R12_最高K前沿机会空间与覆盖密度研究.zip",
+    "zipSHA256": "e7f4eb5498372b3e5cf24be5f966124ef943eb12ab707338fc48ecb6e97876ff",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R12_最高K前沿机会空间与覆盖密度研究/R12_verify.js",
+    "verificationSteps": [
+      "../R12_最高K前沿机会空间与覆盖密度研究/R12_verify.js"
+    ],
+    "instructions": "../R12_最高K前沿机会空间与覆盖密度研究/R12_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "R13任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": "2026-12-27",
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R10",
+      "R11-A.1"
+    ],
+    "outputs": [
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_G41_cases.jsonl",
+        "bytes": 35662,
+        "sha256": "6ef2021b5272330f873bdb61ec4192e818ff9fbd88128f0bbef4439ea7402fc1"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_block_bootstrap.json",
+        "bytes": 10529,
+        "sha256": "1d3f70337d1ee03d3e94348d295087275e1440a8065883f4d860a5bde7b9c9cb"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_contribution_decomposition.json",
+        "bytes": 4052,
+        "sha256": "6bad712af5078fcf28535b5e5788eb98843a0435f97902b8f1b55a40ef94b5f5"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_coverage_histogram.jsonl",
+        "bytes": 551877,
+        "sha256": "0c199f63b77736f8ab07cbec3151715d99cf979d79763c2db7bfc11e46896656"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_decision_reference.json",
+        "bytes": 48,
+        "sha256": "db628ed94fc1454c12d452252fb55ac5d50435fb1cf540374c4016d844eee122"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_density_reference.json",
+        "bytes": 76,
+        "sha256": "ff90417449434fe77f35ba57efceff138e6e4fb96e6e0b75445792c17ddc0913"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_final_audit.json",
+        "bytes": 202,
+        "sha256": "c840f5fe7b95968c0c85edc292fbf4e08b0a165e3a5c4d2faead6ce5648817e1"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_frontier_audit.jsonl",
+        "bytes": 151247,
+        "sha256": "d4a5f2cafb164e8169b9033d1417def777d90d845048737e872cfcebba28f1a1"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_fullhit_cases.json",
+        "bytes": 3889,
+        "sha256": "7182e87eecbd67a77eb4f473c119346998da187db0505e2bc8d2e31462c898ed"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_highhit_windows.jsonl",
+        "bytes": 47243,
+        "sha256": "e32415e72cf60b0869ed21490a3bf2ba00b39966ab5c44a0508b30d1b2b83db8"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_independent_enumeration_check.json",
+        "bytes": 94,
+        "sha256": "de5c358972683263d3b53413de747a383ea2e738d344e85b12794f68661bf4b0"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_input_audit.json",
+        "bytes": 122,
+        "sha256": "891ea1e8cf3373a6c94af1c6901a4036ee7bed8f521ae02e69f161022d0a06af"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_opportunity_reference.json",
+        "bytes": 1334,
+        "sha256": "a9ad6a09cfdd24d7ea33473a9d0f443d14d68169e371f3bca65a2d120fd1d105"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_opportunity_space.jsonl",
+        "bytes": 350389,
+        "sha256": "2f8c697ea5a80e45f59e0da33eb81b51ba1061cee5b2eeabeb1f794b816af73c"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_opportunity_summary.json",
+        "bytes": 1640,
+        "sha256": "53f051ef3b527296d9e8ed841d22190eaaded51a882758de0f3295ccd984af45"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_perwindow.jsonl",
+        "bytes": 852610,
+        "sha256": "e9ba9138e43c4f34be7152115b0c6dd9b77877109df18620c5dd748047665ff3"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_run.js",
+        "bytes": 15632,
+        "sha256": "0e031bf05d55fc0acac82f7bf660a7f449f6a3eb70854fa64853c622a76f06ae"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_segment_summary.json",
+        "bytes": 1804,
+        "sha256": "65296bfade195d08e72330df92d6f39d6576ec5e7b51be00ec0ba54078e4c09e"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_strata_summary.json",
+        "bytes": 5378,
+        "sha256": "bf048946e073efedc03ee23c2c5ad1e1eebeb8ddd015c2901a354a5f04e60543"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_verify.js",
+        "bytes": 2572,
+        "sha256": "71473df972a179c2c5af1e97581a8dd82d71c18ec95e4881caca04e981b8750d"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/R12_研究报告.md",
+        "bytes": 3825,
+        "sha256": "589cf99e77e650c4a55ce9bc87cd36262b43bc3fffa37f30ef2980e003c02d2e"
+      }
+    ],
+    "report": "../R12_最高K前沿机会空间与覆盖密度研究/R12_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "机会空间与覆盖密度分开，保持原模型。",
+    "limitations": "原验收未完成独立枚举，以R12-A为准。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R12-A",
+    "title": "最高K前沿机会空间与覆盖密度独立复算",
+    "priority": false,
+    "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算",
+    "zip": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_最高K前沿机会空间与覆盖密度研究.zip",
+    "zipSHA256": "77e3ed5fef06687b6eaae9beb8dbcaba2caadd43ac4f0c73d13c5724b08084ea",
+    "manifest": null,
+    "manifestSHA256": null,
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_verify.js",
+    "verificationSteps": [
+      "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_verify.js"
+    ],
+    "instructions": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_研究报告.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "R13任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R01",
+      "R10",
+      "R11-A.1",
+      "R12"
+    ],
+    "outputs": [
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_G41_cases.jsonl",
+        "bytes": 64141,
+        "sha256": "6c97e2eb9ba8bb4dcdc8a4789c565fce89cce76fe55355623c83190c36e2806f"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_U4.bin",
+        "bytes": 60300394,
+        "sha256": "9fed9f4feb5f61dc26d942abd1603fc79b5f3b58e500f8493a7a6c20aeaf77e1"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_U5.bin",
+        "bytes": 60300394,
+        "sha256": "73291a54619df3889ade82be34794878a6cdabd073233bf32b60694bd6b2e4ea"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_block_bootstrap.json",
+        "bytes": 31864,
+        "sha256": "1764feb7086f34aa3fc76d6b9c9f3052a9d89710be4ad3f4cfc3dc8b0c7ddff7"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_contribution_decomposition.json",
+        "bytes": 9311,
+        "sha256": "9cf6c2cf350c6ec2cdb99caef2678f0b803042406e00f80897233296a2aedd76"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_coverage_histogram.jsonl",
+        "bytes": 274467,
+        "sha256": "d35bab139cb6d0d6b66b2ee041dc86a9e4f03583dc0ad66123f614460cde6a37"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_decision_reference.json",
+        "bytes": 71308,
+        "sha256": "9c54cd6c24d224388cbfbe371b50765e40c6d9d55312026340c51aab08410a53"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_density_reference.json",
+        "bytes": 49919,
+        "sha256": "d7e68742c419427476930e4a19256fe95a7a0edcc5c06be16f45e36acecbdb62"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_density_summary.json",
+        "bytes": 11997,
+        "sha256": "7edc77e66f587ffd61c28f475f8c2a85f0a3f7dce0460d81f8f898c3e80cb160"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_final_audit.json",
+        "bytes": 3548,
+        "sha256": "143a1613fb46adf411502f916323511eec566c0702b516f4f785cc23a1145a8d"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_frontier_audit.jsonl",
+        "bytes": 1212426,
+        "sha256": "fdf8c531081d9556ce807b5fbecb8ffac4cd2696e1f0f30f84c59975ab95ec5d"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_fullhit_cases.json",
+        "bytes": 11677,
+        "sha256": "c578d44f147938dc5d0a754e61d64f4240f80dacf59ef44b505369d61a4b19bd"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_highhit_windows.jsonl",
+        "bytes": 85011,
+        "sha256": "e37f45642c39af9275b6f8a4959c71b0ae6b150d2cdd56de4786b7d6b4cd3fcd"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_independent_enumeration_check.json",
+        "bytes": 239898,
+        "sha256": "87810372e050a435f6622324cf7e1d2695a29026a411943ff013a42da011b9f1"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_injection_tests.json",
+        "bytes": 559,
+        "sha256": "8725dabc5559f1c26eb4e8c33efe946c0a593ad958fb22e6b4d4120cd75ed9de"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_input_audit.json",
+        "bytes": 3400,
+        "sha256": "d60d53706616705267fb235548558b7fda3f77a2d8863b1532e6ed76ab07885c"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_opportunity_reference.json",
+        "bytes": 111031,
+        "sha256": "1ca52725178e9efed2241a659e7c68abcb5476ee5ec99ee36a27f1d535d576b4"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_opportunity_space.jsonl",
+        "bytes": 1270237,
+        "sha256": "9a19e7279794794a1f76f67fe8d05caa60a0901c1eaaeb814f83920727031247"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_opportunity_summary.json",
+        "bytes": 11144,
+        "sha256": "d896e426181b950ba30639651c56290798f5e55f16e29672cb661b8496976418"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_perwindow.jsonl",
+        "bytes": 1190045,
+        "sha256": "b4442e80383097216abb384bb460613ced08e9f8ad8070497d7da1f1fb7bb2bc"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_run.js",
+        "bytes": 3584,
+        "sha256": "a56767293d0cceb0ce373938050b87331ecac78a6863f5b99f5100a06436f834"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_sample.json",
+        "bytes": 908,
+        "sha256": "c62cf2fce4f3e1dfc62b09cb1183404c7f1f22262715903fad57ee658ba8a7a8"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_sampling_new.txt",
+        "bytes": 188,
+        "sha256": "0b6c1b3c3cf39576d0ed0daeee66a6fb5c202c81fb3c7cf7d1aa1ad36fd25de7"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_segment_summary.json",
+        "bytes": 12004,
+        "sha256": "1d01f65a4b7883d8873f14f5b02d0bb4bb0e15180f0d20d97d10202c324df4d6"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_strata_summary.json",
+        "bytes": 50911,
+        "sha256": "1642841c62f51fe69f0a9d40b45459cdfdf9c127f50662e2bf70e5b0a85aed22"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_verify.js",
+        "bytes": 9809,
+        "sha256": "5edbc2a9e01499b0257c62dec4c26145327ae8fe350d4ed1bdb438136b6fa178"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_研究报告.md",
+        "bytes": 11954,
+        "sha256": "925ea008f337bd1038750059ace06505f7c9b735046aeab480f97f9202d89661"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/checkBlocks.js",
+        "bytes": 1519,
+        "sha256": "ecdc06cf7a7e65a4bb5e0745f9eb99fa5ecae6d5d82d21f75eedea5aba32eb10"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/enumerate.js",
+        "bytes": 1752,
+        "sha256": "d54535ac81a5e8d9dd4e140c6c6658e6ec263d652390bd504dd8deb317729a1e"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/inputs.js",
+        "bytes": 2253,
+        "sha256": "888b4ba3b07867296da008f39ccaf195b1353eaa6f959ecaad2830fe94f7a573"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/report.js",
+        "bytes": 10792,
+        "sha256": "10a8fde705b07d7eba236ba38cf15f7d2beaef96bd912de14cc8aece94c32242"
+      },
+      {
+        "path": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/stats.js",
+        "bytes": 5441,
+        "sha256": "d746f6086082ae29b056b1cedbdd6cd29aba9122de38fe83b251c06438ddd858"
+      }
+    ],
+    "report": "../R12_最高K前沿机会空间与覆盖密度研究/独立复算/R12_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "独立复算1486窗、33181池、482403152次枚举。",
+    "limitations": "事后机会不能当作选中实绩。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R13",
+    "title": "最高K前沿号码共识度与实际开奖关联研究",
+    "priority": false,
+    "path": "../R13_最高K前沿号码共识度与实际开奖关联研究",
+    "zip": "../R13_最高K前沿号码共识度与实际开奖关联研究.zip",
+    "zipSHA256": "a01209b9eeea52def5cfcfa034d46b3cfc873f8394921bee9c516d3e96b8d58b",
+    "manifest": "../R13_最高K前沿号码共识度与实际开奖关联研究/SHA256SUMS.txt",
+    "manifestSHA256": "1406676abfbe0293289ac957d654f1514fba411ddc7f0dae926c4d6cb5aeea23",
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_verify.js",
+    "verificationSteps": [
+      "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_verify.js"
+    ],
+    "instructions": "../R13_最高K前沿号码共识度与实际开奖关联研究/运行说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "原版综合B；补正后阶段综合A",
+    "reviewSource": "R13-A补正通知与R14任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R10",
+      "R11-A.1",
+      "R12-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_26149_forward_review.json",
+        "bytes": 1876,
+        "sha256": "2a7462a0f369fb5a6b4a72b77e9f1cb15ef6de845cac3ac0c21056ca31a83107"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_G41_cases.jsonl",
+        "bytes": 448979,
+        "sha256": "1e790fa97d6bbfa0b5c334f2669235d8510457bf7b72a5e707c06a1888831da3"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_block_bootstrap.json",
+        "bytes": 64635,
+        "sha256": "aa65dfba6c07ee8d86b3fc6651e0acac5b6cd7e9cc035eed1d6cb8320bfe8726"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_conditional_reference.json",
+        "bytes": 6946,
+        "sha256": "66806eda21483ca4a2c950d327508adb54295e51aca93670d83e01b3eb10067a"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_consensus_details.jsonl",
+        "bytes": 9574805,
+        "sha256": "29fd601b4d51c23b23805e5c7da6b3259b4367da9b1c390d3fd0a3b2db8d6029"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_consensus_strata.json",
+        "bytes": 19970,
+        "sha256": "7d668265db9919148208e8162196a73b429e938524de5ba48dda72b2bf579d95"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_density_relation.json",
+        "bytes": 29208,
+        "sha256": "a75232dab86b4b9cc61f5dbdbe955209068f9b9072806cb12f46d123b8530ca7"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_dynamic_update.json",
+        "bytes": 842,
+        "sha256": "ad81641e10a47e0b5d4c4154cfca5f8ef090cd0f510b882b00173f5b4365d506"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_entry_internal_decomposition.json",
+        "bytes": 5082,
+        "sha256": "197f8d95788b7538f46de548de6e326121b05129658c1ce7f4867ea3935180b5"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_exploratory_tests.json",
+        "bytes": 9864,
+        "sha256": "38e9eb3cdd698a041dc65bc92d38f5c7f81018808ce2187f70d27cc4950f885f"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_final_audit.json",
+        "bytes": 865,
+        "sha256": "f640b2278a1cbdbc504219ac93b6149fa70043375cca4b2b674fe0aead984e6e"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_fullhit_cases.json",
+        "bytes": 109994,
+        "sha256": "d3816869c2ff955953051804150bdb6a8b092d8f95b6f1de47c2554faafb7c31"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_highhit_windows.jsonl",
+        "bytes": 601119,
+        "sha256": "2e68822090b2610f0ff7a254e0406487860c78431dd30fbafe3cf2c1eba70367"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_injection_tests.json",
+        "bytes": 1333,
+        "sha256": "db91949faf8f9abb7e855b069a709bf857efced4150b604083e0caf534c30a3c"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_input_audit.json",
+        "bytes": 8728,
+        "sha256": "f83c9a7456a8ee690b4b3e2326c4e4fafdc4798149d87019ea230192dc7ca7db"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_linear_projection.json",
+        "bytes": 13499,
+        "sha256": "5447e22849cfd4c224b1184a567ed926a0a53319042136d0c3efe626bef80372"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_pair_details.jsonl",
+        "bytes": 10074340,
+        "sha256": "e6f95739daa7d2f839ffcc3164f07b6d4bd0a4a66dcbf7c60ddde4761d0a0246"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_pair_summary.json",
+        "bytes": 11952,
+        "sha256": "efbd4337347683058001483b0980fccea6caf1939130cb0adedc8073c616d9b1"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_perwindow.jsonl",
+        "bytes": 3593659,
+        "sha256": "754f4f7431129729934b7a3e395ae025429edb14480c13fb410068acae45247a"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_reference_check.json",
+        "bytes": 3355,
+        "sha256": "829ec6487015a054efddb0dbec869f0f48eb00669cb1ab56f974e7fe87e14bca"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_run.js",
+        "bytes": 3610,
+        "sha256": "5d06d07cb049c376c854376b7042e474372e8e10596792dfbe6edb83ad02321b"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_segment_summary.json",
+        "bytes": 5465,
+        "sha256": "a8d8bd9776bac82693308381fc5585aa7684007b35adbd14516f4c0f5890cf04"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_verify.js",
+        "bytes": 11057,
+        "sha256": "81ce0f122c193d05f71529f7714748a922c2368d6c5a55eca84da82eafb9e162"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_研究报告.md",
+        "bytes": 19237,
+        "sha256": "1fe439b2163d78ff5860e0bb978aa182fed2878912980ae5e5a130147472b2c3"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/SHA256SUMS.txt",
+        "bytes": 2900,
+        "sha256": "1406676abfbe0293289ac957d654f1514fba411ddc7f0dae926c4d6cb5aeea23"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/blocks.js",
+        "bytes": 2100,
+        "sha256": "80bae25a2a3b571d3250585c8c5c752591e1b4081a503a916c67c38c771c05fd"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/condition.js",
+        "bytes": 3439,
+        "sha256": "d70efb55729448a37b1f5b5fb9faae6ecaca86fedff8813db5c3a0a2ee06b624"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/independent.js",
+        "bytes": 1613,
+        "sha256": "e801691ad6eb3754f651261607238468ca468b46d65a70eaa8916be327c266ef"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/input_lock.json",
+        "bytes": 1994,
+        "sha256": "81a271bdf41c20612dd61735dea3c56655d0665443db9adefaff4f478b472b51"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/math.js",
+        "bytes": 1027,
+        "sha256": "0c0380aa2c826833aea6d7a4c85a445178fc9b6621ce1bc28f2a4be6c29247cf"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/report.js",
+        "bytes": 14764,
+        "sha256": "a1bd4cb96646f387b5504a3bf49773c8ddcb990ffa5baad1a6bdc02a01986219"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/source.js",
+        "bytes": 7187,
+        "sha256": "9a7c77aa8bea800e3bc081f4c7f36cf840388b4d528a812637302f131e525c2e"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/summarize.js",
+        "bytes": 3567,
+        "sha256": "885965ca5c647eec167b6fac46d12bb8847bd0c1c3168d2d1b0185b8e5f2f585"
+      },
+      {
+        "path": "../R13_最高K前沿号码共识度与实际开奖关联研究/运行说明.md",
+        "bytes": 2286,
+        "sha256": "2b561253ea931fac1df5b12ec366e3e3b801f57975b9cb4796f2f3ccac696fee"
+      }
+    ],
+    "report": "../R13_最高K前沿号码共识度与实际开奖关联研究/R13_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "全期平均D约0.038154，双侧参考p约0.056660。",
+    "limitations": "原验收覆盖不足，改用R13-A。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R13-A",
+    "title": "号码共识度汇总一致性与独立验收补正",
+    "priority": true,
+    "path": "../R13-A_号码共识度汇总一致性与独立验收补正",
+    "zip": "../R13-A_号码共识度汇总一致性与独立验收补正.zip",
+    "zipSHA256": "7fa21e315cd5dceca926e4015e5cb439e128437da315d24831f2a4355798474e",
+    "manifest": "../R13-A_号码共识度汇总一致性与独立验收补正/SHA256SUMS.txt",
+    "manifestSHA256": "16a8e65f199c0f738807c2ffb19a9e139be25b4b1761a44d686c9008f821a044",
+    "plan": null,
+    "planSHA256": null,
+    "verifier": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_verify.js",
+    "verificationSteps": [
+      "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_verify.js"
+    ],
+    "instructions": "../R13-A_号码共识度汇总一致性与独立验收补正/运行说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "阶段综合A",
+    "reviewSource": "R13-A补正通知与R14任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R13",
+      "R12-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_change_log.json",
+        "bytes": 593,
+        "sha256": "90db48e4c18a2f40db3537790d9124a1202fcb946eda060af90cb0a5490050be"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_final_audit.json",
+        "bytes": 428,
+        "sha256": "f2b0594b205d6631a41ec5317136b50199b2416fe32169888879ac7d00095ced"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_injection_tests.json",
+        "bytes": 46174,
+        "sha256": "2e76a19a8d3642896c4d80dd6a41aa07dd2b25514e2d0665f75b7177c0ef849b"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_input_audit.json",
+        "bytes": 14111,
+        "sha256": "4c2ac22de7d111b3405d40aa1019a41ecb3a6e393f67ce233202113b02a87b37"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_reference_audit.json",
+        "bytes": 15765,
+        "sha256": "a461ff40e21da53da59a251ce85351908b5d3000f7e606e7d8cd691ec8fa90eb"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_statistical_interpretation.json",
+        "bytes": 32247,
+        "sha256": "a74eb2b4b8a4fb16815ac71e586f83e10a43d98bd85f46ca3fa10bf207b0f81c"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_summary_field_audit.json",
+        "bytes": 3735,
+        "sha256": "bbcc0f9e2f41a2eab15027598db81de55ad8bc8a008d39918466c2a5e2234f73"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_test_family_audit.json",
+        "bytes": 11204,
+        "sha256": "9a628a97f6c4aa42c5d5d6953fea015f86cf504f77771d9ebbac3a97fd7eb154"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_verify.js",
+        "bytes": 3178,
+        "sha256": "4e926b9b1dddc5fdcfc47dc505d0d526bc2a5130e468267602f48b08427802a1"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_补正报告.md",
+        "bytes": 5744,
+        "sha256": "a795f5e69c430260b232d3d4fd424399a40b5dd6e03f49baad657614035d0de2"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/SHA256SUMS.txt",
+        "bytes": 1906,
+        "sha256": "16a8e65f199c0f738807c2ffb19a9e139be25b4b1761a44d686c9008f821a044"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/aggregate.js",
+        "bytes": 4221,
+        "sha256": "c14bb7d6864353bca5495665099e8a75bb15b600c524e20874cc0154fcd7ca5b"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/base.js",
+        "bytes": 2459,
+        "sha256": "930d0eb2bf863ae4ff948c3a68eb583dfae1457fb103743e2e04d052a9132914"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/build.js",
+        "bytes": 462,
+        "sha256": "1b17b51b40e95b478c425681ce4443dfaa63484898c426c418370beccb6e2d73"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/derive.js",
+        "bytes": 4676,
+        "sha256": "c70bd9d4613e40907e04e2bce5e230a16b58c64fb18a5755cb8807aaab0311db"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/injections.js",
+        "bytes": 4603,
+        "sha256": "534773df9eb067c6e8f574814d94e40d570c4353fe09faf9739d9e23a43e550b"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/interpret.js",
+        "bytes": 8173,
+        "sha256": "05a83154eae494854e206d29444949503e4b9ceeaf2d673ee887223f8bac0339"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/moments.js",
+        "bytes": 3674,
+        "sha256": "1767e6e0b91ff5e96235ec5d6c27f0e82f0d16253fe126c366dddb84eb8e9fd2"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/resample.js",
+        "bytes": 1704,
+        "sha256": "81308b9ec487342a35605be282e09ec652c3e9c4905c5dca26a224234fb63587"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/validate.js",
+        "bytes": 3051,
+        "sha256": "37ba4ab09133e65acf9ff2342f2345442ffb6b3960bc7dbb2ae2a7bef8ddaa3e"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/动态快照_26149/dlt_all.csv",
+        "bytes": 107605,
+        "sha256": "3ae8e11e739a92be966e6bd7c701660765457e0138100cb753954b903ffb452c"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/动态快照_26149/dlt_history.csv",
+        "bytes": 1422,
+        "sha256": "a74b04b94124dd3eada6156eaa0ebb411bbbee9ea5d0ad5a24e6eab87b8f30f1"
+      },
+      {
+        "path": "../R13-A_号码共识度汇总一致性与独立验收补正/运行说明.md",
+        "bytes": 3945,
+        "sha256": "2aa5968046493c453d9c330e0a9e093f137e926849c257e2b68e72718245a23a"
+      }
+    ],
+    "report": "../R13-A_号码共识度汇总一致性与独立验收补正/R13A_补正报告.md",
+    "label": "前区历史描述",
+    "conclusion": "核验115项探索检验和198项区块统计，保留原结果。",
+    "limitations": "事后条件、稀疏样本不能据以换号。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R14",
+    "title": "最高K前沿号码结构等价性与共识偏差来源研究",
+    "priority": true,
+    "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究",
+    "zip": "../R14_最高K前沿号码结构等价性与共识偏差来源研究.zip",
+    "zipSHA256": "4e327e2fb47eddfd89e1db6b792aa5f4356331533627216657580c3513ea0a3c",
+    "manifest": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/SHA256SUMS.txt",
+    "manifestSHA256": "8ca948321a228a1c6ca023ed413ef9e16c3575b36753e016d6c01d47543a2d7e",
+    "plan": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/plan.json",
+    "planSHA256": "25c5cac19d27e024273bbc832196cafae5c9a11bc8717ff3e177da2e9a92f8fd",
+    "verifier": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_verify.js",
+    "verificationSteps": [
+      "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_verify.js"
+    ],
+    "instructions": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/运行说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "历史描述A",
+    "reviewSource": "R15任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R13",
+      "R13-A",
+      "R12-A",
+      "R11-A.1",
+      "R10"
+    ],
+    "outputs": [
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_L4_decomposition.json",
+        "bytes": 22519,
+        "sha256": "6eb6beeae1e94142da385f7623ed64a1f50dfb97d86ad58b4ac675860e6b7040"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_L4_pair_details.jsonl",
+        "bytes": 792361,
+        "sha256": "23aae6121048949afe1ddb2f4cb9e5eea6d4decefb141498450f2856bd6b5a84"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_between_within_decomposition.json",
+        "bytes": 13298,
+        "sha256": "e451b46858fbe040550fd465fec2105706e03de4b059cea613c6dae527093f49"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_block_bootstrap.json",
+        "bytes": 46523,
+        "sha256": "423ce0ec547f55e42e2e604f8a88ac8dadceb6c611645438aed02914b5bc58fe"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_conditional_reference.json",
+        "bytes": 10629,
+        "sha256": "7964e1f7250a6e38c842e78cebf33fef5e2f19f625c4ec68b9128c2de7c168ca"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_consensus_asymmetry.json",
+        "bytes": 11143,
+        "sha256": "79ccfccddd20abb1c3346fbf268c38b5b7447c3f6fd379a1ba19d7dc299286f0"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_core_classification.json",
+        "bytes": 12309,
+        "sha256": "f487f54b8d474957f5f2da7b4bc7eb6892f633d08867f4a0f4e6c187850a59de"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_core_details.jsonl",
+        "bytes": 394805,
+        "sha256": "dadc20d8535520ba5d3fe0789b35acaafa646ad55fe088e651aae1f1b1679ed8"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_equivalence_classes.jsonl",
+        "bytes": 9869217,
+        "sha256": "906775febe53cd4fe507a77986bd1910f1cf5d9c528db3bc443f0c29ce2c8f16"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_equivalence_pairs.jsonl",
+        "bytes": 15232548,
+        "sha256": "3954cdc1b2963f3236cf406282c7f421653097f483f26d89d8616e9fc2ed527a"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_exploratory_tests.json",
+        "bytes": 3638,
+        "sha256": "2a40042030897d91623f1be8ba7ef2f271ba0a28a1fd62fb6b5f515ad6681a02"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_final_audit.json",
+        "bytes": 5385,
+        "sha256": "438848ec52190a191175697c56c168e30b2fd359c34ffc15d8535ccb9d1581e1"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_frontier_symmetry.jsonl",
+        "bytes": 645680,
+        "sha256": "f7317ee869bdd6c2892ba15ad7990af2c38a6b30c87f2b4a499ef75f5c8f50a9"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_injection_tests.json",
+        "bytes": 27632,
+        "sha256": "dbcf2e9293598391f690dd452ce20f45c108f49219277134c687eb80d47fdd7b"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_input_audit.json",
+        "bytes": 14762,
+        "sha256": "811cd1a0d5bc9bed1bf1af4c5e57bd200aa7b64fb3c0dbdcbb7139b3697a146e"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_legal_frontier.jsonl",
+        "bytes": 20495492,
+        "sha256": "e722248c521dc554af236518c335dcf3473e372f2d58f5bd85c9ef1aafb0861f"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_order_bias.json",
+        "bytes": 194441,
+        "sha256": "25d961fed0411d94c046b4cd3d6e99ebabfa480c488eda8b7dc92de2903fab00"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_perwindow.jsonl",
+        "bytes": 1461605,
+        "sha256": "12f882f7cb71c118b81180132b3998a842835cf968a0677f6f081a00b91c6001"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_reference_moments.jsonl",
+        "bytes": 1108273,
+        "sha256": "425b2fb91cbf7bcb44e45685dba564d8e4a0a949e762aa2a1db4f59814312d7e"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_run.js",
+        "bytes": 1347,
+        "sha256": "f3b4921ad27df17c87a4c8aec85a50941edcbcb36cd7545aa29ef98cfa739969"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_search_type_comparison.json",
+        "bytes": 22317,
+        "sha256": "d6ffe8bd0141ad9956c70a5efaf684742b2526a045ec14b7da01527de574e0e6"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_segment_summary.json",
+        "bytes": 493,
+        "sha256": "ca9456d772efe875cb91fd0e757099212017b7b6dbc476173a9b9e1bb39c3e5e"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_swap_validation.jsonl",
+        "bytes": 1688118,
+        "sha256": "878b51ee0c86e604e296073ea22e644b73eacaded2068d4df2c90a484bb6bf8f"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_verify.js",
+        "bytes": 2187,
+        "sha256": "4cd04714d4ae8ddf741acd6317db11f9199bea5cfae83c5585a5777defe0ae27"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_zero_consensus_analysis.json",
+        "bytes": 3190,
+        "sha256": "219a25a8b1295731e26e46bc483baca703f9064986f98790091ee0c46ac29e64"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_研究报告.md",
+        "bytes": 12651,
+        "sha256": "fc8cf936716d1926be9cda1ecae27cc5ffc351ac85b5044f8cad20a8d71b16b5"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/SHA256SUMS.txt",
+        "bytes": 3346,
+        "sha256": "8ca948321a228a1c6ca023ed413ef9e16c3575b36753e016d6c01d47543a2d7e"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/blocks.js",
+        "bytes": 2546,
+        "sha256": "e4dc81d3635884c5c1d4188342db4bdd6f31765b1736eb05cc27421ae9debbb5"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/history.js",
+        "bytes": 5186,
+        "sha256": "1b5a522fdbaebd6c0fc5f4d734f54bb7a0eb37ca36e4d1dfd016f5fcdb67951e"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/independent.js",
+        "bytes": 2913,
+        "sha256": "57c091de9416173ae476442153e437aae752ea5b8062cbed7ce83a402e0a2c44"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/inject.js",
+        "bytes": 4392,
+        "sha256": "b3d6bb5db98caa3c46b29e7f7a37716c0abf668ffa329809869ebead41e2417f"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/input.js",
+        "bytes": 3626,
+        "sha256": "2b8a9015b4a889c2f784c862666e61a0d8d99f17498cfb4cdf19e09c67e8809a"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/plan.json",
+        "bytes": 560,
+        "sha256": "25c5cac19d27e024273bbc832196cafae5c9a11bc8717ff3e177da2e9a92f8fd"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/report.js",
+        "bytes": 10224,
+        "sha256": "ec06f6086738748a2f1254d657b56f46881c1ad9d7c522dc6feadee55e23eff2"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/simulate.js",
+        "bytes": 3632,
+        "sha256": "81f4ab04799d79a3857c2fdded774900140c26bacfad043e26345bb0ba7b850d"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/structure.js",
+        "bytes": 5387,
+        "sha256": "5c586bedca664701f6ab5018aaae8000f15f578a0468f3b546e93fa939d1a96c"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/summary.js",
+        "bytes": 5481,
+        "sha256": "b55fb045a7e5bcb0ae0cc6e5b2d8239f07d9892217abea716782ac5370a91ee2"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/validate.js",
+        "bytes": 1657,
+        "sha256": "479fdbe463ecaf55df2f8bf0e268debe2f807eed0b2767d36202c9622aac4c44"
+      },
+      {
+        "path": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/运行说明.md",
+        "bytes": 4392,
+        "sha256": "3cfff431b4ca38798813de1542dc5ce974f097788edd3fafa9583b237d31cbc5"
+      }
+    ],
+    "report": "../R14_最高K前沿号码结构等价性与共识偏差来源研究/R14_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "7924个完整等价类、47809个等价对，结构等价仍有搜索不对称。",
+    "limitations": "共识度仅供历史描述。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R15",
+    "title": "最高K九码池结构等价对称化与高命中贡献分解研究",
+    "priority": true,
+    "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究",
+    "zip": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究.zip",
+    "zipSHA256": "7272b25ef8e0ccbe66568440debb404356b520d616e1bb3cba3f77281d2a4650",
+    "manifest": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/SHA256SUMS.txt",
+    "manifestSHA256": "ae51613bac1785b969a3d64696c1b6be638b966278c6b1b9ab63c44e4506a97e",
+    "plan": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/plan.json",
+    "planSHA256": "e11922c50c1176018ca4a566e99a45c54c7f2246ff09fbea4c9566e30120f485",
+    "verifier": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_verify.js",
+    "verificationSteps": [
+      "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_verify.js"
+    ],
+    "instructions": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/运行说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "历史归因A；工程A−",
+    "reviewSource": "R16任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R14",
+      "R13-A",
+      "R13",
+      "R12-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_block_bootstrap.json",
+        "bytes": 82154,
+        "sha256": "465b375ceb56a353cbd17aeffd0f79225e1af097fbed0c9653f2c2524f793030"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_conditional_reference.json",
+        "bytes": 15089,
+        "sha256": "ac60a9046de0e7fce63a94aaceb162c56f31fb301e3edc1f3153ca14d8472546"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_decomposition.json",
+        "bytes": 38150,
+        "sha256": "2631310be315bb2fd14843e2114a3bfe81596d560ba0a5afc3350f7e4d03a2aa"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_eq5_cases.jsonl",
+        "bytes": 51663,
+        "sha256": "0772b6a271e73551211fa0e5ce64040d38ecb354d0bf82130dd7382a6ae57505"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_exploratory_tests.json",
+        "bytes": 6988,
+        "sha256": "ac5f6b4ad7870645a725955077710e71b6e26c975bc85fac746168cdbb0558c6"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_final_audit.json",
+        "bytes": 3632,
+        "sha256": "d7016ee32a18007908b397b6e12bb7563fa582e0b6f7e1b75d083515a37b8498"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_frontier_classes.jsonl",
+        "bytes": 2016105,
+        "sha256": "c572afc9aad7680887e4aeed0174e13f997244bdb953aab665908943f6abb49d"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_ge4_cases.jsonl",
+        "bytes": 334218,
+        "sha256": "0067df9935f277bd3bdc535ae355a4932f19066b20b90b6b2d12680d3c7d7b31"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_injection_tests.json",
+        "bytes": 33636,
+        "sha256": "76f9ff300e6c8cf1e5299b67be7be12e39d6a97bd91742c4ff60bcd580e3f86a"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_input_audit.json",
+        "bytes": 27933,
+        "sha256": "8b748b2fe2a14917385e10c3ae62eed4d287cc58d00cf3b149250067d428e6e7"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_opportunity_groups.json",
+        "bytes": 3440073,
+        "sha256": "6926fa532a98b614c0eedeae7752382d751f296d509baa44709a556ad8cc44d7"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_perwindow.jsonl",
+        "bytes": 2820646,
+        "sha256": "eedcdf8bc55ede493effaf61c835baa9155086ec17ce9d210821e0b37ddb4e2d"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_pool_distributions.jsonl",
+        "bytes": 11083155,
+        "sha256": "f1a7ac205bfacbf1d16112b118e9a4dcd0ef385b2bb4dbdb41759d9fc6e8df85"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_reference_moments.jsonl",
+        "bytes": 1120451,
+        "sha256": "81ab5ff798ce2f5d62661313b168bd973a577d379a56134021ea4f61ed03fe6d"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_run.js",
+        "bytes": 1589,
+        "sha256": "4690313593695c527e4b77d9e71bbcbcb48329557ef153954199179e54797af8"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_verify.js",
+        "bytes": 2162,
+        "sha256": "4e4c4b4785e6431e18eb2359d8637047133cda731dc14bf918a95b8e6ecb84f1"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_研究报告.md",
+        "bytes": 12124,
+        "sha256": "b1eea2e3c441d90a2e0a6a9816262aaee16536e148eda583c15bd74c4588eb0f"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/SHA256SUMS.txt",
+        "bytes": 2465,
+        "sha256": "ae51613bac1785b969a3d64696c1b6be638b966278c6b1b9ab63c44e4506a97e"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/aggregate.js",
+        "bytes": 2224,
+        "sha256": "ec6e5f207b97c4564f89b2514ab24bb9f565c30d5351fab082bf97e75206f533"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/base.js",
+        "bytes": 3519,
+        "sha256": "809c136e890837b5b3058065d277d42bf36f620f22abb4b54cbc04cfe4343739"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/blocks.js",
+        "bytes": 2240,
+        "sha256": "ee2c32a971bb16e1b5d43851bfde99c04af6cfa0b7175a4423e01b9c8a58a8bc"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/independent.js",
+        "bytes": 2713,
+        "sha256": "e1a642cf168ab50dde049328c67fbb08438859b60f7739a98fd3f1ea7b08d347"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/inject.js",
+        "bytes": 5880,
+        "sha256": "216e03bca4cc0e18aad3a73d3d276e97e369dccb0a25fb3d9606cf99f5cdea10"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/orbit.js",
+        "bytes": 4091,
+        "sha256": "4dda729b0d2e47d716ce70d9e5b31f36061def4e43225905a7062462d7a75477"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/plan.json",
+        "bytes": 1427,
+        "sha256": "e11922c50c1176018ca4a566e99a45c54c7f2246ff09fbea4c9566e30120f485"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/random.js",
+        "bytes": 3232,
+        "sha256": "e9dd7817f33460a05bdc23c99bc62e9b52ee60ba02a4076f62f253978eed3f23"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/report.js",
+        "bytes": 8337,
+        "sha256": "bbf13c78a2b9d8bf10beb7ae4ceb22c1aca6d7fc9f4eb1d51d7c9859f26155e4"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/study.js",
+        "bytes": 5411,
+        "sha256": "bc16cde71662e6162efe988cb74a65356bf2ffe3b5a130e3720282442a07e68e"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/validate.js",
+        "bytes": 2109,
+        "sha256": "318d4256ebdc5a8f166d5c4e39ecf8c88e5ccb463cf7450bc20a41ad7fb72225"
+      },
+      {
+        "path": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/运行说明.md",
+        "bytes": 5240,
+        "sha256": "be3c0ba67208f03870da853d8c55fa33d794e9b6982bc19e6ece1ca732b987fb"
+      }
+    ],
+    "report": "../R15_最高K九码池结构等价对称化与高命中贡献分解研究/R15_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "至少中4的B1期望22.424266，对称化后19.356898。",
+    "limitations": "历史差额比例不是因果份额。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R16",
+    "title": "最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究",
+    "priority": true,
+    "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究",
+    "zip": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究.zip",
+    "zipSHA256": "d98b74cce78632b2b3eb444c3bd5a57003d4ba28fcf4fd294c0108ef1f26c961",
+    "manifest": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/SHA256SUMS.txt",
+    "manifestSHA256": "de70adba4c13084a554c3ee8fcca4c1b0652d9adb15c8d17532a298726efef2d",
+    "plan": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/plan.json",
+    "planSHA256": "2f9f9a032badfc470d09df206e3edde974892786876a3bef111e7152a59ad1a9",
+    "verifier": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_verify.js",
+    "verificationSteps": [
+      "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_verify.js"
+    ],
+    "instructions": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/运行说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": "历史归因A",
+    "reviewSource": "R17任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R15",
+      "R14",
+      "R13-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_activeRows.jsonl",
+        "bytes": 498481,
+        "sha256": "636000f0eb6ebcdc280850092242d740bfe972de5640e77775d9dbc58aa26b12"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_block_bootstrap.json",
+        "bytes": 401997,
+        "sha256": "01047eea46ead935aab6c8bffab24b852b9ec4ec9ba13c0a71c5858cc9c08d72"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_conditional_support.jsonl",
+        "bytes": 6354466,
+        "sha256": "239a9109fcd0a97f12d63df77b6d06e72d763bc9241b101dc8693fed59ae1005"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_decomposition.json",
+        "bytes": 147964,
+        "sha256": "331bae88130d290293ad13cebe6e81d21bcd2ef239b899a9b6ed6683fe939983"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_diagnostics.jsonl",
+        "bytes": 2516148,
+        "sha256": "6b4d3d3eda4679cadcb55c1da4ce695d666cb65c1264d73dada779daba4f6a70"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_eq5_flow.jsonl",
+        "bytes": 681894,
+        "sha256": "2bedc6383ebec21bcc0167345a9a3208d588696d313b01641c72613920bf1b09"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_exploratory_tests.json",
+        "bytes": 129812,
+        "sha256": "2d01ced2c3bd5d4ee9754b7dff73a5bff87954363c27adb3f3ab4f3f4458fe32"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_final_audit.json",
+        "bytes": 4162,
+        "sha256": "a08d1c6ee41302c812884755c1d08e8699ed5313a472231575657c6677e8146d"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_flow_summary.json",
+        "bytes": 1146316,
+        "sha256": "723819ceee4ec63dec901561499de9c261d9f4b0e8c0efeaa716716869e8c567"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_ge4_flow.jsonl",
+        "bytes": 714302,
+        "sha256": "500b2ab0ae4f75ac3a2e7e3b2ec2e2fee5f9439eaf383627e7eb2c8f40ff1c0e"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_injection_tests.json",
+        "bytes": 18777,
+        "sha256": "6467fe08ffaea08e1cc91148d4ebc4bbf945f5c14b347d2df61241c9df3f9545"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_input_audit.json",
+        "bytes": 32219,
+        "sha256": "8f3c4cd13b6d0610c816fcc5e2955973ef4ac03e2a1016810bd73e749a4cb816"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_perwindow.jsonl",
+        "bytes": 3893033,
+        "sha256": "dab61ea1a31216adef7424869c401e5ac8fe8ee909a04618cee31db95bb97463"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_random_reference.json",
+        "bytes": 149543,
+        "sha256": "42a7a87d70743544486e8b4be295f909c523a2f596d6039521646ee728bc7619"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_run.js",
+        "bytes": 1366,
+        "sha256": "339168425ccc4feab1058b6d33aa6e3236c1d37a2ffa0af7c9e48a3fda499aa2"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_search_bias.json",
+        "bytes": 78848,
+        "sha256": "cbe5e0fb739216ae622f58094380deaf66e1a31ae950eb2a79e80fa10b6b644b"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_vectors.jsonl",
+        "bytes": 2076710,
+        "sha256": "2c075cdc3b489cfd6de1aabe52795ed6f508b7c565ab43e65b30033422afa20d"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_verify.js",
+        "bytes": 2223,
+        "sha256": "830667f8d7555e196f3f69eb3f6d9d6c5a4cb47422e314531c90331fcecb3ec6"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_研究报告.md",
+        "bytes": 12471,
+        "sha256": "b34b8b3434e4a344d3b7bcab6d9afbda71610bc3b12481ab90bbe5477fcfadcf"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/SHA256SUMS.txt",
+        "bytes": 2538,
+        "sha256": "de70adba4c13084a554c3ee8fcca4c1b0652d9adb15c8d17532a298726efef2d"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/base.js",
+        "bytes": 3624,
+        "sha256": "876fea42522af9cc0025f5e04b37bfa678d3797b7042adea40bc58638624de22"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/blocks.js",
+        "bytes": 3878,
+        "sha256": "aec4dbf1388f2b6a9b3f7b0a72d9113b948d9090aefaa644ac4c422cf1147476"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/independent.js",
+        "bytes": 4941,
+        "sha256": "6f2ddfedc1aa3c39eeac80514fcb2bb0f91ff1d6dad7b1eb808ca245c6e51abb"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/inject.js",
+        "bytes": 5073,
+        "sha256": "02fe752d320243c037c68da3105e304855c9646292eb813fbe4e17818914b24c"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/plan.json",
+        "bytes": 2283,
+        "sha256": "2f9f9a032badfc470d09df206e3edde974892786876a3bef111e7152a59ad1a9"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/random.js",
+        "bytes": 4664,
+        "sha256": "c7a34a29d33743e2d163b06e24e23b6c81be8702036b53a35d266ccacde6b8dd"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/report.js",
+        "bytes": 11056,
+        "sha256": "ae68b27fa2c9610b970b191dd105125b3c6451e043ddc7edbf2d2b039c81f8d9"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/study.js",
+        "bytes": 5541,
+        "sha256": "8ea3a98004bb0a56d2cf04261b5703f5044cdaebf330f40ed57ec2af02ff0667"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/summaries.js",
+        "bytes": 3601,
+        "sha256": "7624f59836a093a3be2c4236f6f4c1b992e8b2e350202b03d5505ef328b87619"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/validate.js",
+        "bytes": 2198,
+        "sha256": "aedb72192da4bf1b177d29ce7e7fe45f13cd2fbdab18a006ab15bd7e4e79894f"
+      },
+      {
+        "path": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/运行说明.md",
+        "bytes": 6493,
+        "sha256": "2bca0f9fcd23ec1a0c7094cc03a24296b2ef3a785cc6f6d70d25fc60c66bbf03"
+      }
+    ],
+    "report": "../R16_最高K九码池活跃号码集合等价类占用向量与搜索重数贡献分解研究/R16_研究报告.md",
+    "label": "前区历史描述",
+    "conclusion": "保留差额3.784274中，入口0.657806、轨道2.456145、重数0.670323。",
+    "limitations": "同一历史事后分解，不作独立确认。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R17",
+    "title": "最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究",
+    "priority": true,
+    "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究",
+    "zip": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究.zip",
+    "zipSHA256": "1e92b3b07c657d427e371f827affc82ec0b4e30230639ee956f762cb946d2dda",
+    "manifest": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/SHA256SUMS.txt",
+    "manifestSHA256": "a1b5e1451621f341e8ebf2759f1063909a2a20b4015242cd4f628285474e43d3",
+    "plan": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/plan.json",
+    "planSHA256": "35e250bac7905a762b0a3c18afd08d5d06b4d43e2a41c9319746d4929194449e",
+    "verifier": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_verify.js",
+    "verificationSteps": [
+      "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_verify.js",
+      "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/inject.js"
+    ],
+    "instructions": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/运行说明.md",
+    "status": "阶段结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区冻结历史；训练依据07034—16154，动态记录不扩样",
+    "dependencies": [
+      "R16"
+    ],
+    "outputs": [
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_injection_tests.json",
+        "bytes": 3224,
+        "sha256": "85d640e8f74c553b8800b6cef31b148af04679902a0e23db150ed7a2e6f7810f"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_input_audit.json",
+        "bytes": 3109,
+        "sha256": "f340b39ffdfb00341916faa0de5c16a3975b19742c9626dd60ce8720e3f9d334"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_job_plan.json",
+        "bytes": 19200,
+        "sha256": "3f193fb8d1e57ffba087e01c10879cac9a74b584728df01290e1fb5e667cc465"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_mde.json",
+        "bytes": 79241,
+        "sha256": "2b1f67c469de847a7d700cb82d1f23d1061e35064289f248ceafcc5620653558"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_null_calibration.json",
+        "bytes": 160052,
+        "sha256": "766af277d6c3555e0425b9a2134132283a4f7fd095baa3f617358e8a1324eb8a"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_power_curve.csv",
+        "bytes": 249446,
+        "sha256": "0554388487b2124ce4dc05adb17d888f0ff4e16e6d6ef334f3da31984c7eacd5"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_power_curves.json",
+        "bytes": 1357280,
+        "sha256": "aa49bb42246d7999e98b468ea6312ee7746d7288cc742b4da3e80e9f480a5bee"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_run.js",
+        "bytes": 2010,
+        "sha256": "eacd5f7e6b6b3c33899b779547eba9c8ab2698921882bd335ad466a8ba15d9d3"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_sample_sizes.json",
+        "bytes": 33855,
+        "sha256": "9d663fb97e617256fa57c75aca525fe95fe2e10b4cbd852646caba6c6ec532a1"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_verify.js",
+        "bytes": 2975,
+        "sha256": "4d098b4703521641891196c9f2a14f208d4543ea05629df4c3557691f088942c"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_前瞻登记规范.md",
+        "bytes": 4027,
+        "sha256": "63ca2f4ab691b18a8baa0d777dcb9ba903e5963246031ea9a62aa19fd30f700f"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_研究报告.md",
+        "bytes": 8311,
+        "sha256": "a66af734b34036856697b1aad6219fdc8359c2ee5f23e52c40752884953095cd"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/SHA256SUMS.txt",
+        "bytes": 1743,
+        "sha256": "a1b5e1451621f341e8ebf2759f1063909a2a20b4015242cd4f628285474e43d3"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/direct.js",
+        "bytes": 1648,
+        "sha256": "b10ed2e69cb0df5d350475547a56cd528ced366e890ad03f49216c45eb6e828c"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/engine.js",
+        "bytes": 3828,
+        "sha256": "ec39e15ca116d86b6c37c26960fd852d75a1b0725793eb6f17272ce767d610e8"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/inject.js",
+        "bytes": 1688,
+        "sha256": "7b7706a06ac1f9b7b6b59a9455840935749704c1da75cd7941fe85327ead0f77"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/model.js",
+        "bytes": 5307,
+        "sha256": "a88f7360141d9519dc25ec4996440dbdcda1eeec8f20fc56c93bb2868e7e4bc4"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/plan.json",
+        "bytes": 3165,
+        "sha256": "35e250bac7905a762b0a3c18afd08d5d06b4d43e2a41c9319746d4929194449e"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/replay.js",
+        "bytes": 1344,
+        "sha256": "7fc3149963555ec4aa3b1635ed92829a2d3b8b93d4f3c46afb03a60133ef26fa"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/report.js",
+        "bytes": 7615,
+        "sha256": "3fdbc410d1cc1f85b4d1ac26208f0b54ff3eb2c5ac3f5e866e6705447318b5cd"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/summarize.js",
+        "bytes": 1704,
+        "sha256": "09ea01c5d76477f4612482f3f9db6367ac52c9bb12ab6b9d3da8e86460e2d415"
+      },
+      {
+        "path": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/运行说明.md",
+        "bytes": 2055,
+        "sha256": "abbb7856425a7e24844334b2ebc9be3af23c32ec2d3e312ce6879f6842f5ad26"
+      }
+    ],
+    "report": "../R17_最高K九码池轨道限制与搜索重数独立前瞻验证设计及统计功效研究/R17_研究报告.md",
+    "label": "功效情景",
+    "conclusion": "历史全额情景序贯80%功效首达4000、8000有效窗。",
+    "limitations": "仅设计及模拟，尚未启动前瞻。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R18",
+    "title": "后区基础数学与整组二码回代全量枚举研究",
+    "priority": true,
+    "path": "../R18_后区基础数学与整组二码回代全量枚举研究",
+    "zip": "../R18_后区基础数学与整组二码回代全量枚举研究.zip",
+    "zipSHA256": "ffe15e33e5a712d80641a1a2468d17ffc62a1af0db496fd833a3f858983fd72f",
+    "manifest": "../R18_后区基础数学与整组二码回代全量枚举研究/SHA256SUMS.txt",
+    "manifestSHA256": "5a656244407ba2bffbb9140244bad22b8e8116d77d8ccc4f03d4f9974469eecb",
+    "plan": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_研究计划.json",
+    "planSHA256": "8e5f2c4472f8acea155711b2933263f0b44cebebf880829d69e3a18d44868fad",
+    "verifier": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_独立验收程序.js",
+    "verificationSteps": [
+      "../R18_后区基础数学与整组二码回代全量枚举研究/R18_独立验收程序.js",
+      "../R18_后区基础数学与整组二码回代全量枚举研究/R18_异常注入程序.js",
+      "../R18_后区基础数学与整组二码回代全量枚举研究/终验.js"
+    ],
+    "instructions": "../R18_后区基础数学与整组二码回代全量枚举研究/运行说明.md",
+    "status": "正式结项",
+    "closed": true,
+    "rating": "工程A；历史描述A",
+    "reviewSource": "R19任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1490,
+    "analysisWindows": 1490,
+    "frontEmpty": [],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "后区完整1490，不继承前区空窗",
+    "dependencies": [
+      "R13-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_主程序.js",
+        "bytes": 3369,
+        "sha256": "676915fa5056d4b921ab055179347b37ca70fbcc146579180498616a0a795a58"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_二码四码覆盖矩阵.json",
+        "bytes": 26716,
+        "sha256": "699cc8c68ae2ff294ab7d18129cf6356e880c19532eb5a8af365446da8b817e2"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_全部二码回代数据.jsonl",
+        "bytes": 5826659,
+        "sha256": "e725b0631a7f175d6f4e719ec7f4319a88c8cd55f3cc79212b87b23de7c9d682"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_全部四码池数据.jsonl",
+        "bytes": 13306856,
+        "sha256": "921516f80e64f2b0f8241afa18ab0ce9d1984aec2a9aa5dccd216f9c646c1e9b"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_分段汇总.json",
+        "bytes": 3700,
+        "sha256": "8aec495d0f9e8014b41933fe19f075110ad7d24f259f18bdd3953fd9a63543e6"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_动作结构统计.json",
+        "bytes": 21319,
+        "sha256": "ae72003e4271b56ae3af676cee786ff5df52a5fe4e69fed2a805219a232ccff5"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_完整路径统计.json",
+        "bytes": 283944,
+        "sha256": "bf8b2218ddf99310bf89015ea8de8437e3d916e62af86059842d779e2869d4cc"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_并列规则诊断.jsonl",
+        "bytes": 4846183,
+        "sha256": "b17ec39796e8093b80e7aa4a306172c555734e01847bc50571a753aee158b336"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_异常注入程序.js",
+        "bytes": 3357,
+        "sha256": "731fbd4360de7be96c9bcf20a14f0baccb0d9dd767d5bf318615d132961088f4"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_异常注入结果.json",
+        "bytes": 3904,
+        "sha256": "8a60909c3e1be0d84e42e2a61667ed547d81279d2acccda8f3ca5fdc6b329f24"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_最终验收结果.json",
+        "bytes": 610,
+        "sha256": "0da668c2ade3e8dd1e3104073faab1bf6d6b176068fb3c6ec5fb55ab210b1f3a"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_独立验收程序.js",
+        "bytes": 8176,
+        "sha256": "ff9476419fa0ea581c1d5ed601dd12d13d2c6b22d5ba3d0286ce3f870f343b04"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_研究报告.md",
+        "bytes": 7331,
+        "sha256": "9cf47257f37a035eb4b52205e6a75c41d80ead082a1ec53732db5316fdd8acff"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_研究计划.json",
+        "bytes": 1104,
+        "sha256": "8e5f2c4472f8acea155711b2933263f0b44cebebf880829d69e3a18d44868fad"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_索引.json",
+        "bytes": 1399,
+        "sha256": "f590e085c1c99074b4601c28da00331176c718fa1fee4023cbb8d0ca8e5d38d8"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_输入审计.json",
+        "bytes": 945,
+        "sha256": "2426b9a312d6b07b1c3e3df14c26b282aefa1fae559fd19c80b9c67439594923"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_逐期五档数据.jsonl",
+        "bytes": 4132990,
+        "sha256": "3d8ff0d27075d8de4541585accebe68266cd6a0fde1553a1afce297449546c6e"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_随机数学基准.json",
+        "bytes": 133,
+        "sha256": "df58bdbd15f8268c8e824f5e53316736bfd1c53f9a1e4548ced4ddedf879a1c3"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/SHA256SUMS.txt",
+        "bytes": 2229,
+        "sha256": "5a656244407ba2bffbb9140244bad22b8e8116d77d8ccc4f03d4f9974469eecb"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/base.js",
+        "bytes": 1917,
+        "sha256": "c18e57e57767be52ee8e6658a363d2caafdfbe2f5c35e10651d7d2e7e3af363e"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/任务书.txt",
+        "bytes": 14504,
+        "sha256": "3842aec8546ae81de16d34af948fd253400fae1676658108f8ebf6605bfaf7ed"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/报告.js",
+        "bytes": 6543,
+        "sha256": "8c0e866bfd95728fb1fabb65191d906573e98a7dc36b9f359807a0d59f8cf4ea"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/数据字典.md",
+        "bytes": 3849,
+        "sha256": "de9930f552324651b9bdeb7674e3fe93b061545c7ee49266e4fc3b06a243717c"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/终验.js",
+        "bytes": 892,
+        "sha256": "79a4ba411db0485c879ce7d7babd3f2cdd842ccd154a7cc0d87d125098d66f38"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/统计.js",
+        "bytes": 2586,
+        "sha256": "30f63744bd443111c3f03a2d973e724161db113505e2c0ba4876499db960d43d"
+      },
+      {
+        "path": "../R18_后区基础数学与整组二码回代全量枚举研究/运行说明.md",
+        "bytes": 1603,
+        "sha256": "1131926c444ab7df5ee4dbeab2acf209f1db740ff5ef1aa59bda5818516a7e22"
+      }
+    ],
+    "report": "../R18_后区基础数学与整组二码回代全量枚举研究/R18_研究报告.md",
+    "label": "后区数学描述",
+    "conclusion": "1490窗、98340组回代、737550期池，15种结构与19条单号路径可行。",
+    "limitations": "可行与压缩不证明预测增益。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R19",
+    "title": "后区动作结构与完整路径滚动样本外可预测性研究",
+    "priority": false,
+    "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究",
+    "zip": "../R19_后区动作结构与完整路径滚动样本外可预测性研究.zip",
+    "zipSHA256": "510491fdaff4921fb8aca50d4cc02a8d6fd94f520e164d42d602f09a90d6bc3f",
+    "manifest": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/SHA256SUMS.txt",
+    "manifestSHA256": "fd25eea7536df9b6773518bf27634c74f2bf82d97c4334d35268cd1e0b5847f7",
+    "plan": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_研究计划.json",
+    "planSHA256": "a45509c2ac530893de06fb90a9b5fdf8ff4112ed42861a06c82b81272de6a484",
+    "verifier": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_独立验收程序.js",
+    "verificationSteps": [
+      "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_独立验收程序.js",
+      "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_异常注入程序.js",
+      "../R19_后区动作结构与完整路径滚动样本外可预测性研究/终验.js"
+    ],
+    "instructions": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/运行说明.md",
+    "status": "正式结项",
+    "closed": true,
+    "rating": null,
+    "reviewSource": "R20任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1490,
+    "analysisWindows": 1457,
+    "frontEmpty": [],
+    "freezeTime": "2026-12-29T08:13:09.905Z",
+    "freezeSource": "研究计划 frozenUTC",
+    "reportDate": null,
+    "inputScope": "后区完整1490，不继承前区空窗",
+    "dependencies": [
+      "R18",
+      "R13-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_主程序.js",
+        "bytes": 1836,
+        "sha256": "3337e6f00ebd41c15542494e8942a86be2fa952d967c18bb83c158d12a8c84ae"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_动作结构样本外统计.json",
+        "bytes": 7846,
+        "sha256": "dde81a17cb23862e887c6479701726f4be2fb2fc1a63bf0e47ab6d0bcf61b57b"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_区块重采样.json",
+        "bytes": 34111,
+        "sha256": "a2ab3af9def6485adaf52bafda6887adb6defb1aeca76b23f983d669d0ce7242"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_号码重标记对照.json",
+        "bytes": 3674,
+        "sha256": "486984cc1b5b1bd3e0cc4b78a8cf799b36f9f5bd3e6a6a70ea1776cbdf59f5ba"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_回代.jsonl",
+        "bytes": 5817090,
+        "sha256": "c076bbd244b1f16e1cc8fdd83d0fb22eb48cec250d2285fef30c5f28046a70fa"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_完整路径样本外统计.json",
+        "bytes": 105214,
+        "sha256": "9d8dc77ac29650d8a7073c14d144250ee828a32f8e3f78105222c234ee0aa541"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_并列规则敏感性.json",
+        "bytes": 3817,
+        "sha256": "5541e4093b44211e23ff07f86f3f7ca8ec120c2f19c39b92de97da61d4f9ade7"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_异常注入程序.js",
+        "bytes": 2186,
+        "sha256": "8150db1b03bdd0e4a0a80e87477289d6f4b66d71e3c99c5983878079084bc88c"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_异常注入结果.json",
+        "bytes": 2508,
+        "sha256": "b26c7d8e2e2b911e02a6f01fadb15f4a108b8295e0ebf22b77df8e6e5e8c1892"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_最终验收结果.json",
+        "bytes": 996,
+        "sha256": "7f2240ca16c212c6f593eb3ee4a44ecf4ebd8ac8f13b502d0702e5c0ee3a2188"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_独立复算程序.js",
+        "bytes": 5766,
+        "sha256": "117d94b70a6006e7483e31cb048d27629b1b4cd427740b3e9e8167dc57ec55f4"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_独立验收程序.js",
+        "bytes": 4136,
+        "sha256": "bee06cef6c0769c6b1abd6c920f3a14ee61c74fd4cff7ddaab31276f2a8d098d"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_研究报告.md",
+        "bytes": 11076,
+        "sha256": "582c765863305cf71182db040d670ff7373c4cfc2f2f04d6f3db562df2f772be"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_研究计划.json",
+        "bytes": 2141,
+        "sha256": "a45509c2ac530893de06fb90a9b5fdf8ff4112ed42861a06c82b81272de6a484"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_统计检验.json",
+        "bytes": 88967,
+        "sha256": "0d3ea4c44e4d945474a0edc0ceed11da029951443ea4c99df2f49c10361c6525"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_输入审计.json",
+        "bytes": 521,
+        "sha256": "8dfac72e8af279830e54cf7698fb7cba931e0291d850021b641fd704d7a3567f"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_逐期样本外结果.jsonl",
+        "bytes": 9121960,
+        "sha256": "104cf1452ad8e51475005443c4914c189d109bdefd9c68405bb5081329576529"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_随机基准.json",
+        "bytes": 279,
+        "sha256": "dec6f23f7721b445cdc6a6bb837d8ea587ea7b4a6eb67bc402c93f32a4996d51"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/SHA256SUMS.txt",
+        "bytes": 2222,
+        "sha256": "fd25eea7536df9b6773518bf27634c74f2bf82d97c4334d35268cd1e0b5847f7"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/io.js",
+        "bytes": 1989,
+        "sha256": "e2b89585e8afa62889c42f6edfa73e5d47d285e7891e903fd509f637aedcf18a"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/分析.js",
+        "bytes": 3635,
+        "sha256": "7eb7bed5c0dfa731ce2463b6de9ec1d1ad3f891edf6a80d7a65fea346f35a087"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/报告.js",
+        "bytes": 8348,
+        "sha256": "272e02b11c4fa5fde17a2c9d46686a36661e5cd5fd84f89ca348500c12e67aef"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/数据字典.md",
+        "bytes": 3478,
+        "sha256": "309fdf6d9484587d0e541f2a9a286da5990d2ceb7440009c8a4560db6601f604"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/检验.js",
+        "bytes": 1912,
+        "sha256": "d169951bb267084eca01fcffd0ff54c6bb8edb23c7b24ed464cbf64377f4886b"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/终验.js",
+        "bytes": 681,
+        "sha256": "64464d736a3862acc493c158ce25b98c952ab8a375a7c3196259d0e51799e008"
+      },
+      {
+        "path": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/运行说明.md",
+        "bytes": 1491,
+        "sha256": "b75b8a1e0bd8529b702a1259a572bd5340101e2838a1cb69f56afbf87f66506a"
+      }
+    ],
+    "report": "../R19_后区动作结构与完整路径滚动样本外可预测性研究/R19_研究报告.md",
+    "label": "滚动历史回放",
+    "conclusion": "滚动1457期，371项Holm通过0项，停止结构及路径预测筛选。",
+    "limitations": "仅历史回放，逐行完整性以R19-A为准。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R19-A",
+    "title": "逐期数据完整性验收补正",
+    "priority": true,
+    "path": "../R19-A_逐期数据完整性验收补正",
+    "zip": "../R19-A_逐期数据完整性验收补正.zip",
+    "zipSHA256": "984d0be002d1fbf5a14571c3cc08a87b3879aec10546f13a398788a1e1eb312d",
+    "manifest": "../R19-A_逐期数据完整性验收补正/SHA256SUMS.txt",
+    "manifestSHA256": "936489ccfb4203b5a61bcf1782bf43398599bec705613d8c3e57cf965a244e09",
+    "plan": "../R19-A_逐期数据完整性验收补正/R19_研究计划.json",
+    "planSHA256": "a45509c2ac530893de06fb90a9b5fdf8ff4112ed42861a06c82b81272de6a484",
+    "verifier": "../R19-A_逐期数据完整性验收补正/R19_独立验收程序.js",
+    "verificationSteps": [
+      "../R19-A_逐期数据完整性验收补正/R19_独立验收程序.js",
+      "../R19-A_逐期数据完整性验收补正/R19_异常注入程序.js"
+    ],
+    "instructions": "../R19-A_逐期数据完整性验收补正/运行说明.md",
+    "status": "正式结项",
+    "closed": true,
+    "rating": "A",
+    "reviewSource": "R20任务书",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1490,
+    "analysisWindows": 1457,
+    "frontEmpty": [],
+    "freezeTime": "2026-12-29T08:13:09.905Z",
+    "freezeSource": "沿用R19研究计划时刻",
+    "reportDate": null,
+    "inputScope": "后区完整1490，不继承前区空窗",
+    "dependencies": [
+      "R19",
+      "R18",
+      "R13-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_主程序.js",
+        "bytes": 1836,
+        "sha256": "3337e6f00ebd41c15542494e8942a86be2fa952d967c18bb83c158d12a8c84ae"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_动作结构样本外统计.json",
+        "bytes": 7846,
+        "sha256": "dde81a17cb23862e887c6479701726f4be2fb2fc1a63bf0e47ab6d0bcf61b57b"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_区块重采样.json",
+        "bytes": 34111,
+        "sha256": "a2ab3af9def6485adaf52bafda6887adb6defb1aeca76b23f983d669d0ce7242"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_号码重标记对照.json",
+        "bytes": 3674,
+        "sha256": "486984cc1b5b1bd3e0cc4b78a8cf799b36f9f5bd3e6a6a70ea1776cbdf59f5ba"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_回代.jsonl",
+        "bytes": 5817090,
+        "sha256": "c076bbd244b1f16e1cc8fdd83d0fb22eb48cec250d2285fef30c5f28046a70fa"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_完整路径样本外统计.json",
+        "bytes": 105214,
+        "sha256": "9d8dc77ac29650d8a7073c14d144250ee828a32f8e3f78105222c234ee0aa541"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_并列规则敏感性.json",
+        "bytes": 3817,
+        "sha256": "5541e4093b44211e23ff07f86f3f7ca8ec120c2f19c39b92de97da61d4f9ade7"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_异常注入程序.js",
+        "bytes": 4312,
+        "sha256": "c4cef16a589b7231fd19cf88c2bd4cabcf7e9c951b0a059747d1fae0aa0f773a"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_异常注入结果.json",
+        "bytes": 33058,
+        "sha256": "cb53d2d0cf9d326680458cb6bb0b1c0c5d86ba2682b8ecd1eed329b846f80337"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_最终验收结果.json",
+        "bytes": 1468,
+        "sha256": "4a5ca70ce54d52133da01c0989f80dbdf4677545c7aa78b106df37736f050440"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_独立复算程序.js",
+        "bytes": 5766,
+        "sha256": "117d94b70a6006e7483e31cb048d27629b1b4cd427740b3e9e8167dc57ec55f4"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_独立验收程序.js",
+        "bytes": 7789,
+        "sha256": "86707187699a5c1511012c4aa211420e49e846ed96b3a870bdd5127c252f769c"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_研究报告.md",
+        "bytes": 11076,
+        "sha256": "582c765863305cf71182db040d670ff7373c4cfc2f2f04d6f3db562df2f772be"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_研究计划.json",
+        "bytes": 2141,
+        "sha256": "a45509c2ac530893de06fb90a9b5fdf8ff4112ed42861a06c82b81272de6a484"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_统计检验.json",
+        "bytes": 88967,
+        "sha256": "0d3ea4c44e4d945474a0edc0ceed11da029951443ea4c99df2f49c10361c6525"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_输入审计.json",
+        "bytes": 521,
+        "sha256": "8dfac72e8af279830e54cf7698fb7cba931e0291d850021b641fd704d7a3567f"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_逐期样本外结果.jsonl",
+        "bytes": 9121960,
+        "sha256": "104cf1452ad8e51475005443c4914c189d109bdefd9c68405bb5081329576529"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/R19_随机基准.json",
+        "bytes": 279,
+        "sha256": "dec6f23f7721b445cdc6a6bb837d8ea587ea7b4a6eb67bc402c93f32a4996d51"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/SHA256SUMS.txt",
+        "bytes": 2222,
+        "sha256": "936489ccfb4203b5a61bcf1782bf43398599bec705613d8c3e57cf965a244e09"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/io.js",
+        "bytes": 1989,
+        "sha256": "e2b89585e8afa62889c42f6edfa73e5d47d285e7891e903fd509f637aedcf18a"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/分析.js",
+        "bytes": 3635,
+        "sha256": "7eb7bed5c0dfa731ce2463b6de9ec1d1ad3f891edf6a80d7a65fea346f35a087"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/报告.js",
+        "bytes": 8348,
+        "sha256": "272e02b11c4fa5fde17a2c9d46686a36661e5cd5fd84f89ca348500c12e67aef"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/数据字典.md",
+        "bytes": 3478,
+        "sha256": "309fdf6d9484587d0e541f2a9a286da5990d2ceb7440009c8a4560db6601f604"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/检验.js",
+        "bytes": 1912,
+        "sha256": "d169951bb267084eca01fcffd0ff54c6bb8edb23c7b24ed464cbf64377f4886b"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/终验.js",
+        "bytes": 681,
+        "sha256": "64464d736a3862acc493c158ce25b98c952ab8a375a7c3196259d0e51799e008"
+      },
+      {
+        "path": "../R19-A_逐期数据完整性验收补正/运行说明.md",
+        "bytes": 3547,
+        "sha256": "74584525c148e5e283581981258bc70c4d4a0286483854b645a3f5533bb135d9"
+      }
+    ],
+    "report": "../R19-A_逐期数据完整性验收补正/R19_研究报告.md",
+    "label": "滚动历史回放",
+    "conclusion": "补强1490行字段与递推校验，30项负测。沿用R19的零通过结论。",
+    "limitations": "归档终验.js不适用，不得运行。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R20",
+    "title": "前区九码后区四码联合组合数学与等预算基准研究",
+    "priority": true,
+    "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究",
+    "zip": "../R20_前区九码后区四码联合组合数学与等预算基准研究.zip",
+    "zipSHA256": "b79cd9e5b0e48f3f06ad8b090dae6be445e9de25b76dac4f082d296e82e7a41e",
+    "manifest": "../R20_前区九码后区四码联合组合数学与等预算基准研究/SHA256SUMS.txt",
+    "manifestSHA256": "1d8a0607a4aa2c1a4a74f20d0d551a9630479b289ea75c39e5c236507af85340",
+    "plan": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_研究计划.json",
+    "planSHA256": "dcbac5284e55dcb71b915efa755c419c74b014edf8098a66c528e31002e897f6",
+    "verifier": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_终验.js",
+    "verificationSteps": [
+      "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_终验.js"
+    ],
+    "instructions": "../R20_前区九码后区四码联合组合数学与等预算基准研究/运行说明.md",
+    "status": "已交付，独立评级与结项未明示",
+    "closed": null,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1486,
+    "analysisWindows": 1486,
+    "frontEmpty": [
+      21046,
+      22043,
+      25002,
+      26147
+    ],
+    "freezeTime": null,
+    "freezeSource": "未见明确冻结时刻",
+    "reportDate": null,
+    "inputScope": "前区1486与后区1490交集1486",
+    "dependencies": [
+      "R15",
+      "R16",
+      "R18"
+    ],
+    "outputs": [
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_主程序.js",
+        "bytes": 3687,
+        "sha256": "553711078c4db7238aaf3152e818e224036701bc5478406481717e64c6e34ee0"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_分段汇总.json",
+        "bytes": 23487,
+        "sha256": "7dca56eaa6655597c29f4490319f1e9750044af4c8b751dfebd796faef87700b"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_前区理论分布.json",
+        "bytes": 2773,
+        "sha256": "1fccdbdbf4568b8dcb9c49027d6b7e394937b1b5b8e236b7110e25485b01d3e3"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_后区理论分布.json",
+        "bytes": 1310,
+        "sha256": "0ec2f8f6dee61fcf0fc89d359b41f9020dc161685000bafb7ec7fb9b5df1b956"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_异常注入程序.js",
+        "bytes": 3364,
+        "sha256": "8ad0a3b5c8a05fac3904945f0b890b9bed4af3705d15d5c64a52883a9d029c59"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_异常注入结果.json",
+        "bytes": 29900,
+        "sha256": "d0908110e8dcc4467a3698ae183b55909f9bdf935c6e95580b9f5ad4cbf4a912"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_最终验收结果.json",
+        "bytes": 1237,
+        "sha256": "a8d963077a0b095b563704f24af0d21376820fef147bf8bc806787f15f1ccf4c"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_独立复算程序.js",
+        "bytes": 6786,
+        "sha256": "29ad5843704110711822847674bd8b95fde834a2c1fe6c0ceb8744b4c0113711"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_独立验收程序.js",
+        "bytes": 3021,
+        "sha256": "ea2067131443375cc1356e0eef037c84ba85a09d6132aec75ad9a777eb701241"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_研究报告.md",
+        "bytes": 12496,
+        "sha256": "e384d6a680d59f15925d3973bba8dbee157ac3ed6647800cf88141eab731431f"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_研究计划.json",
+        "bytes": 1266,
+        "sha256": "dcbac5284e55dcb71b915efa755c419c74b014edf8098a66c528e31002e897f6"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_等预算覆盖.json",
+        "bytes": 1979,
+        "sha256": "7fdcaca3cff92a070d10718e76d7f653a1a16b3cab825ae860ea4f50d2579e96"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_终验.js",
+        "bytes": 1796,
+        "sha256": "06b145fb483c8f1242e2993c276cdfa4244aa4f61167fa734d393c2a68d45e02"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_联合命中矩阵.json",
+        "bytes": 3645,
+        "sha256": "c54f52e117e716e1c9596944e8316602a330db44af430e6c796b0923c2b4dcce"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_联合差额分解.json",
+        "bytes": 19971,
+        "sha256": "2b0e890b18e73c8d310723a3c41847f1a72b9de9c56807d6f1428fa056ea58e9"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_输入审计.json",
+        "bytes": 1104,
+        "sha256": "c88bb387139c12c913d2a044aaba39e4ac464142bca09c18e00e7501650dbde2"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_逐期联合参考.jsonl",
+        "bytes": 5090477,
+        "sha256": "40a08dd86ab78f9dba16429d4ae7b88710380365d2c1cfc39e87334079d05796"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_重点指标.json",
+        "bytes": 9354,
+        "sha256": "12f7ca937c424b3b812ee2a7df3a92ef48dcd31202b00a9a9e512e4e2090a002"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/SHA256SUMS.txt",
+        "bytes": 1965,
+        "sha256": "1d8a0607a4aa2c1a4a74f20d0d551a9630479b289ea75c39e5c236507af85340"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/报告.js",
+        "bytes": 8146,
+        "sha256": "a7b7f630df7938c177d848e072e9e8cd9c63201db683607f89cacadabca2804c"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/数据字典.md",
+        "bytes": 3079,
+        "sha256": "8fb890bdb818ce99764acfd63eb4cd9e9387467466a02961f288736a73347f92"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/输入.js",
+        "bytes": 2993,
+        "sha256": "07612e168df1a0dd0ee0e869f87ef093d451f95b4ff993a6ed2e6882eb3990f6"
+      },
+      {
+        "path": "../R20_前区九码后区四码联合组合数学与等预算基准研究/运行说明.md",
+        "bytes": 2424,
+        "sha256": "03ea7052e42127ceb85a9ecbbab6deeb7a0c0766412be0c6622da9d13090a043"
+      }
+    ],
+    "report": "../R20_前区九码后区四码联合组合数学与等预算基准研究/R20_研究报告.md",
+    "label": "历史前区＋H0条件期望",
+    "conclusion": "联合开奖21425712种；单池覆盖756组；M0×H0只作条件期望。",
+    "limitations": "积分不检验真实前后区独立性。 不推断未来能力。",
+    "reproduction": "PASS"
+  },
+  {
+    "study": "R21",
+    "title": "后区冻结结构覆盖规则四码池重建与滚动历史验证",
+    "priority": true,
+    "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证",
+    "zip": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证.zip",
+    "zipSHA256": "7f526731ad08ad6778fbf3cfd292cf495cd40051ba4206563ad217fccc9c30e4",
+    "manifest": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/SHA256SUMS.txt",
+    "manifestSHA256": "d38ed21f39a9e4d2ae2aa033ceb87eb8abba73f65a0f8dd7572e1ae6254180bf",
+    "plan": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_研究计划.json",
+    "planSHA256": "066fbef73b26c8e4ddcdf3968dad5b960192b9d9358d9ab7c4978a76c9461eb7",
+    "verifier": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_终验.js",
+    "verificationSteps": [
+      "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_终验.js"
+    ],
+    "instructions": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/运行说明.md",
+    "status": "已交付，独立评级与结项未明示",
+    "closed": null,
+    "rating": null,
+    "reviewSource": "统筹方阶段通知，未明示事项留空",
+    "historyRange": [
+      17001,
+      26147
+    ],
+    "rawWindows": 1490,
+    "validWindows": 1490,
+    "analysisWindows": 1488,
+    "frontEmpty": [],
+    "freezeTime": "2026-12-29T09:54:54.103Z",
+    "freezeSource": "研究计划 frozenUTC",
+    "reportDate": null,
+    "inputScope": "07034—16154训练参数，1490回放，1488出号",
+    "dependencies": [
+      "R18",
+      "R19-A"
+    ],
+    "outputs": [
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_主程序.js",
+        "bytes": 3944,
+        "sha256": "e6bcca9219ff62c2ca6bc665178b51891e7b42a276658a83b3f80af5cd6a8d81"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_冻结规则核对.json",
+        "bytes": 1513,
+        "sha256": "018c67e4cc0fc25ac2fbba98310ed1496c76325156304949098c64eb78a6510e"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_分段汇总.json",
+        "bytes": 8766,
+        "sha256": "46e9e66f4a27dcaf7a2e5f5889a5bade6c6305ef77e162700f531dd99c364622"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_区块重采样.json",
+        "bytes": 532,
+        "sha256": "190d99ce8b3c87abdcae1c48457e2b81a786fe353279d5e933f3e805cd5fc9f2"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_四码覆盖与并列前沿.jsonl",
+        "bytes": 4069335,
+        "sha256": "d528c2bed7de040069b14e17bd43b92c82a18c72406c23ff84bba6a743bd989a"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_异常注入程序.js",
+        "bytes": 3005,
+        "sha256": "6f1598518f7495d6fea0cd944fef913bac5f4617959581593a3fc7a034ad80a6"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_异常注入结果.json",
+        "bytes": 4651,
+        "sha256": "e02064eb908bc19912dee8466b1cbbe072740af7b8804a75f86196393f6685a9"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_最终验收结果.json",
+        "bytes": 1399,
+        "sha256": "487f39c8e6f59780021089a9072c09746bccaecc6b1a98e71c95df3fdf957692"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_独立复算程序.js",
+        "bytes": 4586,
+        "sha256": "e2add071d9547ca3f35bc6b5ffb86154d265a36306228d42f0f00e8ebd20c5be"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_独立验收程序.js",
+        "bytes": 5752,
+        "sha256": "df89815d600bce4625c3139bcf86b48500cafc6d58e159954aae336331dbf3b7"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_研究报告.md",
+        "bytes": 6144,
+        "sha256": "9b02b50f66e01c6b74f5676f165998f15b3cedf3214800415966f479327d6272"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_研究计划.json",
+        "bytes": 2022,
+        "sha256": "066fbef73b26c8e4ddcdf3968dad5b960192b9d9358d9ab7c4978a76c9461eb7"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_等预算统计.json",
+        "bytes": 266,
+        "sha256": "902811f4ff85d3d81ee8f4222f269c800dc39c01aa15be41fd02f369d65dcfcb"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_终验.js",
+        "bytes": 1210,
+        "sha256": "9c33f48b5d26a0a84f6dd16da7ba49540cecf7d59b784010a08b813dcd2df772"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_统计检验.json",
+        "bytes": 1194,
+        "sha256": "69d33010411c9ebf1236bd8557ad1d9011837cc9f18323ed294ab4d06e209c96"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_输入审计.json",
+        "bytes": 2823,
+        "sha256": "1dbf668dec573c281cc47f2af5733ffde817c7ec2bbc9d7b18ccb2b884327c55"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_逐期四码结果.jsonl",
+        "bytes": 1312818,
+        "sha256": "837a9c825e22f35b87967261c5ee9d8936b2632355438304051b7426e3debd44"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/SHA256SUMS.txt",
+        "bytes": 1950,
+        "sha256": "d38ed21f39a9e4d2ae2aa033ceb87eb8abba73f65a0f8dd7572e1ae6254180bf"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/io.js",
+        "bytes": 3543,
+        "sha256": "9a133443aa9b123926b9dc7048829e57eab57838fe9413a3a53aedbc9a2f3f66"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/报告.js",
+        "bytes": 6732,
+        "sha256": "c14a8f95beed3577295ab77ef2daeedb470020c32ccf02f4adbaf39e17f6510f"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/数据字典.md",
+        "bytes": 3186,
+        "sha256": "3fcab0ff52a0dfbea8400fe0cd8d96875e6590c3c04277ba4b73aab46b713b30"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/统计.js",
+        "bytes": 3080,
+        "sha256": "b1abcb083e13df1f599baf81e056fbdb6fbc8997dfa1cedd0a06cd907e761586"
+      },
+      {
+        "path": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/运行说明.md",
+        "bytes": 2256,
+        "sha256": "60fa772d655d4b964e390db5324b7c801e4a46c23a6ee6eccd59a7c47ce94801"
+      }
+    ],
+    "report": "../R21_后区冻结结构覆盖规则四码池重建与滚动历史验证/R21_研究报告.md",
+    "label": "冻结F1历史实绩对H0期望",
+    "conclusion": "1488期出号，完整中2为125期，H0期望135.27273；F1未通过，停止优化。",
+    "limitations": "19083、21025无候选，不计作零中。 不推断未来能力。",
+    "reproduction": "PASS"
+  }
+]

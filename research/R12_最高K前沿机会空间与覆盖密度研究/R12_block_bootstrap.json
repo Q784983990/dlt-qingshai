@@ -1,0 +1,440 @@
+{
+  "all": {
+    "R_total4": {
+      "pointEstimate": 0.006344129360083405,
+      "bootstrapMean": 0.005991954485954027,
+      "ci95": [
+        0.0002731297797712134,
+        0.011742663829950433
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_opportunity4": {
+      "pointEstimate": 0.0014784110593151873,
+      "bootstrapMean": 0.0013872527303064443,
+      "ci95": [
+        -0.000991065844583567,
+        0.003947828017784524
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_density4": {
+      "pointEstimate": 0.003132384354902407,
+      "bootstrapMean": 0.0027526210571786197,
+      "ci95": [
+        -0.0004264196937992567,
+        0.0061703730430344855
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_decision4": {
+      "pointEstimate": 0.001733333945865851,
+      "bootstrapMean": 0.0018520806984688666,
+      "ci95": [
+        -0.002451882156177305,
+        0.006282364208797381
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_total5": {
+      "pointEstimate": -0.00038813179230635524,
+      "bootstrapMean": -0.0003881317923064282,
+      "ci95": [
+        -0.00038813179230635524,
+        -0.0003881317923063552
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_opportunity5": {
+      "pointEstimate": 0.00011240008717009258,
+      "bootstrapMean": 0.00004738427056295622,
+      "ci95": [
+        -0.00028507425389813533,
+        0.0004849769052190393
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_density5": {
+      "pointEstimate": -0.0002130069893916572,
+      "bootstrapMean": -0.0001908629385924925,
+      "ci95": [
+        -0.0003741219035785076,
+        -0.00004261878000949959
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_decision5": {
+      "pointEstimate": -0.0002875248900847991,
+      "bootstrapMean": -0.0002446531242768251,
+      "ci95": [
+        -0.0005083825130264758,
+        -0.000060301691986822766
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 1479,
+      "effMax": 1490,
+      "effMean": 1486.9122,
+      "originalN": 1490,
+      "originalValidN": 1486,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    }
+  },
+  "early": {
+    "R_total4": {
+      "pointEstimate": 0.005736657823944287,
+      "bootstrapMean": 0.0055899257422755855,
+      "ci95": [
+        -0.0023714502841637643,
+        0.013877681120583525
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_opportunity4": {
+      "pointEstimate": -0.0020340226341101627,
+      "bootstrapMean": -0.0020176770046430328,
+      "ci95": [
+        -0.004591226588936768,
+        0.0006172236457363537
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_density4": {
+      "pointEstimate": 0.002243870237413366,
+      "bootstrapMean": 0.0019087237195098414,
+      "ci95": [
+        -0.001580976128395917,
+        0.006020763816903148
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_decision4": {
+      "pointEstimate": 0.00552681022064114,
+      "bootstrapMean": 0.005698879027408793,
+      "ci95": [
+        0.00042390462716982726,
+        0.011335994344600553
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_total5": {
+      "pointEstimate": -0.000388131792306365,
+      "bootstrapMean": -0.0003881317923064293,
+      "ci95": [
+        -0.00038813179230636505,
+        -0.000388131792306365
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_opportunity5": {
+      "pointEstimate": -0.0001281792368392967,
+      "bootstrapMean": -0.00011927244982167153,
+      "ci95": [
+        -0.00038813179230636505,
+        0.0003018734887279433
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_density5": {
+      "pointEstimate": -0.00012723054774505964,
+      "bootstrapMean": -0.00013160402005798583,
+      "ci95": [
+        -0.00034056202508364565,
+        0
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_decision5": {
+      "pointEstimate": -0.0001327220077220077,
+      "bootstrapMean": -0.0001372553224267149,
+      "ci95": [
+        -0.0003499034749034749,
+        0
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 735,
+      "effMax": 741,
+      "effMean": 739.9506,
+      "originalN": 741,
+      "originalValidN": 740,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    }
+  },
+  "late": {
+    "R_total4": {
+      "pointEstimate": 0.006946715066173162,
+      "bootstrapMean": 0.0071273027321997005,
+      "ci95": [
+        -0.0011087417925395133,
+        0.01502379731242638
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_opportunity4": {
+      "pointEstimate": 0.004962594615796145,
+      "bootstrapMean": 0.004608517803732642,
+      "ci95": [
+        0.001059101461851674,
+        0.008496923647296768
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_density4": {
+      "pointEstimate": 0.004013752246245423,
+      "bootstrapMean": 0.0039643220578843424,
+      "ci95": [
+        -0.0010859135639395192,
+        0.009730307252826944
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_decision4": {
+      "pointEstimate": -0.002029631795868351,
+      "bootstrapMean": -0.0014455371294171224,
+      "ci95": [
+        -0.007748748529265055,
+        0.005056669125150598
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_total5": {
+      "pointEstimate": -0.00038813179230636483,
+      "bootstrapMean": -0.0003881317923064293,
+      "ci95": [
+        -0.0003881317923063649,
+        -0.0003881317923063648
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_opportunity5": {
+      "pointEstimate": 0.0003510444568308775,
+      "bootstrapMean": 0.00018330613980971296,
+      "ci95": [
+        -0.0003881317923063648,
+        0.0009595653855395767
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_density5": {
+      "pointEstimate": -0.00029809354008667355,
+      "bootstrapMean": -0.00023210569186245914,
+      "ci95": [
+        -0.0005361648988503863,
+        0
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    },
+    "R_decision5": {
+      "pointEstimate": -0.00044108270905057073,
+      "bootstrapMean": -0.0003393322402536356,
+      "ci95": [
+        -0.0008302919316395916,
+        0
+      ],
+      "effectiveB": 10000,
+      "failed": 0,
+      "effMin": 741,
+      "effMax": 749,
+      "effMean": 746.8857,
+      "originalN": 749,
+      "originalValidN": 746,
+      "blockLen": 33,
+      "B": 10000,
+      "seed": 20261227
+    }
+  }
+}

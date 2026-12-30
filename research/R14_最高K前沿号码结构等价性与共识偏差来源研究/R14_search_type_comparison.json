@@ -1,0 +1,1016 @@
+{
+  "all": {
+    "E": {
+      "windows": 15,
+      "nonclosed": 0,
+      "nonclosedRate": 0,
+      "asymWindows": 0,
+      "totals": {
+        "sameConditions": {
+          "n": 15,
+          "sum": 38,
+          "mean": 2.533333333333333
+        },
+        "sameConditionsEquivalent": {
+          "n": 15,
+          "sum": 38,
+          "mean": 2.533333333333333
+        },
+        "sameBandConditions": {
+          "n": 15,
+          "sum": 38,
+          "mean": 2.533333333333333
+        },
+        "sameBandConditionsEquivalent": {
+          "n": 15,
+          "sum": 38,
+          "mean": 2.533333333333333
+        },
+        "active": {
+          "n": 15,
+          "sum": 194,
+          "mean": 12.933333333333334
+        },
+        "classes": {
+          "n": 15,
+          "sum": 66,
+          "mean": 4.4
+        },
+        "singles": {
+          "n": 15,
+          "sum": 22,
+          "mean": 1.4666666666666666
+        },
+        "multi": {
+          "n": 15,
+          "sum": 44,
+          "mean": 2.933333333333333
+        },
+        "maxSize": {
+          "n": 15,
+          "sum": 91,
+          "mean": 6.066666666666666
+        },
+        "multiNumbers": {
+          "n": 15,
+          "sum": 172,
+          "mean": 11.466666666666667
+        },
+        "equivalent": {
+          "n": 15,
+          "sum": 319,
+          "mean": 21.266666666666666
+        },
+        "crossBand": {
+          "n": 15,
+          "sum": 6,
+          "mean": 0.4
+        },
+        "crossRole": {
+          "n": 15,
+          "sum": 13,
+          "mean": 0.8666666666666667
+        },
+        "nonclosed": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        },
+        "missingImages": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        },
+        "uniqueMissing": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        },
+        "asymmetric": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        },
+        "zeroMixed": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        },
+        "coreMixed": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        },
+        "delta": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        },
+        "classMean": {
+          "n": 15,
+          "sum": 10.764755531992375,
+          "mean": 0.7176503687994916
+        },
+        "classVariance": {
+          "n": 15,
+          "sum": 1.5407439555097887e-33,
+          "mean": 1.0271626370065258e-34
+        },
+        "asymRate": {
+          "n": 15,
+          "sum": 0,
+          "mean": 0
+        }
+      },
+      "multi": 44,
+      "allEqual": 44,
+      "withCore": 11,
+      "deltaBins": [
+        {
+          "upper": 0,
+          "count": 44,
+          "share": 1,
+          "windowShare": 1
+        },
+        {
+          "upper": 0.1,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.25,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.5,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.75,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 1,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        }
+      ],
+      "pairCount": 319,
+      "pairUnequal": 0,
+      "pairUnequalRate": 0,
+      "pairMeanAbs": 0
+    },
+    "H": {
+      "windows": 1471,
+      "nonclosed": 1471,
+      "nonclosedRate": 1,
+      "asymWindows": 1471,
+      "totals": {
+        "sameConditions": {
+          "n": 1471,
+          "sum": 5472,
+          "mean": 3.7199184228416042
+        },
+        "sameConditionsEquivalent": {
+          "n": 1471,
+          "sum": 5458,
+          "mean": 3.710401087695445
+        },
+        "sameBandConditions": {
+          "n": 1471,
+          "sum": 5472,
+          "mean": 3.7199184228416042
+        },
+        "sameBandConditionsEquivalent": {
+          "n": 1471,
+          "sum": 5458,
+          "mean": 3.710401087695445
+        },
+        "active": {
+          "n": 1471,
+          "sum": 26640,
+          "mean": 18.110129163834127
+        },
+        "classes": {
+          "n": 1471,
+          "sum": 7858,
+          "mean": 5.341944255608429
+        },
+        "singles": {
+          "n": 1471,
+          "sum": 1842,
+          "mean": 1.2522093813732156
+        },
+        "multi": {
+          "n": 1471,
+          "sum": 6016,
+          "mean": 4.089734874235214
+        },
+        "maxSize": {
+          "n": 1471,
+          "sum": 9014,
+          "mean": 6.12780421481985
+        },
+        "multiNumbers": {
+          "n": 1471,
+          "sum": 24798,
+          "mean": 16.85791978246091
+        },
+        "equivalent": {
+          "n": 1471,
+          "sum": 47490,
+          "mean": 32.28416043507818
+        },
+        "crossBand": {
+          "n": 1471,
+          "sum": 20,
+          "mean": 0.013596193065941536
+        },
+        "crossRole": {
+          "n": 1471,
+          "sum": 550,
+          "mean": 0.37389530931339227
+        },
+        "nonclosed": {
+          "n": 1471,
+          "sum": 37768,
+          "mean": 25.675050985724
+        },
+        "missingImages": {
+          "n": 1471,
+          "sum": 458777,
+          "mean": 311.881033310673
+        },
+        "uniqueMissing": {
+          "n": 1471,
+          "sum": 317420,
+          "mean": 215.78518014955813
+        },
+        "asymmetric": {
+          "n": 1471,
+          "sum": 5320,
+          "mean": 3.6165873555404486
+        },
+        "zeroMixed": {
+          "n": 1471,
+          "sum": 20,
+          "mean": 0.013596193065941536
+        },
+        "coreMixed": {
+          "n": 1471,
+          "sum": 3808,
+          "mean": 2.5887151597552687
+        },
+        "delta": {
+          "n": 1471,
+          "sum": 981.8723064271458,
+          "mean": 0.6674862722142392
+        },
+        "classMean": {
+          "n": 1471,
+          "sum": 757.2174583108127,
+          "mean": 0.5147637378047674
+        },
+        "classVariance": {
+          "n": 1471,
+          "sum": 137.09369097227815,
+          "mean": 0.093197614529081
+        },
+        "asymRate": {
+          "n": 1471,
+          "sum": 1309.8535714285686,
+          "mean": 0.890451102262793
+        }
+      },
+      "multi": 6016,
+      "allEqual": 696,
+      "withCore": 4240,
+      "deltaBins": [
+        {
+          "upper": 0,
+          "count": 696,
+          "share": 0.11569148936170212,
+          "windowShare": 0.10954889773720507
+        },
+        {
+          "upper": 0.1,
+          "count": 59,
+          "share": 0.00980718085106383,
+          "windowShare": 0.008116441682043313
+        },
+        {
+          "upper": 0.25,
+          "count": 244,
+          "share": 0.04055851063829787,
+          "windowShare": 0.03720905765433302
+        },
+        {
+          "upper": 0.5,
+          "count": 750,
+          "share": 0.12466755319148937,
+          "windowShare": 0.11765562785277243
+        },
+        {
+          "upper": 0.75,
+          "count": 713,
+          "share": 0.11851728723404255,
+          "windowShare": 0.1128136026674435
+        },
+        {
+          "upper": 1,
+          "count": 3554,
+          "share": 0.5907579787234043,
+          "windowShare": 0.6146563724062019
+        }
+      ],
+      "pairCount": 47490,
+      "pairUnequal": 37406,
+      "pairUnequalRate": 0.7876605601179195,
+      "pairMeanAbs": 0.418043046582837
+    }
+  },
+  "early": {
+    "E": {
+      "windows": 8,
+      "nonclosed": 0,
+      "nonclosedRate": 0,
+      "asymWindows": 0,
+      "totals": {
+        "sameConditions": {
+          "n": 8,
+          "sum": 22,
+          "mean": 2.75
+        },
+        "sameConditionsEquivalent": {
+          "n": 8,
+          "sum": 22,
+          "mean": 2.75
+        },
+        "sameBandConditions": {
+          "n": 8,
+          "sum": 22,
+          "mean": 2.75
+        },
+        "sameBandConditionsEquivalent": {
+          "n": 8,
+          "sum": 22,
+          "mean": 2.75
+        },
+        "active": {
+          "n": 8,
+          "sum": 104,
+          "mean": 13
+        },
+        "classes": {
+          "n": 8,
+          "sum": 35,
+          "mean": 4.375
+        },
+        "singles": {
+          "n": 8,
+          "sum": 12,
+          "mean": 1.5
+        },
+        "multi": {
+          "n": 8,
+          "sum": 23,
+          "mean": 2.875
+        },
+        "maxSize": {
+          "n": 8,
+          "sum": 50,
+          "mean": 6.25
+        },
+        "multiNumbers": {
+          "n": 8,
+          "sum": 92,
+          "mean": 11.5
+        },
+        "equivalent": {
+          "n": 8,
+          "sum": 179,
+          "mean": 22.375
+        },
+        "crossBand": {
+          "n": 8,
+          "sum": 3,
+          "mean": 0.375
+        },
+        "crossRole": {
+          "n": 8,
+          "sum": 5,
+          "mean": 0.625
+        },
+        "nonclosed": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "missingImages": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "uniqueMissing": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "asymmetric": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "zeroMixed": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "coreMixed": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "delta": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "classMean": {
+          "n": 8,
+          "sum": 5.86297608337082,
+          "mean": 0.7328720104213525
+        },
+        "classVariance": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        },
+        "asymRate": {
+          "n": 8,
+          "sum": 0,
+          "mean": 0
+        }
+      },
+      "multi": 23,
+      "allEqual": 23,
+      "withCore": 6,
+      "deltaBins": [
+        {
+          "upper": 0,
+          "count": 23,
+          "share": 1,
+          "windowShare": 1
+        },
+        {
+          "upper": 0.1,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.25,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.5,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.75,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 1,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        }
+      ],
+      "pairCount": 179,
+      "pairUnequal": 0,
+      "pairUnequalRate": 0,
+      "pairMeanAbs": 0
+    },
+    "H": {
+      "windows": 732,
+      "nonclosed": 732,
+      "nonclosedRate": 1,
+      "asymWindows": 732,
+      "totals": {
+        "sameConditions": {
+          "n": 732,
+          "sum": 2729,
+          "mean": 3.728142076502732
+        },
+        "sameConditionsEquivalent": {
+          "n": 732,
+          "sum": 2722,
+          "mean": 3.7185792349726774
+        },
+        "sameBandConditions": {
+          "n": 732,
+          "sum": 2729,
+          "mean": 3.728142076502732
+        },
+        "sameBandConditionsEquivalent": {
+          "n": 732,
+          "sum": 2722,
+          "mean": 3.7185792349726774
+        },
+        "active": {
+          "n": 732,
+          "sum": 13289,
+          "mean": 18.154371584699454
+        },
+        "classes": {
+          "n": 732,
+          "sum": 3902,
+          "mean": 5.330601092896175
+        },
+        "singles": {
+          "n": 732,
+          "sum": 915,
+          "mean": 1.25
+        },
+        "multi": {
+          "n": 732,
+          "sum": 2987,
+          "mean": 4.080601092896175
+        },
+        "maxSize": {
+          "n": 732,
+          "sum": 4492,
+          "mean": 6.136612021857924
+        },
+        "multiNumbers": {
+          "n": 732,
+          "sum": 12374,
+          "mean": 16.904371584699454
+        },
+        "equivalent": {
+          "n": 732,
+          "sum": 23769,
+          "mean": 32.471311475409834
+        },
+        "crossBand": {
+          "n": 732,
+          "sum": 14,
+          "mean": 0.01912568306010929
+        },
+        "crossRole": {
+          "n": 732,
+          "sum": 286,
+          "mean": 0.3907103825136612
+        },
+        "nonclosed": {
+          "n": 732,
+          "sum": 18903,
+          "mean": 25.82377049180328
+        },
+        "missingImages": {
+          "n": 732,
+          "sum": 231591,
+          "mean": 316.3811475409836
+        },
+        "uniqueMissing": {
+          "n": 732,
+          "sum": 160547,
+          "mean": 219.32650273224044
+        },
+        "asymmetric": {
+          "n": 732,
+          "sum": 2646,
+          "mean": 3.6147540983606556
+        },
+        "zeroMixed": {
+          "n": 732,
+          "sum": 5,
+          "mean": 0.006830601092896175
+        },
+        "coreMixed": {
+          "n": 732,
+          "sum": 1913,
+          "mean": 2.6133879781420766
+        },
+        "delta": {
+          "n": 732,
+          "sum": 489.9216481953336,
+          "mean": 0.6692918691193082
+        },
+        "classMean": {
+          "n": 732,
+          "sum": 377.6556552738323,
+          "mean": 0.515923026330372
+        },
+        "classVariance": {
+          "n": 732,
+          "sum": 68.3696062173188,
+          "mean": 0.09340110138977979
+        },
+        "asymRate": {
+          "n": 732,
+          "sum": 653.0023809523808,
+          "mean": 0.8920797553994273
+        }
+      },
+      "multi": 2987,
+      "allEqual": 341,
+      "withCore": 2130,
+      "deltaBins": [
+        {
+          "upper": 0,
+          "count": 341,
+          "share": 0.11416136591898225,
+          "windowShare": 0.10792024460057256
+        },
+        {
+          "upper": 0.1,
+          "count": 34,
+          "share": 0.011382658185470372,
+          "windowShare": 0.00967993754879001
+        },
+        {
+          "upper": 0.25,
+          "count": 120,
+          "share": 0.040174087713424844,
+          "windowShare": 0.03635506115014309
+        },
+        {
+          "upper": 0.5,
+          "count": 377,
+          "share": 0.1262135922330097,
+          "windowShare": 0.1184198542805101
+        },
+        {
+          "upper": 0.75,
+          "count": 344,
+          "share": 0.11516571811181787,
+          "windowShare": 0.1092798594847776
+        },
+        {
+          "upper": 1,
+          "count": 1771,
+          "share": 0.5929025778372949,
+          "windowShare": 0.6183450429352073
+        }
+      ],
+      "pairCount": 23769,
+      "pairUnequal": 18718,
+      "pairUnequalRate": 0.7874963187344861,
+      "pairMeanAbs": 0.4181732263267116
+    }
+  },
+  "late": {
+    "E": {
+      "windows": 7,
+      "nonclosed": 0,
+      "nonclosedRate": 0,
+      "asymWindows": 0,
+      "totals": {
+        "sameConditions": {
+          "n": 7,
+          "sum": 16,
+          "mean": 2.2857142857142856
+        },
+        "sameConditionsEquivalent": {
+          "n": 7,
+          "sum": 16,
+          "mean": 2.2857142857142856
+        },
+        "sameBandConditions": {
+          "n": 7,
+          "sum": 16,
+          "mean": 2.2857142857142856
+        },
+        "sameBandConditionsEquivalent": {
+          "n": 7,
+          "sum": 16,
+          "mean": 2.2857142857142856
+        },
+        "active": {
+          "n": 7,
+          "sum": 90,
+          "mean": 12.857142857142858
+        },
+        "classes": {
+          "n": 7,
+          "sum": 31,
+          "mean": 4.428571428571429
+        },
+        "singles": {
+          "n": 7,
+          "sum": 10,
+          "mean": 1.4285714285714286
+        },
+        "multi": {
+          "n": 7,
+          "sum": 21,
+          "mean": 3
+        },
+        "maxSize": {
+          "n": 7,
+          "sum": 41,
+          "mean": 5.857142857142857
+        },
+        "multiNumbers": {
+          "n": 7,
+          "sum": 80,
+          "mean": 11.428571428571429
+        },
+        "equivalent": {
+          "n": 7,
+          "sum": 140,
+          "mean": 20
+        },
+        "crossBand": {
+          "n": 7,
+          "sum": 3,
+          "mean": 0.42857142857142855
+        },
+        "crossRole": {
+          "n": 7,
+          "sum": 8,
+          "mean": 1.1428571428571428
+        },
+        "nonclosed": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        },
+        "missingImages": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        },
+        "uniqueMissing": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        },
+        "asymmetric": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        },
+        "zeroMixed": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        },
+        "coreMixed": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        },
+        "delta": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        },
+        "classMean": {
+          "n": 7,
+          "sum": 4.901779448621554,
+          "mean": 0.7002542069459362
+        },
+        "classVariance": {
+          "n": 7,
+          "sum": 1.5407439555097887e-33,
+          "mean": 2.2010627935854123e-34
+        },
+        "asymRate": {
+          "n": 7,
+          "sum": 0,
+          "mean": 0
+        }
+      },
+      "multi": 21,
+      "allEqual": 21,
+      "withCore": 5,
+      "deltaBins": [
+        {
+          "upper": 0,
+          "count": 21,
+          "share": 1,
+          "windowShare": 1
+        },
+        {
+          "upper": 0.1,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.25,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.5,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 0.75,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        },
+        {
+          "upper": 1,
+          "count": 0,
+          "share": 0,
+          "windowShare": 0
+        }
+      ],
+      "pairCount": 140,
+      "pairUnequal": 0,
+      "pairUnequalRate": 0,
+      "pairMeanAbs": 0
+    },
+    "H": {
+      "windows": 739,
+      "nonclosed": 739,
+      "nonclosedRate": 1,
+      "asymWindows": 739,
+      "totals": {
+        "sameConditions": {
+          "n": 739,
+          "sum": 2743,
+          "mean": 3.711772665764547
+        },
+        "sameConditionsEquivalent": {
+          "n": 739,
+          "sum": 2736,
+          "mean": 3.702300405953992
+        },
+        "sameBandConditions": {
+          "n": 739,
+          "sum": 2743,
+          "mean": 3.711772665764547
+        },
+        "sameBandConditionsEquivalent": {
+          "n": 739,
+          "sum": 2736,
+          "mean": 3.702300405953992
+        },
+        "active": {
+          "n": 739,
+          "sum": 13351,
+          "mean": 18.066305818673882
+        },
+        "classes": {
+          "n": 739,
+          "sum": 3956,
+          "mean": 5.353179972936401
+        },
+        "singles": {
+          "n": 739,
+          "sum": 927,
+          "mean": 1.2543978349120433
+        },
+        "multi": {
+          "n": 739,
+          "sum": 3029,
+          "mean": 4.098782138024357
+        },
+        "maxSize": {
+          "n": 739,
+          "sum": 4522,
+          "mean": 6.119079837618403
+        },
+        "multiNumbers": {
+          "n": 739,
+          "sum": 12424,
+          "mean": 16.81190798376184
+        },
+        "equivalent": {
+          "n": 739,
+          "sum": 23721,
+          "mean": 32.098782138024355
+        },
+        "crossBand": {
+          "n": 739,
+          "sum": 6,
+          "mean": 0.008119079837618403
+        },
+        "crossRole": {
+          "n": 739,
+          "sum": 264,
+          "mean": 0.3572395128552097
+        },
+        "nonclosed": {
+          "n": 739,
+          "sum": 18865,
+          "mean": 25.527740189445197
+        },
+        "missingImages": {
+          "n": 739,
+          "sum": 227186,
+          "mean": 307.4235453315291
+        },
+        "uniqueMissing": {
+          "n": 739,
+          "sum": 156873,
+          "mean": 212.27740189445197
+        },
+        "asymmetric": {
+          "n": 739,
+          "sum": 2674,
+          "mean": 3.618403247631935
+        },
+        "zeroMixed": {
+          "n": 739,
+          "sum": 15,
+          "mean": 0.02029769959404601
+        },
+        "coreMixed": {
+          "n": 739,
+          "sum": 1895,
+          "mean": 2.564276048714479
+        },
+        "delta": {
+          "n": 739,
+          "sum": 491.9506582318124,
+          "mean": 0.6656977783921683
+        },
+        "classMean": {
+          "n": 739,
+          "sum": 379.56180303698,
+          "mean": 0.513615430361272
+        },
+        "classVariance": {
+          "n": 739,
+          "sum": 68.7240847549594,
+          "mean": 0.09299605514879487
+        },
+        "asymRate": {
+          "n": 739,
+          "sum": 656.8511904761909,
+          "mean": 0.8888378761518145
+        }
+      },
+      "multi": 3029,
+      "allEqual": 355,
+      "withCore": 2110,
+      "deltaBins": [
+        {
+          "upper": 0,
+          "count": 355,
+          "share": 0.11720039617035326,
+          "windowShare": 0.11116212384818627
+        },
+        {
+          "upper": 0.1,
+          "count": 25,
+          "share": 0.008253549026081214,
+          "windowShare": 0.006567755654359174
+        },
+        {
+          "upper": 0.25,
+          "count": 124,
+          "share": 0.040937603169362825,
+          "windowShare": 0.038054964881757816
+        },
+        {
+          "upper": 0.5,
+          "count": 373,
+          "share": 0.12314295146913172,
+          "windowShare": 0.11689864037631313
+        },
+        {
+          "upper": 0.75,
+          "count": 369,
+          "share": 0.12182238362495873,
+          "windowShare": 0.11631387331657983
+        },
+        {
+          "upper": 1,
+          "count": 1783,
+          "share": 0.5886431165401123,
+          "windowShare": 0.611002641922805
+        }
+      ],
+      "pairCount": 23721,
+      "pairUnequal": 18688,
+      "pairUnequalRate": 0.7878251338476455,
+      "pairMeanAbs": 0.41791260341718506
+    }
+  }
+}

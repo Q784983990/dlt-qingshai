@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "node": "v24.16.0",
+  "platform": "win32",
+  "arch": "x64",
+  "os": "10.0.26300",
+  "time": "2026-12-29T06:50:19.206Z",
+  "originalExit": 0,
+  "candidateExit": 0,
+  "restoredExit": 0,
+  "tests": 29,
+  "intercepted": 29,
+  "failed": 0,
+  "primary": 2,
+  "exploratory": 430,
+  "orbit": {
+    "completeVectors": 877,
+    "exhaustivePools": 54590,
+    "largeVectors": 3069,
+    "randomPools": 9207
+  },
+  "lock": "e61a07961212638c83b2bc0be6e2c69f5029ba96080eaf00ab509fe80d09302b",
+  "files": {
+    "R16_activeRows.jsonl": {
+      "expected": "636000f0eb6ebcdc280850092242d740bfe972de5640e77775d9dbc58aa26b12",
+      "actual": "636000f0eb6ebcdc280850092242d740bfe972de5640e77775d9dbc58aa26b12"
+    },
+    "R16_block_bootstrap.json": {
+      "expected": "01047eea46ead935aab6c8bffab24b852b9ec4ec9ba13c0a71c5858cc9c08d72",
+      "actual": "01047eea46ead935aab6c8bffab24b852b9ec4ec9ba13c0a71c5858cc9c08d72"
+    },
+    "R16_conditional_support.jsonl": {
+      "expected": "239a9109fcd0a97f12d63df77b6d06e72d763bc9241b101dc8693fed59ae1005",
+      "actual": "239a9109fcd0a97f12d63df77b6d06e72d763bc9241b101dc8693fed59ae1005"
+    },
+    "R16_decomposition.json": {
+      "expected": "331bae88130d290293ad13cebe6e81d21bcd2ef239b899a9b6ed6683fe939983",
+      "actual": "331bae88130d290293ad13cebe6e81d21bcd2ef239b899a9b6ed6683fe939983"
+    },
+    "R16_diagnostics.jsonl": {
+      "expected": "6b4d3d3eda4679cadcb55c1da4ce695d666cb65c1264d73dada779daba4f6a70",
+      "actual": "6b4d3d3eda4679cadcb55c1da4ce695d666cb65c1264d73dada779daba4f6a70"
+    },
+    "R16_eq5_flow.jsonl": {
+      "expected": "2bedc6383ebec21bcc0167345a9a3208d588696d313b01641c72613920bf1b09",
+      "actual": "2bedc6383ebec21bcc0167345a9a3208d588696d313b01641c72613920bf1b09"
+    },
+    "R16_exploratory_tests.json": {
+      "expected": "2d01ced2c3bd5d4ee9754b7dff73a5bff87954363c27adb3f3ab4f3f4458fe32",
+      "actual": "2d01ced2c3bd5d4ee9754b7dff73a5bff87954363c27adb3f3ab4f3f4458fe32"
+    },
+    "R16_flow_summary.json": {
+      "expected": "723819ceee4ec63dec901561499de9c261d9f4b0e8c0efeaa716716869e8c567",
+      "actual": "723819ceee4ec63dec901561499de9c261d9f4b0e8c0efeaa716716869e8c567"
+    },
+    "R16_ge4_flow.jsonl": {
+      "expected": "500b2ab0ae4f75ac3a2e7e3b2ec2e2fee5f9439eaf383627e7eb2c8f40ff1c0e",
+      "actual": "500b2ab0ae4f75ac3a2e7e3b2ec2e2fee5f9439eaf383627e7eb2c8f40ff1c0e"
+    },
+    "R16_input_audit.json": {
+      "expected": "8f3c4cd13b6d0610c816fcc5e2955973ef4ac03e2a1016810bd73e749a4cb816",
+      "actual": "8f3c4cd13b6d0610c816fcc5e2955973ef4ac03e2a1016810bd73e749a4cb816"
+    },
+    "R16_perwindow.jsonl": {
+      "expected": "dab61ea1a31216adef7424869c401e5ac8fe8ee909a04618cee31db95bb97463",
+      "actual": "dab61ea1a31216adef7424869c401e5ac8fe8ee909a04618cee31db95bb97463"
+    },
+    "R16_random_reference.json": {
+      "expected": "42a7a87d70743544486e8b4be295f909c523a2f596d6039521646ee728bc7619",
+      "actual": "42a7a87d70743544486e8b4be295f909c523a2f596d6039521646ee728bc7619"
+    },
+    "R16_search_bias.json": {
+      "expected": "cbe5e0fb739216ae622f58094380deaf66e1a31ae950eb2a79e80fa10b6b644b",
+      "actual": "cbe5e0fb739216ae622f58094380deaf66e1a31ae950eb2a79e80fa10b6b644b"
+    },
+    "R16_vectors.jsonl": {
+      "expected": "2c075cdc3b489cfd6de1aabe52795ed6f508b7c565ab43e65b30033422afa20d",
+      "actual": "2c075cdc3b489cfd6de1aabe52795ed6f508b7c565ab43e65b30033422afa20d"
+    },
+    "R16_研究报告.md": {
+      "expected": "b34b8b3434e4a344d3b7bcab6d9afbda71610bc3b12481ab90bbe5477fcfadcf",
+      "actual": "b34b8b3434e4a344d3b7bcab6d9afbda71610bc3b12481ab90bbe5477fcfadcf"
+    }
+  },
+  "independent": [
+    "frozen legal sets and transposition checks via R15 alternate mode",
+    "integer polynomial and orbit enumeration",
+    "direct M0 center and lex order",
+    "reversed A9 and per-vector sampling",
+    "multivariate conditional support by reverse recursion, integer moments",
+    "reference marginal and segment identities",
+    "block starts and direct sums",
+    "flow classification and ID/Holm reconstruction"
+  ],
+  "shared": [
+    "frozen loaders",
+    "random stream replay",
+    "report rendering"
+  ]
+}

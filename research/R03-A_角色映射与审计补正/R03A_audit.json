@@ -1,0 +1,126 @@
+{
+  "fingerprints": {
+    "P4_inputs_npz": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+    "npy8": {
+      "issue.npy": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+      "ptr.npy": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+      "nums.npy": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+      "role.npy": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+      "pos.npy": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+      "band.npy": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+      "structure.npy": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+      "path.npy": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1"
+    },
+    "replay_jsonl": "3c66681dd0f4ad37a6fb090ba9eed58babca55ed0c845b563537ddc3618091db",
+    "dlt_all_csv": "3b9a5328c913eb9e902d7ab57a62ea89603847200ade3603a375888e2deadff5",
+    "R01_perwindow_jsonl": "0d6584ddaedb92f7911ddc7c331925adb53d7f4d14dac47b2a7d296d30fdaf9b",
+    "R02_perwindow_jsonl": "fd4c70d5970caf4d1a0ce4ebb9d977605ce34d92c274f4a0f849c0717236c72d",
+    "R02A_missing_numbers_json": "ffc829380fcd0a2568a1de42aff911958ad1fab5f93261c1b2d593a26edec759"
+  },
+  "npzVerification": {
+    "npzSha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+    "entries": [
+      {
+        "name": "issue.npy",
+        "entrySha256": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+        "fileSha256": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+        "identical": true
+      },
+      {
+        "name": "ptr.npy",
+        "entrySha256": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+        "fileSha256": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+        "identical": true
+      },
+      {
+        "name": "nums.npy",
+        "entrySha256": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+        "fileSha256": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+        "identical": true
+      },
+      {
+        "name": "role.npy",
+        "entrySha256": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+        "fileSha256": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+        "identical": true
+      },
+      {
+        "name": "pos.npy",
+        "entrySha256": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+        "fileSha256": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+        "identical": true
+      },
+      {
+        "name": "band.npy",
+        "entrySha256": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+        "fileSha256": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+        "identical": true
+      },
+      {
+        "name": "structure.npy",
+        "entrySha256": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+        "fileSha256": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+        "identical": true
+      },
+      {
+        "name": "path.npy",
+        "entrySha256": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1",
+        "fileSha256": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1",
+        "identical": true
+      }
+    ],
+    "allIdentical": true
+  },
+  "trainingSegment": {
+    "first": "07034",
+    "last": "16154",
+    "windows": 1442,
+    "ok": true
+  },
+  "sampleCounts": {
+    "records": 47,
+    "dedupPeriodPool": 30,
+    "actualIssues": 28,
+    "joint": 1222,
+    "jointDedup": 780
+  },
+  "c3SetAndRoleOk": true,
+  "layerCounts": {
+    "all47": {
+      "E1": 7,
+      "E2": 0,
+      "E3": 30,
+      "E4": 10
+    },
+    "M0": {
+      "E1": 4,
+      "E2": 0,
+      "E3": 15,
+      "E4": 6
+    },
+    "M2": {
+      "E1": 3,
+      "E2": 0,
+      "E3": 15,
+      "E4": 4
+    },
+    "dedupIssueMiss28": {
+      "E1": 4,
+      "E2": 0,
+      "E3": 18,
+      "E4": 6
+    }
+  },
+  "u3J3": {
+    "all1222": {
+      "u3": 424,
+      "j3": 76,
+      "u3NotJ3": 348
+    },
+    "dedup780": {
+      "u3": 281,
+      "j3": 53,
+      "u3NotJ3": 228
+    }
+  }
+}

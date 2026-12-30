@@ -1,0 +1,42 @@
+{
+  "1": {
+    "actionName": "保持",
+    "pairs": 25204,
+    "centerDiff": 21957,
+    "centerSame": 3247,
+    "meanD": 0.0054687322661003445,
+    "structuralNoSample": false
+  },
+  "2": {
+    "actionName": "变档",
+    "pairs": 0,
+    "centerDiff": 0,
+    "centerSame": 0,
+    "meanD": null,
+    "structuralNoSample": true
+  },
+  "3": {
+    "actionName": "进档",
+    "pairs": 7036,
+    "centerDiff": 6423,
+    "centerSame": 613,
+    "meanD": -0.01981415533571907,
+    "structuralNoSample": false
+  },
+  "4": {
+    "actionName": "退档",
+    "pairs": 12471,
+    "centerDiff": 11067,
+    "centerSame": 1404,
+    "meanD": -0.0005759266756590863,
+    "structuralNoSample": false
+  },
+  "5": {
+    "actionName": "跨档",
+    "pairs": 2214,
+    "centerDiff": 2006,
+    "centerSame": 208,
+    "meanD": 0.023333408549014303,
+    "structuralNoSample": false
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "N": 200000,
+  "seed": 20261229,
+  "rng": "mulberry32",
+  "order": "chronological windows; enumerate class-conditioned draw assignments in ascending class minimum and lexicographic member order, inactive numbers fixed (irrelevant); one joint index per replicate per valid window shared by all pools. Sum early and late replicate-wise.",
+  "segments": {
+    "all": {
+      "mean.frontIdentity": {
+        "denom": 1486,
+        "point": 0.0252793080588223,
+        "nullMean": 0,
+        "analyticVariance": 0.00014619013553081499,
+        "simMean": 0.00007994952412232215,
+        "simVariance": 0.00014622084940460621,
+        "interval95": [
+          -0.02355278288504596,
+          0.023781889588833316
+        ],
+        "twoSided": 0.03648981755091225,
+        "mcSE": 0.00041927503363552057,
+        "meanSE": 0.000027036099527374044,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 1395
+      },
+      "mean.m0Identity": {
+        "denom": 1486,
+        "point": 0.04210248029225144,
+        "nullMean": 0,
+        "analyticVariance": 0.000293379032943398,
+        "simMean": 0.00011501730436456463,
+        "simVariance": 0.00029410708562219347,
+        "interval95": [
+          -0.03326764083830033,
+          0.033354162661026754
+        ],
+        "twoSided": 0.014219928900355498,
+        "mcSE": 0.00026474254023885484,
+        "meanSE": 0.000038300067424444435,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 1392
+      },
+      "ge3.frontIdentity": {
+        "denom": 1486,
+        "point": 0.010485304831062062,
+        "nullMean": 0,
+        "analyticVariance": 0.000014769223211466179,
+        "simMean": 0.000024570609123180294,
+        "simVariance": 0.00001479041540830246,
+        "interval95": [
+          -0.007421499210121703,
+          0.00766896998301739
+        ],
+        "twoSided": 0.006329968350158249,
+        "mcSE": 0.000177340066691713,
+        "meanSE": 0.000008593376289755435,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 705
+      },
+      "ge3.m0Identity": {
+        "denom": 1486,
+        "point": 0.011493834439071622,
+        "nullMean": 0,
+        "analyticVariance": 0.000040883900657581205,
+        "simMean": 0.00003118639061940368,
+        "simVariance": 0.00004104410255476524,
+        "interval95": [
+          -0.01205932841422582,
+          0.012839729459260053
+        ],
+        "twoSided": 0.07468962655186724,
+        "mcSE": 0.0005878396305005722,
+        "meanSE": 0.000014297534867518457,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 640
+      },
+      "ge4.frontIdentity": {
+        "denom": 1486,
+        "point": 0.0020641778169371698,
+        "nullMean": 0,
+        "analyticVariance": 0.0000021332788332633897,
+        "simMean": 0.0000018509641038576175,
+        "simVariance": 0.0000021390772992834294,
+        "interval95": [
+          -0.002748851407765483,
+          0.0029821417978466193
+        ],
+        "twoSided": 0.157919210403948,
+        "mcSE": 0.0008154162537910979,
+        "meanSE": 0.0000032659446055187385,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 233
+      },
+      "ge4.m0Identity": {
+        "denom": 1486,
+        "point": 0.00473737600319028,
+        "nullMean": 0,
+        "analyticVariance": 0.000006366466983067965,
+        "simMean": -0.000003788196002196742,
+        "simVariance": 0.00000634126298711833,
+        "interval95": [
+          -0.004683889138128706,
+          0.005410323513284484
+        ],
+        "twoSided": 0.06241468792656037,
+        "mcSE": 0.000540920949204181,
+        "meanSE": 0.000005642015146677632,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 197
+      },
+      "eq5.frontIdentity": {
+        "denom": 1486,
+        "point": -0.0003553818998308795,
+        "nullMean": 0,
+        "analyticVariance": 1.0112672455453694e-7,
+        "simMean": 2.0392294205500462e-7,
+        "simVariance": 1.0075788352705469e-7,
+        "interval95": [
+          -0.0004600715801625685,
+          0.0007496272597408824
+        ],
+        "twoSided": 0.23671881640591796,
+        "mcSE": 0.0009504815052522044,
+        "meanSE": 7.110791958514077e-7,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": true,
+        "degenerate": false,
+        "variableN": 34
+      },
+      "eq5.m0Identity": {
+        "denom": 1486,
+        "point": -0.0006049665866047331,
+        "nullMean": 0,
+        "analyticVariance": 3.844241205211529e-7,
+        "simMean": -2.963308846794636e-7,
+        "simVariance": 3.83791053149639e-7,
+        "interval95": [
+          -0.0006049665866047331,
+          0.001413875943677905
+        ],
+        "twoSided": 0.6221118894405528,
+        "mcSE": 0.0010841786902011546,
+        "meanSE": 0.0000013864056414360714,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": true,
+        "degenerate": false,
+        "variableN": 24
+      }
+    },
+    "early": {
+      "mean.frontIdentity": {
+        "denom": 740,
+        "point": 0.016573761801889363,
+        "nullMean": 0,
+        "analyticVariance": 0.00028928275221026275,
+        "simMean": 0.00008486783822624396,
+        "simVariance": 0.0002896360128666712,
+        "interval95": [
+          -0.03316032841954884,
+          0.0334462392117037
+        ],
+        "twoSided": 0.3297883510582447,
+        "mcSE": 0.0010512563782553918,
+        "meanSE": 0.00003803174675256599,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 699
+      },
+      "mean.m0Identity": {
+        "denom": 740,
+        "point": 0.03730694980694979,
+        "nullMean": 0,
+        "analyticVariance": 0.0005786644442291188,
+        "simMean": 0.0001280781853282051,
+        "simVariance": 0.0005782658639640974,
+        "interval95": [
+          -0.046476833976834046,
+          0.04676640926640929
+        ],
+        "twoSided": 0.12282438587807061,
+        "mcSE": 0.0007339569337220863,
+        "meanSE": 0.000053789610717550224,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 698
+      },
+      "ge3.frontIdentity": {
+        "denom": 740,
+        "point": 0.005368124329492273,
+        "nullMean": 0,
+        "analyticVariance": 0.000028312024274285682,
+        "simMean": 0.000028502724305824315,
+        "simVariance": 0.000028456716339092817,
+        "interval95": [
+          -0.010232080769646651,
+          0.010635869249200992
+        ],
+        "twoSided": 0.31428342858285707,
+        "mcSE": 0.0010380495053249176,
+        "meanSE": 0.000011897904074727968,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 339
+      },
+      "ge3.m0Identity": {
+        "denom": 740,
+        "point": -0.00237959336887908,
+        "nullMean": 0,
+        "analyticVariance": 0.00007882366733239453,
+        "simMean": 0.00004662284733714197,
+        "simVariance": 0.00007898858444127283,
+        "interval95": [
+          -0.01724445823374393,
+          0.017890676901391202
+        ],
+        "twoSided": 0.8205458972705136,
+        "mcSE": 0.0008580510699924606,
+        "meanSE": 0.00001985241387494157,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 305
+      },
+      "ge4.frontIdentity": {
+        "denom": 740,
+        "point": 0.0007408539626630527,
+        "nullMean": 0,
+        "analyticVariance": 0.0000033953673216649336,
+        "simMean": 0.0000044899330884573315,
+        "simVariance": 0.0000034059711833200673,
+        "interval95": [
+          -0.0033686517409410696,
+          0.0038571582086138535
+        ],
+        "twoSided": 0.6888365558172209,
+        "mcSE": 0.0010352312668845778,
+        "meanSE": 0.000004120295694282713,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 108
+      },
+      "ge4.m0Identity": {
+        "denom": 740,
+        "point": 0.006866172805458529,
+        "nullMean": 0,
+        "analyticVariance": 0.000010222747258243373,
+        "simMean": -0.000006448816163106422,
+        "simVariance": 0.0000102326125865471,
+        "interval95": [
+          -0.005295989356703642,
+          0.006866172805458526
+        ],
+        "twoSided": 0.03749481252593737,
+        "mcSE": 0.0004247878974240096,
+        "meanSE": 0.00000714938712696528,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 91
+      },
+      "eq5.frontIdentity": {
+        "denom": 740,
+        "point": -0.00013152845899823743,
+        "nullMean": 0,
+        "analyticVariance": 7.30862544338945e-8,
+        "simMean": 3.376468655134299e-7,
+        "simVariance": 7.356828723077422e-8,
+        "interval95": [
+          -0.0002642504667202451,
+          0.0007978642796050275
+        ],
+        "twoSided": 0.5607321963390183,
+        "mcSE": 0.001109755829738774,
+        "meanSE": 6.045091166967397e-7,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": true,
+        "degenerate": false,
+        "variableN": 13
+      },
+      "eq5.m0Identity": {
+        "denom": 740,
+        "point": -0.0002409000837572266,
+        "nullMean": 0,
+        "analyticVariance": 3.155599283742881e-7,
+        "simMean": 8.43159486012896e-7,
+        "simVariance": 3.164688968236342e-7,
+        "interval95": [
+          -0.0002409000837572266,
+          0.0011104512675941245
+        ],
+        "twoSided": 1,
+        "mcSE": 0,
+        "meanSE": 0.0000012561049485896631,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": true,
+        "degenerate": false,
+        "variableN": 9
+      }
+    },
+    "late": {
+      "mean.frontIdentity": {
+        "denom": 746,
+        "point": 0.03391483651744205,
+        "nullMean": 0,
+        "analyticVariance": 0.00029541870747339533,
+        "simMean": 0.00007507076750449186,
+        "simVariance": 0.00029455111515191984,
+        "interval95": [
+          -0.033558722692084694,
+          0.03374256836585228
+        ],
+        "twoSided": 0.048219758901205494,
+        "mcSE": 0.00047903347353141776,
+        "meanSE": 0.00003843297460992288,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 696
+      },
+      "mean.m0Identity": {
+        "denom": 746,
+        "point": 0.04685944082726924,
+        "nullMean": 0,
+        "analyticVariance": 0.0005947030406486355,
+        "simMean": 0.00010206147070089033,
+        "simVariance": 0.0005975850922343018,
+        "interval95": [
+          -0.04831482190731515,
+          0.048199923400995784
+        ],
+        "twoSided": 0.05834970825145874,
+        "mcSE": 0.000524142250722208,
+        "meanSE": 0.000054529947764904175,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 694
+      },
+      "ge3.frontIdentity": {
+        "denom": 746,
+        "point": 0.015561328384898036,
+        "nullMean": 0,
+        "analyticVariance": 0.00003074426454238144,
+        "simMean": 0.000020670119531818197,
+        "simVariance": 0.000030614710503252765,
+        "interval95": [
+          -0.010677255415608775,
+          0.011036776688859568
+        ],
+        "twoSided": 0.004814975925120374,
+        "mcSE": 0.00015478682004552076,
+        "meanSE": 0.000012398440333844705,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 366
+      },
+      "ge3.m0Identity": {
+        "denom": 746,
+        "point": 0.025255679717735867,
+        "nullMean": 0,
+        "analyticVariance": 0.00008466212232038089,
+        "simMean": 0.00001587408770903995,
+        "simVariance": 0.00008507909580138676,
+        "interval95": [
+          -0.017639762641513464,
+          0.018553266849103158
+        ],
+        "twoSided": 0.007059964700176499,
+        "mcSE": 0.00018721807603178656,
+        "meanSE": 0.00002057451364192856,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 335
+      },
+      "ge4.frontIdentity": {
+        "denom": 746,
+        "point": 0.003376858315814979,
+        "nullMean": 0,
+        "analyticVariance": 0.0000051236525834893625,
+        "simMean": -7.667799291232959e-7,
+        "simVariance": 0.000005141150946819287,
+        "interval95": [
+          -0.004216263972692473,
+          0.00465746275520805
+        ],
+        "twoSided": 0.13549932250338748,
+        "mcSE": 0.0007653079644970071,
+        "meanSE": 0.0000050614486975022095,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 125
+      },
+      "ge4.m0Identity": {
+        "denom": 746,
+        "point": 0.002625700891020693,
+        "nullMean": 0,
+        "analyticVariance": 0.000015202492879860926,
+        "simMean": -0.0000011489749310487295,
+        "simVariance": 0.000015156204427367788,
+        "interval95": [
+          -0.006757677125065096,
+          0.007987631185926866
+        ],
+        "twoSided": 0.6057569712151439,
+        "mcSE": 0.0010927384477527073,
+        "meanSE": 0.000008718512740101068,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": false,
+        "degenerate": false,
+        "variableN": 106
+      },
+      "eq5.frontIdentity": {
+        "denom": 746,
+        "point": -0.0005774349108444924,
+        "nullMean": 0,
+        "analyticVariance": 3.293447011881593e-7,
+        "simMean": 7.127454613119793e-8,
+        "simVariance": 3.2801160419819166e-7,
+        "interval95": [
+          -0.0007977990077555395,
+          0.0013854359813626324
+        ],
+        "twoSided": 0.28949355253223735,
+        "mcSE": 0.0010141179309491133,
+        "meanSE": 0.0000012832472505097357,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": true,
+        "degenerate": false,
+        "variableN": 21
+      },
+      "eq5.m0Identity": {
+        "denom": 746,
+        "point": -0.0009661049406357718,
+        "nullMean": 0,
+        "analyticVariance": 0.0000012148495074006274,
+        "simMean": -0.0000014266564534598202,
+        "simVariance": 0.0000012132515102916105,
+        "interval95": [
+          -0.0009661049406357718,
+          0.003055342780543853
+        ],
+        "twoSided": 0.6349718251408742,
+        "mcSE": 0.0010765282309771103,
+        "meanSE": 0.000002464598859247309,
+        "effective": 200000,
+        "invalid": 0,
+        "rare": true,
+        "degenerate": false,
+        "variableN": 15
+      }
+    }
+  }
+}

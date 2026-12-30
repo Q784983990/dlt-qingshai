@@ -1,0 +1,304 @@
+{
+  "built": "2026-12-27T06:27:21.959Z",
+  "npzVerification": {
+    "npzSha256": "620646a5e37bfc1c747021404dc1c0e4fc563a15ad3c9c33f3974c194741e8a8",
+    "entries": [
+      {
+        "name": "issue.npy",
+        "entrySha256": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+        "fileSha256": "3c5e86b7ed680c193c76394efa5c2ceda441c038b0b4aff224973faddb70e687",
+        "identical": true
+      },
+      {
+        "name": "ptr.npy",
+        "entrySha256": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+        "fileSha256": "a21bdfb30a2fdb01612835dcc2ccb7ec552113cc4da7e6aaa6b386497e456da4",
+        "identical": true
+      },
+      {
+        "name": "nums.npy",
+        "entrySha256": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+        "fileSha256": "7074c842dc33a228d2f67a675eabf82377d551e4d5261bee7d1537c437627ba5",
+        "identical": true
+      },
+      {
+        "name": "role.npy",
+        "entrySha256": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+        "fileSha256": "4625470ae28f6ce18731486c824df6b97930cfbd0b11be3f63f08a1d925696bb",
+        "identical": true
+      },
+      {
+        "name": "pos.npy",
+        "entrySha256": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+        "fileSha256": "7c45b0b886ee8533c4fb42d4115d7eabc53b2e6f9bda3716d1361ccd771b60ec",
+        "identical": true
+      },
+      {
+        "name": "band.npy",
+        "entrySha256": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+        "fileSha256": "ff45a96ebceac7e186acdb6462f34522e2334f42577daf0d5a8a7b9cc88eb8ad",
+        "identical": true
+      },
+      {
+        "name": "structure.npy",
+        "entrySha256": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+        "fileSha256": "076eaa3a2e1b6bc662d6ab5f417945ca4073d9ae73b5511e9cd8435f06284032",
+        "identical": true
+      },
+      {
+        "name": "path.npy",
+        "entrySha256": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1",
+        "fileSha256": "da6dfea2cbfbe2782eeca4c1f1bb4cdfa5329093458e5187a582775572cbc6f1",
+        "identical": true
+      }
+    ],
+    "allIdentical": true
+  },
+  "independentVerification": {
+    "windowsChecked": 1486,
+    "violations": [],
+    "emptyWindows": [
+      "21046",
+      "22043",
+      "25002",
+      "26147"
+    ],
+    "validWindows": 1486
+  },
+  "fullCoverIndependent": {
+    "all": {
+      "common": 28648,
+      "onlyM0": 11604,
+      "onlyM2": 11604,
+      "m0K": 40252,
+      "m2K": 40252,
+      "windows": 1486
+    },
+    "changed": {
+      "common": 5588,
+      "onlyM0": 11604,
+      "onlyM2": 11604,
+      "m0K": 17192,
+      "m2K": 17192,
+      "windows": 642
+    },
+    "unchanged": {
+      "common": 23060,
+      "onlyM0": 0,
+      "onlyM2": 0,
+      "m0K": 23060,
+      "m2K": 23060,
+      "windows": 844
+    }
+  },
+  "bootstrap": {
+    "allValid": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 1479,
+        "max": 1490,
+        "mean": 1486.9122
+      },
+      "meanDiffCI": [
+        -0.027535258562793822,
+        0.016150740242261104
+      ],
+      "p3DiffCI": [
+        -0.005369127516778523,
+        0.01478494623655914
+      ],
+      "p4DiffCI": [
+        -0.004710632570659489,
+        0.0020215633423180594
+      ],
+      "p5DiffCI": [
+        0,
+        0.0020134228187919465
+      ]
+    },
+    "earlyValid": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 735,
+        "max": 741,
+        "mean": 739.9506
+      },
+      "meanDiffCI": [
+        -0.05548037889039242,
+        0.006756756756756757
+      ],
+      "p3DiffCI": [
+        -0.006765899864682003,
+        0.018893387314439947
+      ],
+      "p4DiffCI": [
+        -0.008097165991902834,
+        0
+      ],
+      "p5DiffCI": [
+        0,
+        0
+      ]
+    },
+    "lateValid": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 741,
+        "max": 749,
+        "mean": 746.8857
+      },
+      "meanDiffCI": [
+        -0.018741633199464525,
+        0.03758389261744966
+      ],
+      "p3DiffCI": [
+        -0.012048192771084338,
+        0.01871657754010695
+      ],
+      "p4DiffCI": [
+        -0.0053475935828877,
+        0.006693440428380187
+      ],
+      "p5DiffCI": [
+        0,
+        0.0026917900403768506
+      ]
+    },
+    "changedWindows": {
+      "B": 10000,
+      "seed": 20261227,
+      "blockLen": 33,
+      "failedReps": 0,
+      "effectiveN": {
+        "min": 550,
+        "max": 721,
+        "mean": 642.7115
+      },
+      "meanDiffCI": [
+        -0.06200317965023847,
+        0.03864734299516908
+      ],
+      "p3DiffCI": [
+        -0.01171303074670571,
+        0.03414634146341464
+      ],
+      "p4DiffCI": [
+        -0.010903426791277258,
+        0.005008347245409015
+      ],
+      "p5DiffCI": [
+        0,
+        0.004225352112676056
+      ]
+    }
+  },
+  "beforeAfter": {
+    "earlyMeanDiff": {
+      "before": [
+        -0.05540540540540541,
+        0.006756756756756757
+      ],
+      "after": [
+        -0.05548037889039242,
+        0.006756756756756757
+      ],
+      "delta": [
+        -0.00007497348498701484,
+        0
+      ]
+    },
+    "lateMeanDiff": {
+      "before": [
+        -0.01876675603217158,
+        0.03753351206434316
+      ],
+      "after": [
+        -0.018741633199464525,
+        0.03758389261744966
+      ],
+      "delta": [
+        0.000025122832707055037,
+        0.00005038055310650075
+      ]
+    }
+  },
+  "check26128": {
+    "issue": "26128",
+    "actualDraw": [
+      3,
+      13,
+      20,
+      25,
+      34
+    ],
+    "modelStructure": 30020,
+    "actualActionStructure": "20030",
+    "modelPath": [
+      0,
+      0,
+      0,
+      11,
+      23
+    ],
+    "actualDirectedPath": [
+      0,
+      0,
+      11,
+      23,
+      23
+    ],
+    "m0Pool": [
+      2,
+      3,
+      6,
+      10,
+      13,
+      14,
+      20,
+      21,
+      25
+    ],
+    "m2Pool": [
+      2,
+      3,
+      6,
+      10,
+      11,
+      13,
+      20,
+      25,
+      34
+    ],
+    "added": [
+      11,
+      34
+    ],
+    "removed": [
+      14,
+      21
+    ],
+    "m2FullHit": true,
+    "structureMatch": false,
+    "pathMatch": false,
+    "actualInChosenPathCandidateSet": false,
+    "m2FullHitFromChosenPathInternalCoverage": false,
+    "crossCheck": {
+      "structurePathConsistentWithOneHit": null
+    },
+    "normalizedExample": {
+      "value": 3.461988304093567,
+      "rounded4": 3.462,
+      "expectedInReport": 3.462,
+      "matchesReport": true
+    }
+  }
+}

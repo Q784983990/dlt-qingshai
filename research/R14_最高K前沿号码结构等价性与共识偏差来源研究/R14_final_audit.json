@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "time": "2026-12-29T04:25:03.692Z",
+  "runtime": [
+    "v24.16.0",
+    "win32",
+    "x64"
+  ],
+  "normal": 0,
+  "restored": 0,
+  "files": {
+    "R14_between_within_decomposition.json": {
+      "expected": "e451b46858fbe040550fd465fec2105706e03de4b059cea613c6dae527093f49",
+      "actual": "e451b46858fbe040550fd465fec2105706e03de4b059cea613c6dae527093f49"
+    },
+    "R14_block_bootstrap.json": {
+      "expected": "423ce0ec547f55e42e2e604f8a88ac8dadceb6c611645438aed02914b5bc58fe",
+      "actual": "423ce0ec547f55e42e2e604f8a88ac8dadceb6c611645438aed02914b5bc58fe"
+    },
+    "R14_conditional_reference.json": {
+      "expected": "7964e1f7250a6e38c842e78cebf33fef5e2f19f625c4ec68b9128c2de7c168ca",
+      "actual": "7964e1f7250a6e38c842e78cebf33fef5e2f19f625c4ec68b9128c2de7c168ca"
+    },
+    "R14_consensus_asymmetry.json": {
+      "expected": "79ccfccddd20abb1c3346fbf268c38b5b7447c3f6fd379a1ba19d7dc299286f0",
+      "actual": "79ccfccddd20abb1c3346fbf268c38b5b7447c3f6fd379a1ba19d7dc299286f0"
+    },
+    "R14_core_classification.json": {
+      "expected": "f487f54b8d474957f5f2da7b4bc7eb6892f633d08867f4a0f4e6c187850a59de",
+      "actual": "f487f54b8d474957f5f2da7b4bc7eb6892f633d08867f4a0f4e6c187850a59de"
+    },
+    "R14_core_details.jsonl": {
+      "expected": "dadc20d8535520ba5d3fe0789b35acaafa646ad55fe088e651aae1f1b1679ed8",
+      "actual": "dadc20d8535520ba5d3fe0789b35acaafa646ad55fe088e651aae1f1b1679ed8"
+    },
+    "R14_equivalence_classes.jsonl": {
+      "expected": "906775febe53cd4fe507a77986bd1910f1cf5d9c528db3bc443f0c29ce2c8f16",
+      "actual": "906775febe53cd4fe507a77986bd1910f1cf5d9c528db3bc443f0c29ce2c8f16"
+    },
+    "R14_equivalence_pairs.jsonl": {
+      "expected": "3954cdc1b2963f3236cf406282c7f421653097f483f26d89d8616e9fc2ed527a",
+      "actual": "3954cdc1b2963f3236cf406282c7f421653097f483f26d89d8616e9fc2ed527a"
+    },
+    "R14_exploratory_tests.json": {
+      "expected": "2a40042030897d91623f1be8ba7ef2f271ba0a28a1fd62fb6b5f515ad6681a02",
+      "actual": "2a40042030897d91623f1be8ba7ef2f271ba0a28a1fd62fb6b5f515ad6681a02"
+    },
+    "R14_frontier_symmetry.jsonl": {
+      "expected": "f7317ee869bdd6c2892ba15ad7990af2c38a6b30c87f2b4a499ef75f5c8f50a9",
+      "actual": "f7317ee869bdd6c2892ba15ad7990af2c38a6b30c87f2b4a499ef75f5c8f50a9"
+    },
+    "R14_input_audit.json": {
+      "expected": "811cd1a0d5bc9bed1bf1af4c5e57bd200aa7b64fb3c0dbdcbb7139b3697a146e",
+      "actual": "811cd1a0d5bc9bed1bf1af4c5e57bd200aa7b64fb3c0dbdcbb7139b3697a146e"
+    },
+    "R14_L4_decomposition.json": {
+      "expected": "6eb6beeae1e94142da385f7623ed64a1f50dfb97d86ad58b4ac675860e6b7040",
+      "actual": "6eb6beeae1e94142da385f7623ed64a1f50dfb97d86ad58b4ac675860e6b7040"
+    },
+    "R14_L4_pair_details.jsonl": {
+      "expected": "23aae6121048949afe1ddb2f4cb9e5eea6d4decefb141498450f2856bd6b5a84",
+      "actual": "23aae6121048949afe1ddb2f4cb9e5eea6d4decefb141498450f2856bd6b5a84"
+    },
+    "R14_legal_frontier.jsonl": {
+      "expected": "e722248c521dc554af236518c335dcf3473e372f2d58f5bd85c9ef1aafb0861f",
+      "actual": "e722248c521dc554af236518c335dcf3473e372f2d58f5bd85c9ef1aafb0861f"
+    },
+    "R14_order_bias.json": {
+      "expected": "25d961fed0411d94c046b4cd3d6e99ebabfa480c488eda8b7dc92de2903fab00",
+      "actual": "25d961fed0411d94c046b4cd3d6e99ebabfa480c488eda8b7dc92de2903fab00"
+    },
+    "R14_perwindow.jsonl": {
+      "expected": "12f882f7cb71c118b81180132b3998a842835cf968a0677f6f081a00b91c6001",
+      "actual": "12f882f7cb71c118b81180132b3998a842835cf968a0677f6f081a00b91c6001"
+    },
+    "R14_reference_moments.jsonl": {
+      "expected": "425b2fb91cbf7bcb44e45685dba564d8e4a0a949e762aa2a1db4f59814312d7e",
+      "actual": "425b2fb91cbf7bcb44e45685dba564d8e4a0a949e762aa2a1db4f59814312d7e"
+    },
+    "R14_search_type_comparison.json": {
+      "expected": "d6ffe8bd0141ad9956c70a5efaf684742b2526a045ec14b7da01527de574e0e6",
+      "actual": "d6ffe8bd0141ad9956c70a5efaf684742b2526a045ec14b7da01527de574e0e6"
+    },
+    "R14_segment_summary.json": {
+      "expected": "ca9456d772efe875cb91fd0e757099212017b7b6dbc476173a9b9e1bb39c3e5e",
+      "actual": "ca9456d772efe875cb91fd0e757099212017b7b6dbc476173a9b9e1bb39c3e5e"
+    },
+    "R14_swap_validation.jsonl": {
+      "expected": "878b51ee0c86e604e296073ea22e644b73eacaded2068d4df2c90a484bb6bf8f",
+      "actual": "878b51ee0c86e604e296073ea22e644b73eacaded2068d4df2c90a484bb6bf8f"
+    },
+    "R14_zero_consensus_analysis.json": {
+      "expected": "219a25a8b1295731e26e46bc483baca703f9064986f98790091ee0c46ac29e64",
+      "actual": "219a25a8b1295731e26e46bc483baca703f9064986f98790091ee0c46ac29e64"
+    },
+    "R14_研究报告.md": {
+      "expected": "fc8cf936716d1926be9cda1ecae27cc5ffc351ac85b5044f8cad20a8d71b16b5",
+      "actual": "fc8cf936716d1926be9cda1ecae27cc5ffc351ac85b5044f8cad20a8d71b16b5"
+    }
+  },
+  "inputs": 31,
+  "tests": 25,
+  "intercepted": 25,
+  "failed": 0,
+  "independent": [
+    "direct disjoint four-completion set comparison",
+    "transition by membership",
+    "K via legal set inclusion",
+    "seed reconstruction",
+    "L4 candidates and original weights",
+    "class-summed contributions",
+    "population second moments",
+    "block sums using independent cache",
+    "strata, denominators, ID set, Holm"
+  ],
+  "shared": [
+    "R13 frozen loaders",
+    "same simulation random stream replay",
+    "formatting and report rendering"
+  ]
+}

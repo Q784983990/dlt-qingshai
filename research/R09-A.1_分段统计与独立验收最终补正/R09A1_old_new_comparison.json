@@ -1,0 +1,10 @@
+{
+  "changedWindows": 1337,
+  "posToNeg": 67,
+  "negToPos": 71,
+  "zeroToPos": 27,
+  "zeroToNeg": 31,
+  "posToZero": 9,
+  "negToZero": 2,
+  "realFlip": 138
+}

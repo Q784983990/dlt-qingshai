@@ -1,0 +1,24 @@
+{
+  "study": "R10",
+  "entry": [
+    "R10_verify.js"
+  ],
+  "before": "ad25a510490b4b645bf57e7e5d70d76952fb2dfe191f106ba02f42d19a9e1e95",
+  "node": "v24.16.0",
+  "steps": [
+    {
+      "file": "R10_verify.js",
+      "exit": 0,
+      "stdout": "9a112d2143882d0eca7be78e6b8b020447eb575ce8b5002abf37fff6e85a54f6",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null
+    }
+  ],
+  "exit": 0,
+  "tests": 16,
+  "restore": null,
+  "final": "ad25a510490b4b645bf57e7e5d70d76952fb2dfe191f106ba02f42d19a9e1e95",
+  "changed": [],
+  "finalAudit": "f34472cc6f2ad3eed7ee380b264cc844405b819f808ef0174fff7716b737a8c3",
+  "state": "PASS"
+}

@@ -1,0 +1,15 @@
+{
+  "all": {
+    "windows": 1490,
+    "valid": 1486,
+    "eligibleWindows": 1483,
+    "frontierSingle": 0,
+    "frontierMulti": 0,
+    "oppPairCandidates": 14997,
+    "replacementPairs": 3881,
+    "strictPoolPairs": 3881,
+    "opportunityWindows": 1112,
+    "noOpportunityWindows": 374,
+    "coverage": 0.7483176312247645
+  }
+}
